@@ -1,0 +1,1280 @@
+[
+  {
+    "num": 251,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+is+incident+normally+on+one+of+the+faces+of+a+prism+with+apex+angle+30%C2%B0+and+refractive+index+%E2%88%9A2.+The+angle+of+deviation+of+the+ray+is%3A",
+    "qr_key": "",
+    "q_html": "A ray of light is incident normally on one of the faces of a prism with apex angle 30&deg; and refractive index &radic;2. The angle of deviation of the ray is:",
+    "ans_html": "(1) 15&deg;",
+    "slides": [
+      "F3_p12"
+    ],
+    "eg_key": "",
+    "opts": [
+      "15&deg;",
+      "22.5&deg;",
+      "0&deg;",
+      "125&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 252,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+prism+having+refractive+index+%E2%88%9A2+and+refracting+angle+30%C2%B0+has+one+of+the+refracting+surfaces+polished.+A+beam+of+light+incident+on+the+other+refracting+surface+will+retrace+its+path+if+the+angle+of+incidence+is%3A",
+    "qr_key": "",
+    "q_html": "A prism having refractive index &radic;2 and refracting angle 30&deg; has one of the refracting surfaces polished. A beam of light incident on the other refracting surface will retrace its path if the angle of incidence is:",
+    "ans_html": "(3) 45&deg;",
+    "slides": [
+      "F3_p13"
+    ],
+    "eg_key": "",
+    "opts": [
+      "0&deg;",
+      "30&deg;",
+      "45&deg;",
+      "60&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 253,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+is+incident+at+an+angle+of+60%C2%B0+on+the+face+of+a+prism+having+refracting+angle+30%C2%B0.+The+ray+emerging+out+of+the+prism+makes+an+angle+of+30%C2%B0+with+the+incident+ray.+Show+that+the+emergent+ray+is+perpendicular+to+the+face+through+which+it+emerges.",
+    "qr_key": "",
+    "q_html": "A ray of light is incident at an angle of 60&deg; on the face of a prism having refracting angle 30&deg;. The ray emerging out of the prism makes an angle of 30&deg; with the incident ray. Show that the emergent ray is perpendicular to the face through which it emerges.",
+    "ans_html": "e = 0&deg; (&delta; = i + e &minus; A &rArr; 30&deg; = 60&deg; + e &minus; 30&deg; &rArr; e = 0&deg;)",
+    "slides": [
+      "F3_p14"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 254,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+prism+%28apex+angle+75%C2%B0%2C+n+2+%3D+%E2%88%9A6%29+is+kept+between+two+different+media+%28n+1+%3D+%E2%88%9A2+on+left%2C+n+3+on+right%29+as+shown.+A+ray+enters+the+left+face+at+60%C2%B0+to+the+normal+and+undergoes+a+net+deviation+of+45%C2%B0.+Find+n+3+.",
+    "qr_key": "",
+    "q_html": "A prism (apex angle 75&deg;, n<sub>2</sub> = &radic;6) is kept between two different media (n<sub>1</sub> = &radic;2 on left, n<sub>3</sub> on right) as shown. A ray enters the left face at 60&deg; to the normal and undergoes a net deviation of 45&deg;. Find n<sub>3</sub>.",
+    "ans_html": "n<sub>3</sub> = 2",
+    "slides": [
+      "F3_p15"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 255,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+is+incident+at+45%C2%B0+on+surface+AB+of+an+isosceles+prism+ABC+%28AB+%3D+AC%2C+%E2%88%A0A+%3D+80%C2%B0%2C+%CE%BC+%3D+%E2%88%9A2%29+whose+base+BC+is+silvered.+Find+the+net+angle+of+deviation+of+the+emergent+ray+with+respect+to+the+incident+ray%3A",
+    "qr_key": "",
+    "q_html": "A ray of light is incident at 45&deg; on surface AB of an isosceles prism ABC (AB = AC, &ang;A = 80&deg;, &mu; = &radic;2) whose base BC is silvered. Find the net angle of deviation of the emergent ray with respect to the incident ray:",
+    "ans_html": "(4) 180&deg;",
+    "slides": [
+      "F3_p16"
+    ],
+    "eg_key": "",
+    "opts": [
+      "45&deg;",
+      "90&deg;",
+      "60&deg;",
+      "180&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 256,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+falls+on+one+side+of+a+prism+whose+refracting+angle+is+75%C2%B0+%28%CE%BC+%3D+%E2%88%9A2%29.+Find+the+angle+of+incidence+so+that+the+emergent+ray+just+grazes+the+other+side.+Also+find+%CE%B4+max+.",
+    "qr_key": "",
+    "q_html": "A ray of light falls on one side of a prism whose refracting angle is 75&deg; (&mu; = &radic;2). Find the angle of incidence so that the emergent ray just grazes the other side. Also find &delta;<sub>max</sub>.",
+    "ans_html": "i = 45&deg;, &nbsp;&delta;<sub>max</sub> = 60&deg;",
+    "slides": [
+      "F3_p18"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 257,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Adv. 2015]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/5nUCigmx53x8c8J4?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Monochromatic+light+is+incident+on+a+glass+prism+of+angle+A+and+refractive+index+%CE%BC.+A+ray+incident+at+an+angle+%CE%B8+on+the+face+AB+gets+transmitted+through+the+face+AC+provided%3A",
+    "qr_key": "MAIN_Q175",
+    "q_html": "Monochromatic light is incident on a glass prism of angle A and refractive index &mu;. A ray incident at an angle &theta; on the face AB gets transmitted through the face AC provided:",
+    "ans_html": "(1) &theta; &gt; sin<sup>&minus;1</sup>[&mu; sin(A &minus; sin<sup>&minus;1</sup>(1/&mu;))]",
+    "slides": [
+      "F3_p19"
+    ],
+    "eg_key": "",
+    "opts": [
+      "&theta; &gt; sin<sup>&minus;1</sup>[&mu; sin(A &minus; sin<sup>&minus;1</sup>(1/&mu;))]",
+      "&theta; &lt; sin<sup>&minus;1</sup>[&mu; sin(A &minus; sin<sup>&minus;1</sup>(1/&mu;))]",
+      "&theta; &gt; cos<sup>&minus;1</sup>[&mu; sin(A + sin<sup>&minus;1</sup>(1/&mu;))]",
+      "&theta; &lt; cos<sup>&minus;1</sup>[&mu; sin(A + sin<sup>&minus;1</sup>(1/&mu;))]"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 258,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=The+angle+of+deviation+%28%CE%B4%29+vs+angle+of+incidence+%28i%29+is+plotted+for+a+prism+as+shown.+Choose+the+correct+statement%28s%29%3A",
+    "qr_key": "",
+    "q_html": "The angle of deviation (&delta;) vs angle of incidence (i) is plotted for a prism as shown. Choose the correct statement(s):",
+    "ans_html": "(1), (2), (3) and (4)",
+    "slides": [
+      "F3_p23"
+    ],
+    "eg_key": "",
+    "opts": [
+      "The angle of prism is 60&deg;",
+      "The refractive index of the prism is &mu; = &radic;3",
+      "For deviation to be 65&deg;, the angle of incidence i<sub>1</sub> = 55&deg;",
+      "For minimum deviation, the angle of emergence e = 60&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 259,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=The+figure+shows+the+graph+of+deviation+%CE%B4+versus+angle+of+incidence+i+for+a+light+ray+striking+a+prism.+The+angle+of+the+prism+is%3A",
+    "qr_key": "",
+    "q_html": "The figure shows the graph of deviation &delta; versus angle of incidence i for a light ray striking a prism. The angle of the prism is:",
+    "ans_html": "(2) 45&deg;",
+    "slides": [
+      "F3_p24"
+    ],
+    "eg_key": "",
+    "opts": [
+      "30&deg;",
+      "45&deg;",
+      "60&deg;",
+      "75&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 260,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=For+a+glass+prism%2C+the+plot+of+deviation+%28%CE%B4%29+vs+angle+of+incidence+%28i%29+is+as+shown+%28minimum+at+i+%3D+60%C2%B0%2C+%CE%B4+%3D+60%C2%B0%3B+%CE%B4+%3D+63%C2%B0+at+i+1+and+2i+1+%29.+Find+the+refractive+index+of+the+glass+and+the+value+of+angle+i+1+.",
+    "qr_key": "",
+    "q_html": "For a glass prism, the plot of deviation (&delta;) vs angle of incidence (i) is as shown (minimum at i = 60&deg;, &delta; = 60&deg;; &delta; = 63&deg; at i<sub>1</sub> and 2i<sub>1</sub>). Find the refractive index of the glass and the value of angle i<sub>1</sub>.",
+    "ans_html": "&mu; = &radic;3, &nbsp;i<sub>1</sub> = 41&deg;",
+    "slides": [
+      "F3_p25"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 261,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Main 2019]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/a5KLqpQNDBy4zmbdBSx0i?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+monochromatic+light+ray+is+incident+at+a+certain+angle+on+an+equilateral+triangular+prism+and+suffers+minimum+deviation.+If+the+refractive+index+of+the+material+of+the+prism+is+%E2%88%9A3%2C+then+the+angle+of+incidence+is%3A",
+    "qr_key": "MAIN_Q152",
+    "q_html": "A monochromatic light ray is incident at a certain angle on an equilateral triangular prism and suffers minimum deviation. If the refractive index of the material of the prism is &radic;3, then the angle of incidence is:",
+    "ans_html": "(4) 60&deg;",
+    "slides": [
+      "F3_p26"
+    ],
+    "eg_key": "",
+    "opts": [
+      "45&deg;",
+      "90&deg;",
+      "30&deg;",
+      "60&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 262,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Main 2024]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/jaoe38c1lse6cweq?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+refractive+index+of+a+prism+with+apex+angle+A+is+cot%28A%2F2%29.+The+angle+of+minimum+deviation+is%3A",
+    "qr_key": "MAIN_Q70",
+    "q_html": "The refractive index of a prism with apex angle A is cot(A/2). The angle of minimum deviation is:",
+    "ans_html": "(4) 180&deg; &minus; 2A",
+    "slides": [
+      "F3_p27"
+    ],
+    "eg_key": "",
+    "opts": [
+      "180&deg; &minus; A",
+      "180&deg; &minus; 3A",
+      "180&deg; &minus; 4A",
+      "180&deg; &minus; 2A"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 263,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+prism+of+refractive+index+%CE%B7+and+angle+A+is+placed+in+the+minimum+deviation+position.+If+the+angle+of+minimum+deviation+is+equal+to+the+angle+A%2C+then+the+value+of+A+is%3A",
+    "qr_key": "",
+    "q_html": "A prism of refractive index &eta; and angle A is placed in the minimum deviation position. If the angle of minimum deviation is equal to the angle A, then the value of A is:",
+    "ans_html": "(4) 2 sin<sup>&minus;1</sup>(&radic;((4 &minus; &eta;<sup>2</sup>)/4))",
+    "slides": [
+      "F3_p28"
+    ],
+    "eg_key": "",
+    "opts": [
+      "sin<sup>&minus;1</sup>(&eta;/2)",
+      "2 sin<sup>&minus;1</sup>(&radic;(&eta;/2))",
+      "2 sin<sup>&minus;1</sup>(&radic;((1 &minus; &eta;<sup>2</sup>)/2))",
+      "2 sin<sup>&minus;1</sup>(&radic;((4 &minus; &eta;<sup>2</sup>)/4))"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 264,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+incident+at+an+angle+of+53%C2%B0+on+a+prism+emerges+at+an+angle+of+37%C2%B0.+If+the+angle+of+incidence+is+made+50%C2%B0%2C+which+of+the+following+is+a+possible+value+of+the+angle+of+emergence%3F",
+    "qr_key": "",
+    "q_html": "A ray incident at an angle of 53&deg; on a prism emerges at an angle of 37&deg;. If the angle of incidence is made 50&deg;, which of the following is a possible value of the angle of emergence?",
+    "ans_html": "(4) 38&deg;",
+    "slides": [
+      "F3_p29"
+    ],
+    "eg_key": "",
+    "opts": [
+      "0&deg;",
+      "42&deg;",
+      "40&deg;",
+      "38&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 265,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Main 2025]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9fnurbq?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Consider+the+following+statements+for+refraction+of+light+through+a+prism+when+the+angle+of+deviation+is+minimum%3A+%28A%29+The+refracted+ray+inside+the+prism+becomes+parallel+to+the+base.+%28B%29+Larger+angle+prisms+provide+smaller+angle+of+minimum+deviation.+%28C%29+Angle+of+incidence+and+an",
+    "qr_key": "MAIN_Q36",
+    "q_html": "Consider the following statements for refraction of light through a prism when the angle of deviation is minimum:<br>(A) The refracted ray inside the prism becomes parallel to the base.<br>(B) Larger angle prisms provide smaller angle of minimum deviation.<br>(C) Angle of incidence and angle of emergence become equal.<br>(D) There are always two sets of angles of incidence for which deviation is the same except at minimum deviation.<br>(E) Angle of refraction becomes double the prism angle.<br>Choose the correct option:",
+    "ans_html": "(1) A, C and D only",
+    "slides": [
+      "F3_p30"
+    ],
+    "eg_key": "",
+    "opts": [
+      "A, C and D only",
+      "B, C and D only",
+      "A, B and E only",
+      "B, D and E only"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 266,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+PQ+is+incident+on+an+equilateral+glass+prism+placed+on+a+horizontal+table%2C+travels+inside+as+QR%2C+and+emerges+as+RS.+For+minimum+deviation%2C+which+of+the+following+is+true%3F",
+    "qr_key": "",
+    "q_html": "A ray of light PQ is incident on an equilateral glass prism placed on a horizontal table, travels inside as QR, and emerges as RS. For minimum deviation, which of the following is true?",
+    "ans_html": "(2) QR is horizontal",
+    "slides": [
+      "F3_p31"
+    ],
+    "eg_key": "",
+    "opts": [
+      "PQ is horizontal",
+      "QR is horizontal",
+      "RS is horizontal",
+      "Either PQ or RS is horizontal"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 267,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Main 2021]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/JpR0IzNmoPTu3JVQ0u1kmhnwaeb?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+angle+of+deviation+through+a+prism+is+minimum+when%3A+%28A%29+Incident+ray+and+emergent+ray+are+symmetric+to+the+prism+%28B%29+The+refracted+ray+inside+the+prism+becomes+parallel+to+its+base+%28C%29+Angle+of+incidence+is+equal+to+angle+of+emergence+%28D%29+Angle+of+emergence+is+double+the+angl",
+    "qr_key": "MAIN_Q121",
+    "q_html": "The angle of deviation through a prism is minimum when:<br>(A) Incident ray and emergent ray are symmetric to the prism<br>(B) The refracted ray inside the prism becomes parallel to its base<br>(C) Angle of incidence is equal to angle of emergence<br>(D) Angle of emergence is double the angle of incidence<br>Choose the correct option:",
+    "ans_html": "(1) Statements (A), (B) and (C) are true",
+    "slides": [
+      "F3_p32"
+    ],
+    "eg_key": "",
+    "opts": [
+      "Statements (A), (B) and (C) are true",
+      "Only statement (D) is true",
+      "Only statements (A) and (B) are true",
+      "Statements (B) and (C) are true"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 268,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Main 2021]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1kryynyj5?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+prism+of+refractive+index+n+1+and+another+prism+of+refractive+index+n+2+are+stuck+together+along+interface+BC+as+shown.+Here+n+1+%3D+1.2+%2B+10.8+%C3%97+10+%E2%88%9214+%CE%BB+2+and+n+2+%3D+1.45+%2B+1.8+%C3%97+10+%E2%88%9214+%CE%BB+2+.+The+wavelength+for+which+rays+incident+at+any+angle+on+BC+pass+through+without+bending+",
+    "qr_key": "MAIN_Q266",
+    "q_html": "A prism of refractive index n<sub>1</sub> and another prism of refractive index n<sub>2</sub> are stuck together along interface BC as shown. Here n<sub>1</sub> = 1.2 + <span class=\"frac\"><span class=\"fn\">10.8 &times; 10<sup>&minus;14</sup></span><span class=\"fd\">&lambda;<sup>2</sup></span></span> and n<sub>2</sub> = 1.45 + <span class=\"frac\"><span class=\"fn\">1.8 &times; 10<sup>&minus;14</sup></span><span class=\"fd\">&lambda;<sup>2</sup></span></span>. The wavelength for which rays incident at any angle on BC pass through without bending at BC is ___ nm.",
+    "ans_html": "600 nm",
+    "slides": [
+      "F3_p33"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 269,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[IIT-JEE 2010]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l31ekqfi?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+ray+OP+of+monochromatic+light+is+incident+on+the+face+AB+of+prism+ABCD+%28%E2%88%A0A+%3D+90%C2%B0%2C+%E2%88%A0B+%3D+60%C2%B0%2C+%E2%88%A0C+%3D+135%C2%B0%2C+%E2%88%A0D+%3D+75%C2%B0%2C+%CE%BC+%3D+%E2%88%9A3%29+near+vertex+B+at+an+angle+of+60%C2%B0+as+shown.+Which+of+the+following+is%2Fare+correct%3F",
+    "qr_key": "ADV_Q50",
+    "q_html": "A ray OP of monochromatic light is incident on the face AB of prism ABCD (&ang;A = 90&deg;, &ang;B = 60&deg;, &ang;C = 135&deg;, &ang;D = 75&deg;, &mu; = &radic;3) near vertex B at an angle of 60&deg; as shown. Which of the following is/are correct?",
+    "ans_html": "(1), (2) and (3)",
+    "slides": [
+      "F3_p34"
+    ],
+    "eg_key": "",
+    "opts": [
+      "The ray gets totally internally reflected at the face CD",
+      "The ray comes out through face AD",
+      "The angle between incident ray and emergent ray is 90&deg;",
+      "The angle between incident ray and emergent ray is 120&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 270,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Adv. 2019]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ohgp76FS2Ozap8EmJR1kjk0d3uc?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+monochromatic+light+ray+is+incident+from+air+at+angle+%CE%B8+on+a+refracting+surface+of+a+prism+of+angle+75%C2%B0+and+refractive+index+n+0+%3D+%E2%88%9A3.+The+other+refracting+surface+is+coated+with+a+thin+film+of+refractive+index+n.+Light+suffers+TIR+at+the+coated+surface+for+%CE%B8+%E2%89%A4+60%C2%B0.+Find+the+va",
+    "qr_key": "ADV_Q59",
+    "q_html": "A monochromatic light ray is incident from air at angle &theta; on a refracting surface of a prism of angle 75&deg; and refractive index n<sub>0</sub> = &radic;3. The other refracting surface is coated with a thin film of refractive index n. Light suffers TIR at the coated surface for &theta; &le; 60&deg;. Find the value of n<sup>2</sup>.",
+    "ans_html": "1.5",
+    "slides": [
+      "F3_p35"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 271,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Adv. 2015]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/uUoPcxpaCrZoyuFteg1klmh4hpd?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+monochromatic+beam+of+light+is+incident+at+60%C2%B0+on+one+face+of+an+equilateral+prism+of+refractive+index+n+and+emerges+from+the+opposite+face+making+an+angle+%CE%B8%28n%29+with+the+normal.+For+n+%3D+%E2%88%9A3%2C+%CE%B8+%3D+60%C2%B0+and+d%CE%B8+dn+%3D+m.+Find+the+value+of+m.",
+    "qr_key": "ADV_Q63",
+    "q_html": "A monochromatic beam of light is incident at 60&deg; on one face of an equilateral prism of refractive index n and emerges from the opposite face making an angle &theta;(n) with the normal. For n = &radic;3, &theta; = 60&deg; and <span class=\"frac\"><span class=\"fn\">d&theta;</span><span class=\"fd\">dn</span></span> = m. Find the value of m.",
+    "ans_html": "m = 2",
+    "slides": [
+      "F3_p36",
+      "F3_p37"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 272,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Adv. 2017]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ClOAyZALZJVWzI3U?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=For+an+isosceles+prism+of+angle+A+and+refractive+index+%CE%BC%2C+the+angle+of+minimum+deviation+is+%CE%B4+m+%3D+A.+Which+of+the+following+options+is%2Fare+correct%3F",
+    "qr_key": "ADV_Q43",
+    "q_html": "For an isosceles prism of angle A and refractive index &mu;, the angle of minimum deviation is &delta;<sub>m</sub> = A. Which of the following options is/are correct?",
+    "ans_html": "(A), (C) and (D)",
+    "slides": [
+      "F3_p38"
+    ],
+    "eg_key": "",
+    "opts": [
+      "At minimum deviation, i<sub>1</sub> and r<sub>1</sub> at the first surface satisfy r<sub>1</sub> = i<sub>1</sub>/2",
+      "A = <span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> cos<sup>&minus;1</sup>(&mu;/2)",
+      "Emergent ray at the second surface is tangential when i<sub>1</sub> = sin<sup>&minus;1</sup>[sin A &radic;(4 cos<sup>2</sup>(A/2) &minus; 1) &minus; cos A]",
+      "For i<sub>1</sub> = A, the ray inside the prism is parallel to the base of the prism"
+    ],
+    "opt_style": "A",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 273,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[JEE Adv. 2016]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/4oPfEg2UgD8lIjBqX01kldqy75l?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+parallel+beam+of+light+is+incident+from+air+at+an+angle+%CE%B1+on+the+vertical+side+PQ+of+a+right-angled+triangular+prism+PQR+%28%E2%88%A0Q+%3D+90%C2%B0%2C+%E2%88%A0P+%3D+%CE%B8%2C+n+%3D+%E2%88%9A2%29.+Light+undergoes+TIR+at+face+PR+when+%CE%B1+has+a+minimum+value+of+45%C2%B0.+The+angle+%CE%B8+of+the+prism+is%3A",
+    "qr_key": "ADV_Q7",
+    "q_html": "A parallel beam of light is incident from air at an angle &alpha; on the vertical side PQ of a right-angled triangular prism PQR (&ang;Q = 90&deg;, &ang;P = &theta;, n = &radic;2). Light undergoes TIR at face PR when &alpha; has a minimum value of 45&deg;. The angle &theta; of the prism is:",
+    "ans_html": "(A) 15&deg;",
+    "slides": [
+      "F3_p40"
+    ],
+    "eg_key": "",
+    "opts": [
+      "15&deg;",
+      "22.5&deg;",
+      "30&deg;",
+      "45&deg;"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 274,
+    "lec": 13,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=If+A+is+the+angle+of+a+prism+having+refractive+index+%CE%BC%2C+choose+the+correct+statement%28s%29%3A",
+    "qr_key": "",
+    "q_html": "If A is the angle of a prism having refractive index &mu;, choose the correct statement(s):",
+    "ans_html": "(1), (3) and (4)",
+    "slides": [
+      "F3_p42"
+    ],
+    "eg_key": "",
+    "opts": [
+      "Light will not emerge out of the prism for any angle of incidence if A &gt; 2 sin<sup>&minus;1</sup>(1/&mu;)",
+      "If &theta;<sub>c</sub> &lt; A &le; 2&theta;<sub>c</sub>, the ray emerges only if i &lt; sin<sup>&minus;1</sup>[&mu; sin(A &minus; &theta;<sub>c</sub>)]",
+      "When the ray emerges, deviation is minimum when i = sin<sup>&minus;1</sup>[&mu; sin(A/2)]",
+      "When the ray emerges, deviation is maximum when i = 90&deg;"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 275,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=The+ratio+of+angle+of+minimum+deviation+produced+by+a+thin+prism+%28%CE%BC+%3D+3%2F2%29+in+air+to+that+in+a+liquid+of+refractive+index+9%2F7+is%3A",
+    "qr_key": "",
+    "q_html": "The ratio of angle of minimum deviation produced by a thin prism (&mu; = 3/2) in air to that in a liquid of refractive index 9/7 is:",
+    "ans_html": "(2) 3",
+    "slides": [
+      "F3_p44"
+    ],
+    "eg_key": "",
+    "opts": [
+      "1/3",
+      "3",
+      "1/4",
+      "4"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 276,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=For+a+thin+prism+of+apex+angle+A+%3D+3%C2%B0+and+refractive+index+%CE%BC+%3D+3%2F2%2C+find%3A+%28a%29+Angle+of+deviation+%CE%B4+in+air+%28b%29+Angle+of+deviation+%CE%B4+if+the+prism+is+kept+in+water+%28%CE%BC+w+%3D+4%2F3%29",
+    "qr_key": "",
+    "q_html": "For a thin prism of apex angle A = 3&deg; and refractive index &mu; = 3/2, find:<br>(a) Angle of deviation &delta; in air<br>(b) Angle of deviation &delta; if the prism is kept in water (&mu;<sub>w</sub> = 4/3)",
+    "ans_html": "(a) 1.5&deg;; &nbsp;(b) 0.375&deg; (3/8&deg;)",
+    "slides": [
+      "F3_p45"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 277,
+    "lec": 13,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+point+object+O+is+placed+at+the+origin+%280%2C+0%29.+A+thin+prism+%28A+%3D+2%C2%B0%2C+%CE%BC+%3D+3%2F2%29+is+placed+5+cm+to+its+right%2C+and+a+concave+mirror+%28f+%3D+30+cm%29+is+placed+20+cm+beyond+the+prism+%2825+cm+from+O%29.+Find+the+co-ordinates+of+the+image+of+O+formed+after+refraction+through+the+prism+and+ref",
+    "qr_key": "",
+    "q_html": "A point object O is placed at the origin (0, 0). A thin prism (A = 2&deg;, &mu; = 3/2) is placed 5 cm to its right, and a concave mirror (f = 30 cm) is placed 20 cm beyond the prism (25 cm from O). Find the co-ordinates of the image of O formed after refraction through the prism and reflection from the mirror.",
+    "ans_html": "x = 175 cm, &nbsp;y = <span class=\"frac\"><span class=\"fn\">&pi;</span><span class=\"fd\">6</span></span> cm",
+    "slides": [
+      "F3_p48"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 278,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 6th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnsik8je?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Angle+of+minimum+deviation+is+equal+to+the+half+of+the+angle+of+prism+in+an+equilateral+prism.+The+refractive+index+of+the+prism+is+%28A%291.5+%28B%29+%28C%29+%28D%291.65+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+with+solutions%2C+full+mock+tests+and+analysis+for+JEE%2C+NEE",
+    "qr_key": "MAIN_Q3",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q3",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 279,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 5th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnswhxwl?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+passing+through+an+equilateral+prism+is+having+velocity+in+the+prism+material%2C+then+the+minimum+angle+of+deviation+is+degrees.+%28A%2945+%28B%2930+%28C%2928+%28D%2958+Open+solution+convex+concave+convex+concave+convex+concave+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+w",
+    "qr_key": "MAIN_Q7",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q7",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 280,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 2nd April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnrr7pl6?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=One+side+of+an+equilateral+prism+is+painted+by+a+transparent+material+of+refractive+index+.+The+refractive+index+of+prism+is+.+The+minimum+value+of+required+for+total+internal+reflection+from+painted+face+is+________.+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q11",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q11",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 281,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 2nd April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnrkutcb?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=For+a+thin+symmetric+prism+made+of+glass+%28refractive+index+1.5%29%2C+the+ratio+of+incident+angle+and+minimum+deviation+will+be+_______.+%28A%293+%3A+4+%28B%293+%3A+2+%28C%292+%3A+1+%28D%291+%3A+2+Open+solution",
+    "qr_key": "MAIN_Q12",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q12",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 282,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 28th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml7yv121?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=For+a+transparent+prism%2C+if+the+angle+of+minimum+deviation+is+equal+to+its+refracting+angle%2C+the+refractive+index+of+the+prism+satisfies.+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q15",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q15",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 283,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 24th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml98p4zc?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+exit+surface+of+a+prism+with+refractive+index+is+coated+with+a+material+having+refractive+index+.+When+this+prism+is+set+for+minimum+angle+of+deviation%2C+it+exactly+meets+the+condition+of+critical+angle.+The+prism+angle+is+.+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q19",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q19",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 284,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 23rd January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml8t8nl4?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+thin+prism+with+angle+of+refractive+index+1.72+is+combined+with+another+prism+of+refractive+index+1.9+to+produce+dispersion+without+deviation.+The+angle+of+second+prism+is+.+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q21",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q21",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 285,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 22nd January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml89h6ds?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Consider+an+equilateral+prism+%28refractive+index+%29.+A+ray+of+light+is+incident+on+its+one+surface+at+a+certain+angle+.+If+the+emergent+ray+is+found+to+graze+along+the+other+surface+then+the+angle+of+refraction+at+the+incident+surface+is+close+to+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q25",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q25",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 286,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 21st January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml7sny68?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=As+shown+in+the+diagram%2C+when+the+incident+ray+is+parallel+to+base+of+the+prism%2C+the+emergent+ray+grazes+along+the+second+surface.+If+refractive+index+of+the+material+of+prism+is+%2C+the+angle+of+prism+is.+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wi",
+    "qr_key": "MAIN_Q26",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q26",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 287,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 23rd January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml8t8pon?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+prism+of+angle+and+refractive+index+is+coated+with+thin+film+of+refractive+index+1.5+only+at+the+back+exit+surface.+To+have+total+internal+reflection+at+the+back+exit+surface+the+incident+angle+must+be+and+%28A%29between+and+%28B%29+%28C%29+%28D%29+Open+solution+Keep+practising+on+the+ExamGOAL",
+    "qr_key": "MAIN_Q281",
+    "q_html": "",
+    "ans_html": "Options (A), (B), (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q281",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "multi",
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 288,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 28th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6w9o91q?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+thin+prism+with+angle+made+of+glass+having+refractive+index+1.54+%2C+is+combined+with+another+thin+prism+made+of+glass+having+refractive+index+1.72+to+get+dispersion+without+deviation.+The+angle+of+the+prism+in+degrees+is+%28A%291.5+%28B%2916%2F3+%28C%293+%28D%294+Open+solution",
+    "qr_key": "MAIN_Q49",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q49",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 289,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 23rd January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6t9xufp?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+refractive+index+of+the+material+of+a+glass+prism+is+.+The+angle+of+minimum+deviation+is+equal+to+the+angle+of+the+prism.+What+is+the+angle+of+the+prism%3F+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q56",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q56",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 290,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 2nd April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9e5j3sx?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+suffers+minimum+deviation+when+incident+on+a+prism+having+angle+of+the+prism+equal+to+.+The+refractive+index+of+the+prism+material+is+.+The+angle+of+incidence+%28in+degrees%29+is__________+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+with+solutio",
+    "qr_key": "MAIN_Q224",
+    "q_html": "",
+    "ans_html": "45",
+    "slides": [],
+    "eg_key": "MAIN_Q224",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 45.0
+  },
+  {
+    "num": 291,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 5th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lv9s210z?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Given+below+are+two+statements+%3A+Statement+I+%3A+When+the+white+light+passed+through+a+prism%2C+the+red+light+bends+lesser+than+yellow+and+violet.+Statement+II+%3A+The+refractive+indices+are+different+for+different+wavelengths+in+dispersive+medium.+In+the+light+of+the+above+statements%2C",
+    "qr_key": "MAIN_Q68",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q68",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 292,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 27th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/jaoe38c1lsc2wpgx?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=If+the+refractive+index+of+the+material+of+a+prism+is+%2C+where+is+the+angle+of+prism+then+the+angle+of+minimum+deviation+will+be+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q74",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q74",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 293,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 6th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lvc57awz?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+refractive+index+of+prism+is+and+the+ratio+of+the+angle+of+minimum+deviation+to+the+angle+of+prism+is+one.+The+value+of+angle+of+prism+is+_________.+Open+solution",
+    "qr_key": "MAIN_Q227",
+    "q_html": "",
+    "ans_html": "60",
+    "slides": [],
+    "eg_key": "MAIN_Q227",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 60.0
+  },
+  {
+    "num": 294,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 30th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ldqv98p7?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+thin+prism+with+an+angle+and+made+of+glass+of+refractive+index+is+combined+with+another+prism+made+from+glass+of+refractive+index+to+produce+dispersion+without+average+deviation.+The+angle+of+prism+is+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q85",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q85",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 295,
+    "lec": 13,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 15th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lgnz1aoi?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+refractive+index+of+a+transparent+liquid+filled+in+an+equilateral+hollow+prism+is+.+The+angle+of+minimum+deviation+for+the+liquid+will+be+___________+.+Open+solution",
+    "qr_key": "MAIN_Q234",
+    "q_html": "",
+    "ans_html": "30",
+    "slides": [],
+    "eg_key": "MAIN_Q234",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 30.0
+  },
+  {
+    "num": 296,
+    "lec": 14,
+    "kind": "base",
+    "tag": "[IIT-JEE 2008]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lfxdi9ki?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+light+beam+travels+from+Region+I+to+Region+IV+with+refractive+indices+n+0+%2C+n+0+%2F2%2C+n+0+%2F6%2C+and+n+0+%2F8+respectively.+The+angle+of+incidence+%CE%B8+for+which+the+beam+just+misses+entering+Region+IV+is%3A",
+    "qr_key": "ADV_Q20",
+    "q_html": "A light beam travels from Region I to Region IV with refractive indices n<sub>0</sub>, n<sub>0</sub>/2, n<sub>0</sub>/6, and n<sub>0</sub>/8 respectively. The angle of incidence &theta; for which the beam just misses entering Region IV is:",
+    "ans_html": "(2) sin<sup>&minus;1</sup>(1/8)",
+    "slides": [
+      "F3_p54"
+    ],
+    "eg_key": "",
+    "opts": [
+      "sin<sup>&minus;1</sup>(3/4)",
+      "sin<sup>&minus;1</sup>(1/8)",
+      "sin<sup>&minus;1</sup>(1/4)",
+      "sin<sup>&minus;1</sup>(1/3)"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 297,
+    "lec": 14,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+point+source+is+at+a+depth+H+%3D+5+m+in+water+%28%CE%BC+w+%3D+4%2F3%29+below+air+%28%CE%BC+%3D+1%29.+Find%3A+%28a%29+Radius+R+of+the+circle+of+illuminance+%28b%29+Area+of+the+circle+of+illuminance",
+    "qr_key": "",
+    "q_html": "A point source is at a depth H = 5 m in water (&mu;<sub>w</sub> = 4/3) below air (&mu; = 1). Find:<br>(a) Radius R of the circle of illuminance &nbsp;(b) Area of the circle of illuminance",
+    "ans_html": "(a) R = <span class=\"frac\"><span class=\"fn\">15</span><span class=\"fd\">&radic;7</span></span> m; &nbsp;(b) <span class=\"frac\"><span class=\"fn\">225&pi;</span><span class=\"fd\">7</span></span> m<sup>2</sup>",
+    "slides": [
+      "F3_p57"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 298,
+    "lec": 14,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+fish+floats+with+its+eye+at+the+centre+of+an+opaque-walled+cylindrical+tank+of+diameter+30+cm+full+of+liquid+%28critical+angle+37%C2%B0%2C+sin+37%C2%B0+%3D+3%2F5%29.+At+what+maximum+depth+d+below+the+surface+must+the+fish+float+so+it+can+view+the+entire+space+above+the+liquid+surface%3F",
+    "qr_key": "",
+    "q_html": "A fish floats with its eye at the centre of an opaque-walled cylindrical tank of diameter 30 cm full of liquid (critical angle 37&deg;, sin 37&deg; = 3/5). At what maximum depth d below the surface must the fish float so it can view the entire space above the liquid surface?",
+    "ans_html": "(2) 20 cm",
+    "slides": [
+      "F3_p59"
+    ],
+    "eg_key": "",
+    "opts": [
+      "16 cm",
+      "20 cm",
+      "11.25 cm",
+      "25 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 299,
+    "lec": 14,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=On+the+surface+of+a+liquid+%28%CE%BC+%3D+%E2%88%9A2%29+lies+a+circular+ring+of+radius+R.+A+point+light+source+is+placed+at+a+depth+%E2%88%9A3+R+just+below+the+centre+of+the+ring%2C+and+a+ceiling+is+4R+above+the+liquid+surface.+If+the+radius+of+the+shadow+of+the+ring+on+the+ceiling+is+%CE%B1R%2C+find+%CE%B1.",
+    "qr_key": "",
+    "q_html": "On the surface of a liquid (&mu; = &radic;2) lies a circular ring of radius R. A point light source is placed at a depth &radic;3 R just below the centre of the ring, and a ceiling is 4R above the liquid surface. If the radius of the shadow of the ring on the ceiling is &alpha;R, find &alpha;.",
+    "ans_html": "&alpha; = 5",
+    "slides": [
+      "F3_p60"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 300,
+    "lec": 14,
+    "kind": "base",
+    "tag": "[JEE Adv. 2014]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l17iv9bh?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+point+source+S+is+placed+at+the+bottom+of+a+transparent+block+of+height+10+mm+and+refractive+index+2.72+immersed+in+a+lower-index+liquid.+Light+emerging+from+the+top+of+the+block+into+the+liquid+forms+a+circular+bright+spot+of+diameter+11.54+mm.+The+refractive+index+of+the+liqu",
+    "qr_key": "ADV_Q8",
+    "q_html": "A point source S is placed at the bottom of a transparent block of height 10 mm and refractive index 2.72 immersed in a lower-index liquid. Light emerging from the top of the block into the liquid forms a circular bright spot of diameter 11.54 mm. The refractive index of the liquid is:",
+    "ans_html": "(3) 1.36",
+    "slides": [
+      "F3_p61"
+    ],
+    "eg_key": "",
+    "opts": [
+      "1.21",
+      "1.30",
+      "1.36",
+      "1.42"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  }
+]

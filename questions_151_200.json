@@ -1,0 +1,1204 @@
+[
+  {
+    "num": 151,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+biconcave+lens+%28%CE%BC+%3D+2%2C+R+1+%3D+20+cm%2C+R+2+%3D+30+cm%29+separates+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+3+%28right%29.+Point+object+O+1+is+placed+30+cm+left+of+the+lens%2C+and+point+object+O+2+is+placed+30+cm+right+of+the+lens.+Find+the+image+locations+v+1+and+v+2+.",
+    "qr_key": "",
+    "q_html": "A thin biconcave lens (&mu; = 2, R<sub>1</sub> = 20 cm, R<sub>2</sub> = 30 cm) separates &mu; = 1 (left) and &mu; = 3 (right). Point object O<sub>1</sub> is placed 30 cm left of the lens, and point object O<sub>2</sub> is placed 30 cm right of the lens. Find the image locations v<sub>1</sub> and v<sub>2</sub>.",
+    "ans_html": "v<sub>1</sub> = &minus;60 cm; &nbsp;v<sub>2</sub> = &minus;<span class=\"frac\"><span class=\"fn\">60</span><span class=\"fd\">7</span></span> cm",
+    "slides": [
+      "F2_p39"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 152,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=An+equiconvex+lens+%28%CE%BC+L+%3D+3%2F2%2C+R+1+%3D+R+2+%3D+20+cm%29+is+placed+in+a+surrounding+medium+of+refractive+index+%CE%BC+m+.+Find+its+focal+length+when%3A+%28a%29+%CE%BC+m+%3D+1+%28b%29+%CE%BC+m+%3D+4%2F3+%28c%29+%CE%BC+m+%3D+5%2F4+%28d%29+%CE%BC+m+%3D+2",
+    "qr_key": "",
+    "q_html": "An equiconvex lens (&mu;<sub>L</sub> = 3/2, R<sub>1</sub> = R<sub>2</sub> = 20 cm) is placed in a surrounding medium of refractive index &mu;<sub>m</sub>. Find its focal length when:<br>(a) &mu;<sub>m</sub> = 1 &nbsp;(b) &mu;<sub>m</sub> = 4/3 &nbsp;(c) &mu;<sub>m</sub> = 5/4 &nbsp;(d) &mu;<sub>m</sub> = 2",
+    "ans_html": "(a) +20 cm; &nbsp;(b) +80 cm; &nbsp;(c) +50 cm; &nbsp;(d) &minus;40 cm",
+    "slides": [
+      "F2_p44"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 153,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=An+equiconcave+lens+%28%CE%BC+g+%3D+3%2F2%2C+R+1+%3D+R+2+%3D+20+cm%29+is+placed+in+a+surrounding+medium+of+refractive+index+%CE%BC+m+.+Find+its+focal+length+when%3A+%28a%29+%CE%BC+m+%3D+1+%28b%29+%CE%BC+m+%3D+4%2F3+%28c%29+%CE%BC+m+%3D+2",
+    "qr_key": "",
+    "q_html": "An equiconcave lens (&mu;<sub>g</sub> = 3/2, R<sub>1</sub> = R<sub>2</sub> = 20 cm) is placed in a surrounding medium of refractive index &mu;<sub>m</sub>. Find its focal length when:<br>(a) &mu;<sub>m</sub> = 1 &nbsp;(b) &mu;<sub>m</sub> = 4/3 &nbsp;(c) &mu;<sub>m</sub> = 2",
+    "ans_html": "(a) &minus;20 cm; &nbsp;(b) &minus;80 cm; &nbsp;(c) +40 cm",
+    "slides": [
+      "F2_p46"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 154,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+concavo-convex+lens+%28%CE%BC+L+%3D+3%2F2%2C+R+1+%3D+30+cm%2C+R+2+%3D+60+cm%29+is+placed+in+air.+Find+its+focal+length.",
+    "qr_key": "",
+    "q_html": "A concavo-convex lens (&mu;<sub>L</sub> = 3/2, R<sub>1</sub> = 30 cm, R<sub>2</sub> = 60 cm) is placed in air. Find its focal length.",
+    "ans_html": "F = +120 cm",
+    "slides": [
+      "F2_p47"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 155,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=An+equiconvex+lens+%28%CE%BC+L+%3D+3%2F2%2C+R+1+%3D+R+2+%3D+20+cm%29+is+placed+in+air.+Find+its+focal+length+F+and+power+P+%28in+terms+of+P+0+%29+for%3A+%28a%29+full+lens+%28b%29+cut+vertically+into+two+plano-convex+halves+%28c%29+cut+horizontally+along+principal+axis",
+    "qr_key": "",
+    "q_html": "An equiconvex lens (&mu;<sub>L</sub> = 3/2, R<sub>1</sub> = R<sub>2</sub> = 20 cm) is placed in air. Find its focal length F and power P (in terms of P<sub>0</sub>) for:<br>(a) full lens &nbsp;(b) cut vertically into two plano-convex halves &nbsp;(c) cut horizontally along principal axis",
+    "ans_html": "(a) 20 cm, P<sub>0</sub>; &nbsp;(b) 40 cm, P<sub>0</sub>/2; &nbsp;(c) 20 cm, P<sub>0</sub>",
+    "slides": [
+      "F2_p50"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 156,
+    "lec": 10,
+    "kind": "base",
+    "tag": "[JEE Main 2025]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9e5j8mr?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+of+refractive+index+%CE%BC+%3D+1.6+has+a+focal+length+of+12+cm+in+air.+Find+its+focal+length+when+immersed+in+water+%28%CE%BC+w+%3D+1.28%29.",
+    "qr_key": "MAIN_Q33",
+    "q_html": "A convex lens of refractive index &mu; = 1.6 has a focal length of 12 cm in air. Find its focal length when immersed in water (&mu;<sub>w</sub> = 1.28).",
+    "ans_html": "(2) 288 mm",
+    "slides": [
+      "F2_p51"
+    ],
+    "eg_key": "",
+    "opts": [
+      "355 mm",
+      "288 mm",
+      "555 mm",
+      "655 mm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 157,
+    "lec": 10,
+    "kind": "base",
+    "tag": "[JEE Main 2024]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/jaoe38c1lsf1dkee?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+biconvex+lens+of+refractive+index+%CE%BC+%3D+1.5+has+a+focal+length+of+20+cm+in+air.+What+will+be+its+focal+length+when+immersed+in+a+liquid+of+refractive+index+%CE%BC+%3D+1.6%3F",
+    "qr_key": "MAIN_Q73",
+    "q_html": "A biconvex lens of refractive index &mu; = 1.5 has a focal length of 20 cm in air. What will be its focal length when immersed in a liquid of refractive index &mu; = 1.6?",
+    "ans_html": "(2) &minus;160 cm",
+    "slides": [
+      "F2_p52"
+    ],
+    "eg_key": "",
+    "opts": [
+      "&minus;16 cm",
+      "&minus;160 cm",
+      "+160 cm",
+      "+16 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 158,
+    "lec": 10,
+    "kind": "base",
+    "tag": "[IIT-JEE 2012]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l223go41?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+biconvex+lens+is+formed+by+joining+two+thin+plano-convex+lenses+of+refractive+indices+n+1+%3D+1.5+and+n+2+%3D+1.2+with+curved+surface+radius+R+%3D+14+cm+each.+For+an+object+placed+at+u+%3D+%E2%88%9240+cm%2C+find+the+image+distance.",
+    "qr_key": "ADV_Q15",
+    "q_html": "A biconvex lens is formed by joining two thin plano-convex lenses of refractive indices n<sub>1</sub> = 1.5 and n<sub>2</sub> = 1.2 with curved surface radius R = 14 cm each. For an object placed at u = &minus;40 cm, find the image distance.",
+    "ans_html": "(2) 40.0 cm",
+    "slides": [
+      "F2_p53",
+      "F2_p54"
+    ],
+    "eg_key": "",
+    "opts": [
+      "&minus;280.0 cm",
+      "40.0 cm",
+      "21.5 cm",
+      "13.3 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 159,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+three-layer+symmetric+thin+lens+in+air+has+refractive+indices+3%2F2+%7C+6%2F5+%7C+8%2F5%2C+with+outer+radii+10+cm+%28left+convex%29+and+20+cm+%28right+convex%29+and+matching+inner+surface+radii+of+10+cm+and+20+cm.+Find+the+equivalent+focal+length.",
+    "qr_key": "",
+    "q_html": "A three-layer symmetric thin lens in air has refractive indices 3/2 | 6/5 | 8/5, with outer radii 10 cm (left convex) and 20 cm (right convex) and matching inner surface radii of 10 cm and 20 cm. Find the equivalent focal length.",
+    "ans_html": "F<sub>eq</sub> = <span class=\"frac\"><span class=\"fn\">100</span><span class=\"fd\">13</span></span> cm",
+    "slides": [
+      "F2_p55"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 160,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=An+equiconvex+lens+has+focal+length+F+%3D+20+cm.+An+object+of+height+2+mm+is+placed+at%3A+%28a%29+30+cm+%28b%29+60+cm+%28c%29+10+cm+%28d%29+40+cm+Find+the+image+location%2C+magnification%2C+and+nature+in+each+case.",
+    "qr_key": "",
+    "q_html": "An equiconvex lens has focal length F = 20 cm. An object of height 2 mm is placed at:<br>(a) 30 cm &nbsp;(b) 60 cm &nbsp;(c) 10 cm &nbsp;(d) 40 cm<br>Find the image location, magnification, and nature in each case.",
+    "ans_html": "(a) +60 cm, m = &minus;2 (Real); (b) +30 cm, m = &minus;1/2 (Real); (c) &minus;20 cm, m = +2 (Virtual); (d) +40 cm, m = &minus;1 (Real)",
+    "slides": [
+      "F2_p56",
+      "F2_p57"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 161,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 4th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnswhsvm?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+is+made+from+glass+material+having+refractive+index+of+1.4+with+same+radius+of+curvature+on+both+sides.+The+ratio+of+its+focal+length+and+radius+of+curvature+is+.+%28A%290.5+%28B%292.5+%28C%290.8+%28D%291.25+Open+solution",
+    "qr_key": "MAIN_Q9",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q9",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 162,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 28th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml81k59t?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+magnitudes+of+power+of+a+biconvex+lens+%28refractive+index+1.5%29+and+that+of+a+plano-concave+lens+%28refractive+index+%29+are+same.+If+the+curvature+of+planoconcave+lens+exactly+matches+with+the+curvature+of+back+surface+of+the+biconvex+lens%2C+then+ratio+of+radius+of+curvature+of+fro",
+    "qr_key": "MAIN_Q16",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q16",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 163,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 2nd April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnrripqb?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=If+sunlight+is+focused+on+a+paper+using+convex+lens%2C+it+starts+burning+the+paper+in+shortest+time+when+the+lens+is+kept+at+30+cm+above+the+paper.+If+the+radius+of+curvature+of+the+lens+is+60+cm+then+the+refractive+index+of+the+lens+material+is+.+The+value+of+is+________.+Open+sol",
+    "qr_key": "MAIN_Q215",
+    "q_html": "",
+    "ans_html": "20",
+    "slides": [],
+    "eg_key": "MAIN_Q215",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 20.0
+  },
+  {
+    "num": 164,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 28th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml81k4vp?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+of+refractive+index+1.5+and+focal+length+is+immersed+in+water.+The+difference+in+focal+lengths+of+the+given+lens+when+it+is+in+water+and+in+air+is+.+The+value+of+is+.+%28refractive+index+of+water+%29+Open+solution",
+    "qr_key": "MAIN_Q216",
+    "q_html": "",
+    "ans_html": "3",
+    "slides": [],
+    "eg_key": "MAIN_Q216",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 3.0
+  },
+  {
+    "num": 165,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 3rd April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9fnurkh?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+radii+of+curvature+for+a+thin+convex+lens+are+10+cm+and+15+cm+respectively.+The+focal+length+of+the+lens+is+12+cm+.+The+refractive+index+of+the+lens+material+is+%28A%291.4+%28B%291.8+%28C%291.5+%28D%291.2+Open+solution",
+    "qr_key": "MAIN_Q37",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q37",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 166,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 2nd April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9e5j343?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+bi-convex+lens+has+radius+of+curvature+of+both+the+surfaces+same+as+.+If+this+lens+is+required+to+be+replaced+by+another+convex+lens+having+different+radii+of+curvatures+on+both+sides+%2C+without+any+change+in+lens+power+then+possible+combination+of+and+is+%3A+%28A%29+and+%28B%29+and+%28C%29+a",
+    "qr_key": "MAIN_Q39",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q39",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 167,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 29th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6qirea3?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+made+of+glass+%28refractive+index+%3D+1.5%29+has+focal+length+24+cm+in+air.+When+it+is+totally+immersed+in+water+%28refractive+index+%3D+1.33%29%2C+its+focal+length+changes+to+%28A%2996+cm+%28B%2972+cm+%28C%2924+cm+%28D%2948+cm+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+",
+    "qr_key": "MAIN_Q42",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q42",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 168,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 29th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6qjj7l4?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+identical+symmetric+double+convex+lenses+of+focal+length+f+are+cut+into+two+equal+parts+L1%2C+L2+by+AB+plane+and+L3%2C+L4+by+XY+plane+as+shown+in+figure+respectively.+The+ratio+of+focal+lengths+of+lenses+L1+and+L3+is+%28A%291+%3A+2+%28B%291+%3A+1+%28C%292+%3A+1+%28D%291+%3A+4+Open+solution+Keep+practisi",
+    "qr_key": "MAIN_Q44",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q44",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 169,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 24th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6ulv97p?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=What+is+the+relative+decrease+in+focal+length+of+a+lens+for+an+increase+in+optical+power+by+0.1+D+from+2.5D+%3F+%5B%27D%27+stands+for+dioptre%5D+%28A%290.04+%28B%290.1+%28C%290.40+%28D%290.01+Open+solution",
+    "qr_key": "MAIN_Q52",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q52",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 170,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 24th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6ulvj41?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+plano-convex+lens+having+radius+of+curvature+of+first+surface+2+cm+exhibits+focal+length+of+in+air.+Another+plano-convex+lens+with+first+surface+radius+of+curvature+3+cm+has+focal+length+of+when+it+is+immersed+in+a+liquid+of+refractive+index+1.2.+If+both+the+lenses+are+made+of+",
+    "qr_key": "MAIN_Q54",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q54",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 171,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 22nd January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6rp6kqq?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+symmetric+thin+biconvex+lens+is+cut+into+four+equal+parts+by+two+planes+and+as+shown+in+figure.+If+the+power+of+original+lens+is+4D+then+the+power+of+a+part+of+the+divided+lens+is+%28A%292D+%28B%298D+%28C%294D+%28D%29D+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+with+so",
+    "qr_key": "MAIN_Q60",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q60",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 172,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 6th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lvb29ea0?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=For+the+thin+convex+lens%2C+the+radii+of+curvature+are+at+and+respectively.+The+focal+length+of+the+lens+is+.+The+refractive+index+of+the+material+is+%3A+%28A%291.2+%28B%291.5+%28C%291.4+%28D%291.8+Open+solution",
+    "qr_key": "MAIN_Q67",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q67",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 173,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 13th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lgp15k55?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+bi+convex+lens+of+focal+length+is+cut+in+two+identical+parts+along+a+plane+perpendicular+to+the+principal+axis.+The+power+of+each+lens+after+cut+is+____________+D.+Open+solution",
+    "qr_key": "MAIN_Q235",
+    "q_html": "",
+    "ans_html": "5",
+    "slides": [],
+    "eg_key": "MAIN_Q235",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 5.0
+  },
+  {
+    "num": 174,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 11th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lguyv1k7?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+radius+of+curvature+of+each+surface+of+a+convex+lens+having+refractive+index+1.8+is+.+The+lens+is+now+immersed+in+a+liquid+of+refractive+index+1.5+.+The+ratio+of+power+of+lens+in+air+to+its+power+in+the+liquid+will+be+.+The+value+of+is+_________.+Open+solution",
+    "qr_key": "MAIN_Q239",
+    "q_html": "",
+    "ans_html": "4",
+    "slides": [],
+    "eg_key": "MAIN_Q239",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 4.0
+  },
+  {
+    "num": 175,
+    "lec": 10,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 24th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1ldwruj9v?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+of+refractive+index+1.5+and+focal+length+18cm+in+air+is+immersed+in+water.+The+change+in+focal+length+of+the+lens+will+be+___________+cm.+%28Given+refractive+index+of+water+%29+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+with+solutions%2C+full+mock",
+    "qr_key": "MAIN_Q248",
+    "q_html": "",
+    "ans_html": "54",
+    "slides": [],
+    "eg_key": "MAIN_Q248",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 54.0
+  },
+  {
+    "num": 176,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=For+a+thin+convex+lens+of+focal+length+F+%3D+10+cm%2C+find+the+image+position+and+nature+for%3A+%28a%29+real+object+at+10+cm+to+the+left+%28b%29+virtual+object+at+10+cm+to+the+right",
+    "qr_key": "",
+    "q_html": "For a thin convex lens of focal length F = 10 cm, find the image position and nature for:<br>(a) real object at 10 cm to the left<br>(b) virtual object at 10 cm to the right",
+    "ans_html": "(a) &infin;; &nbsp;(b) +5 cm (real image)",
+    "slides": [
+      "F2_p71"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 177,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=For+a+thin+concave+lens+of+focal+length+F+%3D+20+cm%2C+an+object+of+height+2+mm+is+placed+20+cm+to+the+left.+Find+the+image+position%2C+transverse+magnification%2C+height%2C+and+nature.",
+    "qr_key": "",
+    "q_html": "For a thin concave lens of focal length F = 20 cm, an object of height 2 mm is placed 20 cm to the left. Find the image position, transverse magnification, height, and nature.",
+    "ans_html": "v = &minus;10 cm, m<sub>t</sub> = +1/2, h<sub>I</sub> = 1 mm; Virtual, Erect, Diminished",
+    "slides": [
+      "F2_p72"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 178,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=For+a+thin+concave+lens+of+focal+length+F+%3D+20+cm%2C+find+the+image+position+and+nature+for%3A+%28a%29+virtual+object+at+30+cm+to+the+right+%28b%29+virtual+object+at+20+cm+to+the+right",
+    "qr_key": "",
+    "q_html": "For a thin concave lens of focal length F = 20 cm, find the image position and nature for:<br>(a) virtual object at 30 cm to the right<br>(b) virtual object at 20 cm to the right",
+    "ans_html": "(a) &minus;60 cm (virtual); &nbsp;(b) &infin;",
+    "slides": [
+      "F2_p73"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 179,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[JEE Main 2019]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/wEzErLuc1SUAsMXI9fIcl?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+biconvex+lens+%28%CE%BC+g+%3D+3%2F2%2C+F+%3D+20+cm%29+forms+a+real+image+of+an+object+on+a+screen.+If+the+entire+setup+is+immersed+in+water%2C+what+happens+to+the+image+on+the+screen%3F",
+    "qr_key": "MAIN_Q149",
+    "q_html": "A biconvex lens (&mu;<sub>g</sub> = 3/2, F = 20 cm) forms a real image of an object on a screen. If the entire setup is immersed in water, what happens to the image on the screen?",
+    "ans_html": "(1) Image disappears",
+    "slides": [
+      "F2_p84"
+    ],
+    "eg_key": "",
+    "opts": [
+      "Image disappears",
+      "Magnified image is formed",
+      "Erect real image is formed",
+      "No change"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 180,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+%28%CE%BC+g+%3D+3%2F2%2C+focal+length+f+in+air%29+forms+a+real%2C+inverted%2C+magnified+image+of+an+object.+If+the+setup+is+immersed+in+water+%28%CE%BC+w+%3D+4%2F3%29%2C+which+statement%28s%29+is%2Fare+correct%3F",
+    "qr_key": "",
+    "q_html": "A convex lens (&mu;<sub>g</sub> = 3/2, focal length f in air) forms a real, inverted, magnified image of an object. If the setup is immersed in water (&mu;<sub>w</sub> = 4/3), which statement(s) is/are correct?",
+    "ans_html": "(1) and (3)",
+    "slides": [
+      "F2_p85"
+    ],
+    "eg_key": "",
+    "opts": [
+      "New focal length is 4f",
+      "New focal length is f/4",
+      "New image is virtual and magnified",
+      "New image is real, inverted, and smaller"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 181,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+linear+object+AB+of+length+10+cm+lies+along+the+principal+axis+of+a+convex+lens+of+focal+length+f+%3D+20+cm%2C+with+B+at+30+cm+left+and+A+at+40+cm+left+of+the+lens.+Tick+the+incorrect+statement%28s%29%3A",
+    "qr_key": "",
+    "q_html": "A linear object AB of length 10 cm lies along the principal axis of a convex lens of focal length f = 20 cm, with B at 30 cm left and A at 40 cm left of the lens. Tick the <b>incorrect</b> statement(s):",
+    "ans_html": "(1), (3) and (4)",
+    "slides": [
+      "F2_p86"
+    ],
+    "eg_key": "",
+    "opts": [
+      "Image length is smaller than 10 cm",
+      "Image length is larger than 10 cm",
+      "Image length is equal to 10 cm",
+      "If the middle portion of the lens is painted black, the image becomes smaller"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 182,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+convex+lens+%28%CE%BC+%3D+1.6%2C+R+1+%3D+10+cm%2C+R+2+%3D+5+cm%29+forms+an+image+of+an+object+placed+at+distance+u.+If+the+lens+is+reversed%2C+what+is+the+difference+in+image+position%3F",
+    "qr_key": "",
+    "q_html": "A thin convex lens (&mu; = 1.6, R<sub>1</sub> = 10 cm, R<sub>2</sub> = 5 cm) forms an image of an object placed at distance u. If the lens is reversed, what is the difference in image position?",
+    "ans_html": "(4) 0",
+    "slides": [
+      "F2_p87"
+    ],
+    "eg_key": "",
+    "opts": [
+      "0.4u",
+      "0.6u",
+      "0.8u",
+      "0"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 183,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[JEE Main 2019]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/9pEyUPYfJSQIhdzETR3rsa0w2w9jwzlyosq?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=From+a+linear+graph+of+magnification+m+versus+image+distance+v+for+a+thin+lens%2C+a+line+segment+has+horizontal+change+%CE%94v+%3D+b+and+vertical+change+%CE%94m+%3D+c.+Find+the+focal+length+of+the+lens.",
+    "qr_key": "MAIN_Q139",
+    "q_html": "From a linear graph of magnification m versus image distance v for a thin lens, a line segment has horizontal change &Delta;v = b and vertical change &Delta;m = c. Find the focal length of the lens.",
+    "ans_html": "(4) <span class=\"frac\"><span class=\"fn\">b</span><span class=\"fd\">c</span></span>",
+    "slides": [
+      "F2_p88"
+    ],
+    "eg_key": "",
+    "opts": [
+      "<span class=\"frac\"><span class=\"fn\">b<sup>2</sup>c</span><span class=\"fd\">a</span></span>",
+      "<span class=\"frac\"><span class=\"fn\">b<sup>2</sup></span><span class=\"fd\">ac</span></span>",
+      "<span class=\"frac\"><span class=\"fn\">a</span><span class=\"fd\">c</span></span>",
+      "<span class=\"frac\"><span class=\"fn\">b</span><span class=\"fd\">c</span></span>"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 184,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+plano-convex+lens+%28%CE%BC+%3D+3%2F2%2C+R+%3D+300+cm%29+has+its+plane+surface+reflecting+50%25+of+incident+light.+If+the+refracted+image+coincides+with+the+reflected+image+for+an+object+placed+at+distance+x+%28in+m%29%2C+find+x%2F4.",
+    "qr_key": "",
+    "q_html": "A thin plano-convex lens (&mu; = 3/2, R = 300 cm) has its plane surface reflecting 50% of incident light. If the refracted image coincides with the reflected image for an object placed at distance x (in m), find x/4.",
+    "ans_html": "3 (x = 12 m)",
+    "slides": [
+      "F2_p89"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 185,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+light+source+S+at+90+cm+left+of+a+convex+lens+%28f+%3D+20+cm%29+moves+rightward+at+10+cm%2Fs%2C+while+a+detector+D+moves+rightward+at+10+cm%2Fs+%28initially+90+cm+from+the+source%2C+with+the+lens+fixed+between+them%29.+At+what+time%28s%29+does+the+detector+record+maximum+intensity%3F",
+    "qr_key": "",
+    "q_html": "A light source S at 90 cm left of a convex lens (f = 20 cm) moves rightward at 10 cm/s, while a detector D moves rightward at 10 cm/s (initially 90 cm from the source, with the lens fixed between them). At what time(s) does the detector record maximum intensity?",
+    "ans_html": "(1) and (3)",
+    "slides": [
+      "F2_p90"
+    ],
+    "eg_key": "",
+    "opts": [
+      "3 s",
+      "4.5 s",
+      "6 s",
+      "Equal intensity at all times"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 186,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+equiconvex+lens+lies+on+the+x-axis.+For+an+object+at+O%28%E2%88%9220+cm%2C+1+cm%29%2C+the+image+is+formed+at+I%2825+cm%2C+%E2%88%922+cm%29.+Choose+the+correct+statement%28s%29+regarding+the+lens+position+x+and+focal+length+f%3A",
+    "qr_key": "",
+    "q_html": "A thin equiconvex lens lies on the x-axis. For an object at O(&minus;20 cm, 1 cm), the image is formed at I(25 cm, &minus;2 cm). Choose the correct statement(s) regarding the lens position x and focal length f:",
+    "ans_html": "(2) and (3)",
+    "slides": [
+      "F2_p91"
+    ],
+    "eg_key": "",
+    "opts": [
+      "x = 5 cm",
+      "x = &minus;5 cm",
+      "f = 10 cm",
+      "f = 15 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      1,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 187,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+plano-convex+lens+has+aperture+diameter+d+and+maximum+thickness+t+%28with+d+%3E%3E+t%29.+Find+the+radius+of+curvature+R+of+the+curved+surface.",
+    "qr_key": "",
+    "q_html": "A thin plano-convex lens has aperture diameter d and maximum thickness t (with d &gt;&gt; t). Find the radius of curvature R of the curved surface.",
+    "ans_html": "R = <span class=\"frac\"><span class=\"fn\">d<sup>2</sup></span><span class=\"fd\">8t</span></span>",
+    "slides": [
+      "F2_p92"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 188,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+plano-convex+lens+%28%CE%BC+%3D+1.5%29+has+maximum+thickness+1+mm+and+aperture+diameter+4+cm.+Find%3A+%28i%29+radius+of+curvature+R+%28ii%29+focal+length+F+in+air",
+    "qr_key": "",
+    "q_html": "A plano-convex lens (&mu; = 1.5) has maximum thickness 1 mm and aperture diameter 4 cm. Find:<br>(i) radius of curvature R &nbsp;(ii) focal length F in air",
+    "ans_html": "(i) 20 cm; &nbsp;(ii) 40 cm",
+    "slides": [
+      "F2_p93"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 189,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+L+1+%28F+1+%3D+20+cm%29+and+a+concave+lens+L+2+%28F+2+%3D+%E2%88%9220+cm%29+are+placed+coaxially+100+cm+apart.+A+point+object+O+is+placed+30+cm+to+the+left+of+L+1+.+Find+the+position+of+the+final+image.",
+    "qr_key": "",
+    "q_html": "A convex lens L<sub>1</sub> (F<sub>1</sub> = 20 cm) and a concave lens L<sub>2</sub> (F<sub>2</sub> = &minus;20 cm) are placed coaxially 100 cm apart. A point object O is placed 30 cm to the left of L<sub>1</sub>. Find the position of the final image.",
+    "ans_html": "&minus;<span class=\"frac\"><span class=\"fn\">40</span><span class=\"fd\">3</span></span> cm (left of L<sub>2</sub>)",
+    "slides": [
+      "F2_p94"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 190,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+L+1+%28F+1+%3D+20+cm%29+and+a+concave+lens+L+2+%28F+2+%3D+%E2%88%9220+cm%29+are+placed+coaxially+50+cm+apart.+A+point+object+O+is+placed+30+cm+to+the+left+of+L+1+.+Find+the+position+of+the+final+image.",
+    "qr_key": "",
+    "q_html": "A convex lens L<sub>1</sub> (F<sub>1</sub> = 20 cm) and a concave lens L<sub>2</sub> (F<sub>2</sub> = &minus;20 cm) are placed coaxially 50 cm apart. A point object O is placed 30 cm to the left of L<sub>1</sub>. Find the position of the final image.",
+    "ans_html": "+20 cm (right of L<sub>2</sub>)",
+    "slides": [
+      "F2_p95"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 191,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[JEE Main 2024]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lv3vegjv?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Three+coaxial+thin+lenses+have+focal+lengths+f+1+%3D+10+cm%2C+f+2+%3D+%E2%88%9210+cm%2C+and+f+3+%3D+30+cm+with+separations+d+12+%3D+5+cm+and+d+23+%3D+10+cm.+An+object+is+placed+at+u+%3D+%E2%88%9230+cm+from+the+first+lens.+Find+the+position+of+the+final+image.",
+    "qr_key": "MAIN_Q65",
+    "q_html": "Three coaxial thin lenses have focal lengths f<sub>1</sub> = 10 cm, f<sub>2</sub> = &minus;10 cm, and f<sub>3</sub> = 30 cm with separations d<sub>12</sub> = 5 cm and d<sub>23</sub> = 10 cm. An object is placed at u = &minus;30 cm from the first lens. Find the position of the final image.",
+    "ans_html": "(1) 30 cm right of third lens",
+    "slides": [
+      "F2_p96"
+    ],
+    "eg_key": "",
+    "opts": [
+      "30 cm (right of third lens)",
+      "15 cm (left of second lens)",
+      "30 cm (left of third lens)",
+      "15 cm (right of second lens)"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 192,
+    "lec": 11,
+    "kind": "base",
+    "tag": "[JEE Main 2024]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/luxwer8s?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+coaxial+biconvex+lenses+have+focal+lengths+f+1+%3D+10+cm+and+f+2+%3D+15+cm.+A+parallel+beam+incident+from+the+left+emerges+parallel+from+the+right.+Find+the+separation+d+between+the+lenses.",
+    "qr_key": "MAIN_Q63",
+    "q_html": "Two coaxial biconvex lenses have focal lengths f<sub>1</sub> = 10 cm and f<sub>2</sub> = 15 cm. A parallel beam incident from the left emerges parallel from the right. Find the separation d between the lenses.",
+    "ans_html": "(3) 25 cm",
+    "slides": [
+      "F2_p97"
+    ],
+    "eg_key": "",
+    "opts": [
+      "10 cm",
+      "15 cm",
+      "25 cm",
+      "35 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 193,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+%28f+%3D+10+cm%29+and+a+concave+lens+%28f+%3D+%E2%88%9220+cm%29+are+separated+by+distance+d.+An+object+O+is+placed+10+cm+to+the+left+of+the+convex+lens.+Find+d+so+that+the+final+image+coincides+with+O+itself.",
+    "qr_key": "",
+    "q_html": "A convex lens (f = 10 cm) and a concave lens (f = &minus;20 cm) are separated by distance d. An object O is placed 10 cm to the left of the convex lens. Find d so that the final image coincides with O itself.",
+    "ans_html": "(1) 10 cm",
+    "slides": [
+      "F2_p98"
+    ],
+    "eg_key": "",
+    "opts": [
+      "10 cm",
+      "20 cm",
+      "5 cm",
+      "25 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 194,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+%28F+%3D+%2B20+cm%29+and+a+concave+mirror+%28R+%3D+40+cm%29+are+placed+coaxially+100+cm+apart.+An+object+O+is+placed+30+cm+to+the+left+of+the+lens.+Find+the+location+of+the+final+image.",
+    "qr_key": "",
+    "q_html": "A convex lens (F = +20 cm) and a concave mirror (R = 40 cm) are placed coaxially 100 cm apart. An object O is placed 30 cm to the left of the lens. Find the location of the final image.",
+    "ans_html": "Coincides with object (30 cm left of lens)",
+    "slides": [
+      "F2_p99"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 195,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+lens+%28F+%3D+20+cm%29+and+a+convex+mirror+%28R+%3D+40+cm%29+are+separated+by+distance+d.+An+object+O+is+placed+30+cm+to+the+left+of+the+lens.+Find+the+values+of+d+so+that+the+final+image+coincides+with+O.",
+    "qr_key": "",
+    "q_html": "A convex lens (F = 20 cm) and a convex mirror (R = 40 cm) are separated by distance d. An object O is placed 30 cm to the left of the lens. Find the values of d so that the final image coincides with O.",
+    "ans_html": "d = 20 cm or d = 60 cm",
+    "slides": [
+      "F2_p100"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 196,
+    "lec": 11,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+concave+lens+%28F+%3D+%E2%88%9220+cm%29+and+a+plane+mirror+are+placed+coaxially+30+cm+apart.+A+point+object+O+is+placed+20+cm+to+the+left+of+the+lens.+Find+the+position+of+the+final+image+after+all+refractions+and+reflections.",
+    "qr_key": "",
+    "q_html": "A concave lens (F = &minus;20 cm) and a plane mirror are placed coaxially 30 cm apart. A point object O is placed 20 cm to the left of the lens. Find the position of the final image after all refractions and reflections.",
+    "ans_html": "<span class=\"frac\"><span class=\"fn\">140</span><span class=\"fd\">9</span></span> cm right of lens",
+    "slides": [
+      "F2_p101",
+      "F2_p102"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 197,
+    "lec": 11,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 2nd April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnrkxga0?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Refer+the+figure+given+below.+and+are+refractive+indices+of+air+and+lens+material.+The+height+of+image+will+be+_______+cm.+%28A%291+%28B%290.5+%28C%291.2+%28D%290.25+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapter-wise+PYQs+with+solutions%2C+full+mock+tests+and+analysis+for+JEE%2C+NEET%2C+GA",
+    "qr_key": "MAIN_Q13",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q13",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 198,
+    "lec": 11,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 24th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml98p4d0?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Five+persons+and+recorded+object+distance+and+image+distance+%28v%29+using+same+convex+lens+having+power+%2B5+D+as+and+respectively.+Identify+correct+statement+%28A%29Readings+recorded+by+and+persons+are+incorrect+%28B%29Readings+recorded+by+all+persons+are+correct+%28C%29Readings+recorded+by+pers",
+    "qr_key": "MAIN_Q18",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q18",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 199,
+    "lec": 11,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 23rd January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml8t8pu9?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=The+size+of+the+images+of+an+object%2C+formed+by+a+thin+lens+are+equal+when+the+object+is+placed+at+two+different+positions+8+cm+and+24+cm+from+the+lens.+The+focal+length+of+the+lens+is+cm.+Open+solution",
+    "qr_key": "MAIN_Q217",
+    "q_html": "",
+    "ans_html": "16",
+    "slides": [],
+    "eg_key": "MAIN_Q217",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 16.0
+  },
+  {
+    "num": 200,
+    "lec": 11,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 2nd April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9dunpax?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+slanted+object+is+placed+on+one+side+of+convex+lens+as+shown+in+the+diagram.+The+image+is+formed+on+the+opposite+side.+Angle+made+by+the+image+with+principal+axis+is+%3A+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q41",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q41",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  }
+]

@@ -1,0 +1,330 @@
+[
+  {
+    "num": 351,
+    "lec": 16,
+    "kind": "base",
+    "tag": "[JEE Main 2021]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/HdFofjPu1YFoU6zcfJ1kmlvs1ls?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Three+rays+of+light%2C+red+%28R%29%2C+green+%28G%29%2C+and+blue+%28B%29%2C+are+incident+normally+on+face+PQ+of+a+right-angled+prism+PQR+%28%E2%88%A0Q+%3D+90%C2%B0%2C+%E2%88%A0R+%3D+45%C2%B0%29.+The+refractive+indices+for+red%2C+green%2C+and+blue+are+1.27%2C+1.42%2C+and+1.49+respectively.+The+colour%28s%29+emerging+out+of+face+PR+is%2Fare%3A",
+    "qr_key": "MAIN_Q116",
+    "q_html": "Three rays of light, red (R), green (G), and blue (B), are incident normally on face PQ of a right-angled prism PQR (&ang;Q = 90&deg;, &ang;R = 45&deg;). The refractive indices for red, green, and blue are 1.27, 1.42, and 1.49 respectively. The colour(s) emerging out of face PR is/are:",
+    "ans_html": "(2) red",
+    "slides": [
+      "F3_p153"
+    ],
+    "eg_key": "",
+    "opts": [
+      "green",
+      "red",
+      "blue and green",
+      "blue"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 352,
+    "lec": 16,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=The+angle+of+a+thin+prism+is+5%C2%B0+and+its+refractive+indices+for+red+and+violet+colours+are+1.5+and+1.6+respectively.+The+angular+dispersion+produced+by+the+prism+is%3A",
+    "qr_key": "",
+    "q_html": "The angle of a thin prism is 5&deg; and its refractive indices for red and violet colours are 1.5 and 1.6 respectively. The angular dispersion produced by the prism is:",
+    "ans_html": "(C) 0.5&deg;",
+    "slides": [
+      "F3_p158"
+    ],
+    "eg_key": "",
+    "opts": [
+      "7.75&deg;",
+      "5&deg;",
+      "0.5&deg;",
+      "0.17&deg;"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 353,
+    "lec": 16,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=The+apex+angle+of+a+prism+is+10%C2%B0%2C+and+its+refractive+indices+for+red+and+violet+light+are+1.51+and+1.52+respectively.+Find+the+dispersive+power+of+the+prism.",
+    "qr_key": "",
+    "q_html": "The apex angle of a prism is 10&deg;, and its refractive indices for red and violet light are 1.51 and 1.52 respectively. Find the dispersive power of the prism.",
+    "ans_html": "<span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">103</span></span> &approx; 0.0194",
+    "slides": [
+      "F3_p159"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 354,
+    "lec": 16,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Two+thin+prisms+of+flint+glass+with+refracting+angles+of+6%C2%B0+and+8%C2%B0+respectively+possess+dispersive+powers+in+the+ratio%3A",
+    "qr_key": "",
+    "q_html": "Two thin prisms of flint glass with refracting angles of 6&deg; and 8&deg; respectively possess dispersive powers in the ratio:",
+    "ans_html": "(C) 1 : 1",
+    "slides": [
+      "F3_p160"
+    ],
+    "eg_key": "",
+    "opts": [
+      "4 : 3",
+      "3 : 4",
+      "1 : 1",
+      "9 : 16"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 355,
+    "lec": 16,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Two+inverted+small-angle+prisms+A+%28A+1+%3D+6%C2%B0%2C+n+v+%3D+1.6%2C+n+r+%3D+1.4%29+and+B+%28A+2+%2C+n+v+%3D+2.15%2C+n+r+%3D+1.85%29+are+placed+in+contact.+%281%29+If+A+2+%3D+5%C2%B0%2C+find+total+deviation+and+angular+dispersion.+%282%29+Find+A+2+for+an+achromatic+combination+%28%CE%B8+net+%3D+0%29.+%283%29+Find+A+2+for+a+direct-vision+co",
+    "qr_key": "",
+    "q_html": "Two inverted small-angle prisms A (A<sub>1</sub> = 6&deg;, n<sub>v</sub> = 1.6, n<sub>r</sub> = 1.4) and B (A<sub>2</sub>, n<sub>v</sub> = 2.15, n<sub>r</sub> = 1.85) are placed in contact.<br>(1) If A<sub>2</sub> = 5&deg;, find total deviation and angular dispersion.<br>(2) Find A<sub>2</sub> for an achromatic combination (&theta;<sub>net</sub> = 0).<br>(3) Find A<sub>2</sub> for a direct-vision combination (&delta;<sub>net</sub> = 0).",
+    "ans_html": "(1) &delta;<sub>net</sub> = 2&deg;, &theta;<sub>net</sub> = 0.3&deg;; &nbsp;(2) A<sub>2</sub> = 4&deg;; &nbsp;(3) A<sub>2</sub> = 3&deg;",
+    "slides": [
+      "F3_p164"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 356,
+    "lec": 16,
+    "kind": "base",
+    "tag": "[JEE Main 2022]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l6ko6d13?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+thin+prism+of+angle+6%C2%B0+and+n+y+%3D+1.5+is+combined+inverted+with+another+prism+of+angle+5%C2%B0+and+n+y+%3D+1.55+so+that+the+combination+produces+no+dispersion.+If+the+net+average+deviation+is+%281%2Fx%29%C2%B0%2C+find+x.",
+    "qr_key": "MAIN_Q254",
+    "q_html": "A thin prism of angle 6&deg; and n<sub>y</sub> = 1.5 is combined inverted with another prism of angle 5&deg; and n<sub>y</sub> = 1.55 so that the combination produces no dispersion. If the net average deviation is (1/x)&deg;, find x.",
+    "ans_html": "x = 4 (&delta;<sub>net</sub> = 0.25&deg;)",
+    "slides": [
+      "F3_p165"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 357,
+    "lec": 16,
+    "kind": "base",
+    "tag": "[JEE Main 2021]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/LePIrgEVSq7Vo88tKB1kmiq5f62?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+deviation+of+2%C2%B0+is+produced+in+the+yellow+ray+when+prisms+of+crown+and+flint+glass+are+achromatically+combined.+Taking+dispersive+powers+0.02+and+0.03+and+yellow+refractive+indices+1.5+and+1.6+respectively%2C+the+refracting+angle+of+the+crown+glass+prism+is+___%C2%B0+%28nearest+integer%29",
+    "qr_key": "MAIN_Q270",
+    "q_html": "A deviation of 2&deg; is produced in the yellow ray when prisms of crown and flint glass are achromatically combined. Taking dispersive powers 0.02 and 0.03 and yellow refractive indices 1.5 and 1.6 respectively, the refracting angle of the crown glass prism is ___&deg; (nearest integer).",
+    "ans_html": "12&deg;",
+    "slides": [
+      "F3_p166"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 358,
+    "lec": 16,
+    "kind": "base",
+    "tag": "[JEE Main 2022]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l6dyxoaa?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Which+of+the+following+statements+is+correct%3F",
+    "qr_key": "MAIN_Q95",
+    "q_html": "Which of the following statements is correct?",
+    "ans_html": "(1)",
+    "slides": [
+      "F3_p169"
+    ],
+    "eg_key": "",
+    "opts": [
+      "In a primary rainbow, observer sees red colour on the top and violet on the bottom",
+      "In a primary rainbow, observer sees violet colour on the top and red on the bottom",
+      "In a primary rainbow, light suffers total internal reflection twice before exiting water drops",
+      "Primary rainbow is less bright than secondary rainbow"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 359,
+    "lec": 16,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Consider+the+formation+of+primary+and+secondary+rainbows+as+seen+by+an+observer+on+earth.+The+order+of+colours+is%3A",
+    "qr_key": "",
+    "q_html": "Consider the formation of primary and secondary rainbows as seen by an observer on earth. The order of colours is:",
+    "ans_html": "(1)",
+    "slides": [
+      "F3_p170"
+    ],
+    "eg_key": "",
+    "opts": [
+      "VIBGYOR from inside to outside for primary rainbow and ROYGBIV from inside to outside for secondary rainbow",
+      "VIBGYOR from inside to outside for primary rainbow and VIBGYOR from inside to outside for secondary rainbow",
+      "ROYGBIV from inside to outside for primary rainbow and VIBGYOR from inside to outside for secondary rainbow",
+      "ROYGBIV from inside to outside for primary rainbow and ROYGBIV from inside to outside for secondary rainbow"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 360,
+    "lec": 16,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 5th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnswhqiw?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+compound+microscope+is+designed+with+two+symmetric+biconvex+lenses.+The+objective+lens+is+cut+vertically%2C+creating+two+identical+plano-convex+lenses.+One+of+them+is+used+in+place+of+original+objective+lens.+To+retain+same+magnification+keeping+the+object+distance+unchanged%2C+the",
+    "qr_key": "MAIN_Q8",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q8",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 361,
+    "lec": 16,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 8th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lh00tbxb?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=In+a+reflecting+telescope%2C+a+secondary+mirror+is+used+to%3A+%28A%29make+chromatic+aberration+zero+%28B%29remove+spherical+aberration+%28C%29reduce+the+problem+of+mechanical+support+%28D%29move+the+eyepiece+outside+the+telescopic+tube+Open+solution",
+    "qr_key": "MAIN_Q81",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q81",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 362,
+    "lec": 16,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 30th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1ldr2gyi9?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+person+has+been+using+spectacles+of+power+dioptre+for+distant+vision+and+a+separate+reading+glass+of+power+dioptres.+What+is+the+least+distance+of+distinct+vision+for+this+person+%3A+%28A%2950+cm+%28B%2940+cm+%28C%2930+cm+%28D%2910+cm+Open+solution",
+    "qr_key": "MAIN_Q86",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q86",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 363,
+    "lec": 16,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 24th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1ldwr3l59?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=When+a+beam+of+white+light+is+allowed+to+pass+through+convex+lens+parallel+to+principal+axis%2C+the+different+colours+of+light+converge+at+different+points+on+the+principal+axis+after+refraction.+This+is+called+%3A+%28A%29Spherical+aberration+%28B%29Scattering+%28C%29Polarisation+%28D%29Chromatic+ab",
+    "qr_key": "MAIN_Q88",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q88",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  }
+]

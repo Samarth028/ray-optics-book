@@ -1,0 +1,1172 @@
+[
+  {
+    "num": 101,
+    "lec": 7,
+    "kind": "base",
+    "tag": "[JEE Main 2022]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l5bclls4?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+is+incident+at+an+angle+of+incidence+60%C2%B0+on+a+glass+slab+of+refractive+index+%E2%88%9A3.+After+refraction%2C+the+light+ray+emerges+out+from+the+opposite+parallel+face+with+a+lateral+shift+of+4%E2%88%9A3+cm.+The+thickness+of+the+glass+slab+is+___+cm.",
+    "qr_key": "MAIN_Q262",
+    "q_html": "A ray of light is incident at an angle of incidence 60&deg; on a glass slab of refractive index &radic;3. After refraction, the light ray emerges out from the opposite parallel face with a lateral shift of 4&radic;3 cm. The thickness of the glass slab is ___ cm.",
+    "ans_html": "12 cm",
+    "slides": [
+      "F1_p170"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 102,
+    "lec": 7,
+    "kind": "base",
+    "tag": "[JEE Adv. 2016]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/KMGJdqZqoMZY511F7g1klf19lfc?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+transparent+slab+of+thickness+d+has+a+refractive+index+n%28z%29+that+increases+with+z+%28vertical+distance+measured+from+the+top%29.+The+slab+is+placed+between+two+uniform+media+of+refractive+indices+n+1+and+n+2+%28%3E+n+1+%29.+A+ray+enters+from+medium+1+at+angle+%CE%B8+i+and+emerges+into+medium+",
+    "qr_key": "ADV_Q45",
+    "q_html": "A transparent slab of thickness d has a refractive index n(z) that increases with z (vertical distance measured from the top). The slab is placed between two uniform media of refractive indices n<sub>1</sub> and n<sub>2</sub> (&gt; n<sub>1</sub>). A ray enters from medium 1 at angle &theta;<sub>i</sub> and emerges into medium 2 at angle &theta;<sub>f</sub> with a lateral displacement l. Which of the following statement(s) is/are true?",
+    "ans_html": "(1), (3) and (4)",
+    "slides": [
+      "F1_p172"
+    ],
+    "eg_key": "",
+    "opts": [
+      "n<sub>1</sub> sin&theta;<sub>i</sub> = n<sub>2</sub> sin&theta;<sub>f</sub>",
+      "n<sub>1</sub> sin&theta;<sub>i</sub> = (n<sub>2</sub> &minus; n<sub>1</sub>) sin&theta;<sub>f</sub>",
+      "l is independent of n<sub>2</sub>",
+      "l is dependent on n(z)"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 103,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 8th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnsik6ow?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Light+ray+incident+along+a+vector+emerges+out+along+vector+as+shown+in+the+figure+below.+The+value+of+is+.+%28A%291.6+%28B%290.16+%28C%2911.6+%28D%2916+Open+solution",
+    "qr_key": "MAIN_Q2",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q2",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 104,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 7th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9e3ql22?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Given+below+are+two+statements%3A+one+is+labelled+as+Assertion+%28A%29+and+the+other+is+labelled+as+Reason+%28R%29.+Assertion+%28A%29%3A+Refractive+index+of+glass+is+higher+than+that+of+air.+Reason+%28R%29%3A+Optical+density+of+a+medium+is+directly+proportionate+to+its+mass+density+which+results+in+a+",
+    "qr_key": "MAIN_Q29",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q29",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 105,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 23rd January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6srn515?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=What+is+the+lateral+shift+of+a+ray+refracted+through+a+parallel-sided+glass+slab+of+thickness+%27+%27+in+terms+of+the+angle+of+incidence+%27+%27+and+angle+of+refraction+%27+%27%2C+if+the+glass+slab+is+placed+in+air+medium%3F+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution+Keep+practising+on+the+ExamGOAL+app+Chapt",
+    "qr_key": "MAIN_Q57",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q57",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 106,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 29th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6qn64tk?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+light+beams+fall+on+a+transparent+material+block+at+point+1+and+2+with+angle+and+%2C+respectively%2C+as+shown+in+figure.+After+refraction%2C+the+beams+intersect+at+point+3+which+is+exactly+on+the+interface+at+other+end+of+the+block.+Given+%3A+the+distance+between+1+and+2%2C+and+.+where",
+    "qr_key": "MAIN_Q225",
+    "q_html": "",
+    "ans_html": "6",
+    "slides": [],
+    "eg_key": "MAIN_Q225",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 6.0
+  },
+  {
+    "num": 107,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 4th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/lv2erzev?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+light+ray+is+incident+on+a+glass+slab+of+thickness+and+refractive+index+The+angle+of+incidence+is+equal+to+the+critical+angle+for+the+glass+slab+with+air.+The+lateral+displacement+of+ray+after+passing+through+glass+slab+is+______+.+%28Given+%29+Open+solution",
+    "qr_key": "MAIN_Q228",
+    "q_html": "",
+    "ans_html": "2",
+    "slides": [],
+    "eg_key": "MAIN_Q228",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 2.0
+  },
+  {
+    "num": 108,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 6th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lh24ps5y?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+monochromatic+light+wave+with+wavelength+and+frequency+in+air+enters+another+medium.+If+the+angle+of+incidence+and+angle+of+refraction+at+the+interface+are+and+respectively%2C+then+the+wavelength+and+frequency+of+the+refracted+wave+are%3A+%28A%29+%28B%29+%28C%29+%28D%29+Open+solution",
+    "qr_key": "MAIN_Q82",
+    "q_html": "",
+    "ans_html": "Option (D)",
+    "slides": [],
+    "eg_key": "MAIN_Q82",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 109,
+    "lec": 7,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 25th January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lduievhj?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+ray+of+light+is+incident+from+air+on+a+glass+plate+having+thickness+cm+and+refractive+index+.+The+angle+of+incidence+of+a+ray+is+equal+to+the+critical+angle+for+glass-air+interface.+The+lateral+displacement+of+the+ray+when+it+passes+through+the+plate+is+____________+10+cm.+%28giv",
+    "qr_key": "MAIN_Q247",
+    "q_html": "",
+    "ans_html": "52",
+    "slides": [],
+    "eg_key": "MAIN_Q247",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 52.0
+  },
+  {
+    "num": 110,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+optical+power+P+of+a+spherical+refracting+surface+of+radius+of+curvature+R+%3D+20+cm+separating+%CE%BC+%3D+1+and+%CE%BC+%3D+2%3A+%28a%29+Ray+travels+from+%CE%BC+%3D+1+to+%CE%BC+%3D+2+%28convex+towards+%CE%BC+%3D+1%29.+%28b%29+Ray+travels+from+%CE%BC+%3D+2+to+%CE%BC+%3D+1+%28concave+towards+%CE%BC+%3D+2%29.",
+    "qr_key": "",
+    "q_html": "Find the optical power P of a spherical refracting surface of radius of curvature R = 20 cm separating &mu; = 1 and &mu; = 2:<br>(a) Ray travels from &mu; = 1 to &mu; = 2 (convex towards &mu; = 1).<br>(b) Ray travels from &mu; = 2 to &mu; = 1 (concave towards &mu; = 2).",
+    "ans_html": "(a) +5 D (converging); &nbsp;(b) +5 D (converging)",
+    "slides": [
+      "F1_p178"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 111,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+optical+power+P+%28and+converging%2Fdiverging+nature%29+of+a+spherical+surface+%28R+%3D+20+cm%2C+centre+C+on+left%29+separating%3A+%28a%29+%CE%BC+%3D+1.5+%28left%29+and+%CE%BC+%3D+2+%28right%29+%28b%29+%CE%BC+%3D+3+%28left%29+and+%CE%BC+%3D+2+%28right%29",
+    "qr_key": "",
+    "q_html": "Find the optical power P (and converging/diverging nature) of a spherical surface (R = 20 cm, centre C on left) separating:<br>(a) &mu; = 1.5 (left) and &mu; = 2 (right)<br>(b) &mu; = 3 (left) and &mu; = 2 (right)",
+    "ans_html": "(a) &minus;2.5 D (diverging); &nbsp;(b) +5 D (converging)",
+    "slides": [
+      "F1_p179"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 112,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+optical+power+P+of+a+spherical+surface+%28R+%3D+20+cm%2C+centre+C+on+right%29+separating%3A+%28a%29+%CE%BC+%3D+2+%28left%29+and+%CE%BC+%3D+4+%28right%29+%28b%29+%CE%BC+%3D+4+%28left%29+and+%CE%BC+%3D+2+%28right%29",
+    "qr_key": "",
+    "q_html": "Find the optical power P of a spherical surface (R = 20 cm, centre C on right) separating:<br>(a) &mu; = 2 (left) and &mu; = 4 (right)<br>(b) &mu; = 4 (left) and &mu; = 2 (right)",
+    "ans_html": "(a) +10 D (converging); &nbsp;(b) &minus;10 D (diverging)",
+    "slides": [
+      "F1_p180"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 113,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+location+and+nature+of+the+image+for+a+1+mm+tall+object+placed+30+cm+in+front+of+a+convex+spherical+refracting+surface+%28R+%3D+20+cm%29+separating+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.",
+    "qr_key": "",
+    "q_html": "Find the location and nature of the image for a 1 mm tall object placed 30 cm in front of a convex spherical refracting surface (R = 20 cm) separating &mu; = 1 (left) and &mu; = 2 (right).",
+    "ans_html": "v = +120 cm (in &mu; = 2), h<sub>I</sub> = &minus;2 mm; Real, Inverted, Enlarged",
+    "slides": [
+      "F1_p184"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 114,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+image+location+for+a+point+object+placed+20+cm+in+front+of+a+convex+spherical+refracting+surface+%28R+%3D+20+cm%29+separating+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.",
+    "qr_key": "",
+    "q_html": "Find the image location for a point object placed 20 cm in front of a convex spherical refracting surface (R = 20 cm) separating &mu; = 1 (left) and &mu; = 2 (right).",
+    "ans_html": "v = &infin;",
+    "slides": [
+      "F1_p185"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 115,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+image+location+and+nature+for+a+point+object+placed+10+cm+in+front+of+a+convex+spherical+refracting+surface+%28R+%3D+20+cm%29+separating+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.",
+    "qr_key": "",
+    "q_html": "Find the image location and nature for a point object placed 10 cm in front of a convex spherical refracting surface (R = 20 cm) separating &mu; = 1 (left) and &mu; = 2 (right).",
+    "ans_html": "v = &minus;40 cm (in &mu; = 1; virtual)",
+    "slides": [
+      "F1_p185"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 116,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+image+location+for+a+point+object+placed+30+cm+in+front+of+a+concave+spherical+refracting+surface+%28R+%3D+20+cm%29+separating+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.",
+    "qr_key": "",
+    "q_html": "Find the image location for a point object placed 30 cm in front of a concave spherical refracting surface (R = 20 cm) separating &mu; = 1 (left) and &mu; = 2 (right).",
+    "ans_html": "v = &minus;24 cm (in &mu; = 1)",
+    "slides": [
+      "F1_p187"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 117,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Find+the+point+of+intersection+of+refracted+rays+for+a+virtual+object+located+40+cm+to+the+right+of+a+convex+spherical+refracting+surface+%28R+%3D+20+cm%29+separating+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.",
+    "qr_key": "",
+    "q_html": "Find the point of intersection of refracted rays for a virtual object located 40 cm to the right of a convex spherical refracting surface (R = 20 cm) separating &mu; = 1 (left) and &mu; = 2 (right).",
+    "ans_html": "v = +<span class=\"frac\"><span class=\"fn\">80</span><span class=\"fd\">3</span></span> cm (in &mu; = 2; real image)",
+    "slides": [
+      "F1_p187"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 118,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thick+biconvex+lens+of+thickness+120+cm+and+refractive+index+%CE%BC+%3D+1.5+has+both+faces+spherical+with+R+%3D+20+cm%2C+placed+in+air+%28%CE%BC+%3D+1%29.+A+point+object+O+lies+inside+the+lens+at+30+cm+from+left+pole+P+1+%2890+cm+from+right+pole+P+2+%29.+Find+the+image+positions+seen+by+observers+O+1+%28l",
+    "qr_key": "",
+    "q_html": "A thick biconvex lens of thickness 120 cm and refractive index &mu; = 1.5 has both faces spherical with R = 20 cm, placed in air (&mu; = 1). A point object O lies inside the lens at 30 cm from left pole P<sub>1</sub> (90 cm from right pole P<sub>2</sub>). Find the image positions seen by observers O<sub>1</sub> (left) and O<sub>2</sub> (right).",
+    "ans_html": "O<sub>1</sub>: v<sub>1</sub> = &minus;40 cm from P<sub>1</sub>; &nbsp;O<sub>2</sub>: v<sub>2</sub> = +120 cm from P<sub>2</sub>",
+    "slides": [
+      "F1_p188"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 119,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+point+object+O+is+placed+in+air+%28%CE%BC+%3D+1%29+at+30+cm+in+front+of+a+convex+spherical+refracting+surface+%28R+%3D+20+cm%29+into+medium+%CE%BC+%3D+2.+A+concave+mirror+%28R+%3D+40+cm%29+faces+it+inside+%CE%BC+%3D+2+at+distance+d+from+the+pole.+Find+d+so+that+the+final+image+forms+at+the+object+itself+via+normal",
+    "qr_key": "",
+    "q_html": "A point object O is placed in air (&mu; = 1) at 30 cm in front of a convex spherical refracting surface (R = 20 cm) into medium &mu; = 2. A concave mirror (R = 40 cm) faces it inside &mu; = 2 at distance d from the pole. Find d so that the final image forms at the object itself via normal incidence on the mirror.",
+    "ans_html": "d = 160 cm",
+    "slides": [
+      "F1_p189"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 120,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=In+the+setup+of+the+previous+question+%28O+in+air+30+cm+from+convex+surface+R+%3D+20+cm+into+%CE%BC+%3D+2%2C+concave+mirror+R+%3D+40+cm+at+distance+d%29%2C+find+the+other+two+values+of+d+so+that+the+final+image+coincides+with+the+object+itself.",
+    "qr_key": "",
+    "q_html": "In the setup of the previous question (O in air 30 cm from convex surface R = 20 cm into &mu; = 2, concave mirror R = 40 cm at distance d), find the other two values of d so that the final image coincides with the object itself.",
+    "ans_html": "d = 120 cm (image at pole) or d = 80 cm (mirror facing left with C at 120 cm)",
+    "slides": [
+      "F1_p190"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 121,
+    "lec": 8,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+point+object+O+is+placed+in+air+at+2+m+from+a+convex+spherical+boundary+of+radius+of+curvature+1.0+m.+AB+is+the+principal+axis.+The+refractive+index+above+AB+is+1.6+and+below+AB+is+2.0.+The+separation+between+the+two+images+formed+due+to+refraction+at+the+spherical+surface+is%3A",
+    "qr_key": "",
+    "q_html": "A point object O is placed in air at 2 m from a convex spherical boundary of radius of curvature 1.0 m. AB is the principal axis. The refractive index above AB is 1.6 and below AB is 2.0. The separation between the two images formed due to refraction at the spherical surface is:",
+    "ans_html": "(1) 12 m",
+    "slides": [
+      "F1_p191"
+    ],
+    "eg_key": "",
+    "opts": [
+      "12 m",
+      "20 m",
+      "14 m",
+      "10 m"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 122,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 6th April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/mnswhwt0?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+spherical+interface+lens+of+radius+separates+two+media+of+refractive+indices+1+and+1.4+respectively+as+shown+in+the+figure+below.+A+point+source+is+placed+at+a+distance+of+in+front+of+spherical+interface.+The+magnitude+of+the+magnification+of+point+source+image+is+.+%28A%291.66+%28B%29",
+    "qr_key": "MAIN_Q4",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q4",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 123,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2026 (Online) 22nd January Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/ml89h83d?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+parallel+beam+of+light+travelling+in+air+%28refractive+index+1.0%29+is+incident+on+a+convex+spherical+glass+surface+of+radius+of+curvature+50+cm+.+Refractive+index+of+glass+is+1.5+.+The+rays+converge+to+a+point+at+a+distance+from+the+centre+of+the+curvature+of+the+spherical+surface",
+    "qr_key": "MAIN_Q218",
+    "q_html": "",
+    "ans_html": "100",
+    "slides": [],
+    "eg_key": "MAIN_Q218",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 100.0
+  },
+  {
+    "num": 124,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 2nd April Morning Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9dunqxp?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+spherical+surface+separates+two+media+of+refractive+indices+1+and+1.5+as+shown+in+figure.+Distance+of+the+image+of+an+object+%27+O+%27%2C+is+%3A+%28+C+is+the+center+of+curvature+of+the+spherical+surface+and+R+is+the+radius+of+curvature%29+%28A%290.24+m+left+to+the+spherical+surface+%28B%290.24+m+r",
+    "qr_key": "MAIN_Q40",
+    "q_html": "",
+    "ans_html": "Option (C)",
+    "slides": [],
+    "eg_key": "MAIN_Q40",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 125,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 29th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6qj7k1q?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+concave+refracting+surfaces+of+equal+radii+of+curvature+and+refractive+index+1.5+face+each+other+in+air+as+shown+in+figure.+A+point+object+O+is+placed+midway%2C+between+P+and+B.+The+separation+between+the+images+of+O%2C+formed+by+each+refracting+surface+is+%3A+%28A%290.124R+%28B%290.114R+%28",
+    "qr_key": "MAIN_Q43",
+    "q_html": "",
+    "ans_html": "Option (B)",
+    "slides": [],
+    "eg_key": "MAIN_Q43",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 126,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 28th January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6rke1xl?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=In+a+long+glass+tube%2C+mixture+of+two+liquids+A+and+B+with+refractive+indices+1.3+and+1.4+respectively%2C+forms+a+convex+refractive+meniscus+towards+A+.+If+an+object+placed+at+13+cm+from+the+vertex+of+the+meniscus+in+A+forms+an+image+with+a+magnification+of+%2C+then+the+radius+of+curv",
+    "qr_key": "MAIN_Q48",
+    "q_html": "",
+    "ans_html": "Option (A)",
+    "slides": [],
+    "eg_key": "MAIN_Q48",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "opt_style": "A",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 127,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2025 (Online) 3rd April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m9gxgbfv?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Light+from+a+point+source+in+air+falls+on+a+spherical+glass+surface+%28refractive+index%2C+and+radius+of+curvature+%29.+The+image+is+formed+at+a+distance+of+200+cm+from+the+glass+surface+inside+the+glass.+The+magnitude+of+distance+of+the+light+source+from+the+glass+surface+is+_________",
+    "qr_key": "MAIN_Q223",
+    "q_html": "",
+    "ans_html": "4",
+    "slides": [],
+    "eg_key": "MAIN_Q223",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 4.0
+  },
+  {
+    "num": 128,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2024 (Online) 31st January Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/jaoe38c1lsd8jsi1?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Light+from+a+point+source+in+air+falls+on+a+convex+curved+surface+of+radius+and+refractive+index+1.5.+If+the+source+is+located+at+from+the+convex+surface%2C+the+image+will+be+formed+at+________+from+the+object.+Open+solution",
+    "qr_key": "MAIN_Q230",
+    "q_html": "",
+    "ans_html": "200",
+    "slides": [],
+    "eg_key": "MAIN_Q230",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 200.0
+  },
+  {
+    "num": 129,
+    "lec": 8,
+    "kind": "pyq",
+    "tag": "JEE Main 2023 (Online) 8th April Evening Shift",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1lgyr4ix8?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+transparent+media+having+refractive+indices+1.0+and+1.5+are+separated+by+a+spherical+refracting+surface+of+radius+of+curvature+.+The+centre+of+curvature+of+surface+is+towards+denser+medium+and+a+point+object+is+placed+on+the+principal+axis+in+rarer+medium+at+a+distance+of+fro",
+    "qr_key": "MAIN_Q241",
+    "q_html": "",
+    "ans_html": "30",
+    "slides": [],
+    "eg_key": "MAIN_Q241",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "numeric",
+    "correct": [],
+    "num_ans": 30.0
+  },
+  {
+    "num": 130,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+point+object+is+placed+at+the+centre+of+a+glass+sphere+of+radius+6+cm+and+refractive+index+%CE%BC+%3D+1.5.+The+distance+of+the+virtual+image+from+the+surface+of+the+sphere+is%3A",
+    "qr_key": "",
+    "q_html": "A point object is placed at the centre of a glass sphere of radius 6 cm and refractive index &mu; = 1.5. The distance of the virtual image from the surface of the sphere is:",
+    "ans_html": "(3) 6 cm",
+    "slides": [
+      "F2_p4"
+    ],
+    "eg_key": "",
+    "opts": [
+      "2 cm",
+      "4 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 131,
+    "lec": 9,
+    "kind": "base",
+    "tag": "[JEE Main 2025]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/m6srn53b?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+spherical+surface+of+radius+R+separates+air+from+glass+%28%CE%BC+%3D+1.5%29+with+its+centre+of+curvature+C+lying+in+glass.+A+point+object+O+is+placed+in+air+and+its+real+image+I+is+formed+in+glass+such+that+PO+%3D+PI.+Find+the+distance+PO.",
+    "qr_key": "MAIN_Q58",
+    "q_html": "A spherical surface of radius R separates air from glass (&mu; = 1.5) with its centre of curvature C lying in glass. A point object O is placed in air and its real image I is formed in glass such that PO = PI. Find the distance PO.",
+    "ans_html": "(4) 5R",
+    "slides": [
+      "F2_p5"
+    ],
+    "eg_key": "",
+    "opts": [
+      "3R",
+      "1.5R",
+      "2R",
+      "5R"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 132,
+    "lec": 9,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+spherical+surface+of+radius+R+%3D+10+cm+separates+air+%28%CE%BC+%3D+1%29+from+a+medium+%28%CE%BC+%3D+1.5%29.+The+distance+between+a+point+object+O+%28at+distance+x+from+the+surface%29+and+its+real+image+I+is+1+m.+Find+x.",
+    "qr_key": "",
+    "q_html": "A convex spherical surface of radius R = 10 cm separates air (&mu; = 1) from a medium (&mu; = 1.5). The distance between a point object O (at distance x from the surface) and its real image I is 1 m. Find x.",
+    "ans_html": "(1) and (2) (40 cm or 50 cm)",
+    "slides": [
+      "F2_p6"
+    ],
+    "eg_key": "",
+    "opts": [
+      "40 cm",
+      "50 cm",
+      "60 cm",
+      "70 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 133,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thick+biconvex+lens+of+thickness+t+%3D+20+cm+and+refractive+index+%CE%BC+2+%3D+2+is+placed+in+air+%28%CE%BC+%3D+1%29.+Both+curved+surfaces+have+radius+of+curvature+R+%3D+9+cm.+A+point+object+O+is+placed+9+cm+left+of+pole+O+1+.+Find+the+distance+of+the+final+image+from+pole+O+2+.",
+    "qr_key": "",
+    "q_html": "A thick biconvex lens of thickness t = 20 cm and refractive index &mu;<sub>2</sub> = 2 is placed in air (&mu; = 1). Both curved surfaces have radius of curvature R = 9 cm. A point object O is placed 9 cm left of pole O<sub>1</sub>. Find the distance of the final image from pole O<sub>2</sub>.",
+    "ans_html": "(1) 9 cm",
+    "slides": [
+      "F2_p7"
+    ],
+    "eg_key": "",
+    "opts": [
+      "9 cm",
+      "20 cm",
+      "18 cm",
+      "infinity"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 134,
+    "lec": 9,
+    "kind": "base",
+    "tag": "[Multiple Correct]",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+glass+block+%28n+g+%3D+3%2F2%29+of+thickness+d+2+has+a+convex+left+face+of+radius+R+%3D+60+cm+and+a+silvered+flat+right+face.+A+point+object+O+is+placed+in+air+at+distance+d+1+left+of+the+convex+face.+Final+image+I+f+is+formed+after+all+refractions+and+reflections.+Choose+the+correct+sta",
+    "qr_key": "",
+    "q_html": "A glass block (n<sub>g</sub> = 3/2) of thickness d<sub>2</sub> has a convex left face of radius R = 60 cm and a silvered flat right face. A point object O is placed in air at distance d<sub>1</sub> left of the convex face. Final image I<sub>f</sub> is formed after all refractions and reflections. Choose the correct statement(s):",
+    "ans_html": "(1) and (2)",
+    "slides": [
+      "F2_p8",
+      "F2_p9"
+    ],
+    "eg_key": "",
+    "opts": [
+      "If d<sub>1</sub> = 120 cm, then I<sub>f</sub> coincides with O for any value of d<sub>2</sub>",
+      "If d<sub>1</sub> = 240 cm, then I<sub>f</sub> coincides with O only if d<sub>2</sub> = 360 cm",
+      "If d<sub>1</sub> = 240 cm, then I<sub>f</sub> coincides with O for all values of d<sub>2</sub>",
+      "If d<sub>1</sub> = 240 cm, then I<sub>f</sub> cannot coincide with O"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 135,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=Four+coaxial+spherical+surfaces+of+radii+R+%3D+20+cm%2C+30+cm%2C+40+cm%2C+and+50+cm+separate+media+of+refractive+indices+1%2C+5%2C+%CE%BC%2C+5%2C+and+4+with+consecutive+spacings+20+cm%2C+10+cm%2C+10+cm%2C+10+cm%2C+and+10+cm+from+point+object+O+to+the+observer.+Find+the+apparent+separation.",
+    "qr_key": "",
+    "q_html": "Four coaxial spherical surfaces of radii R = 20 cm, 30 cm, 40 cm, and 50 cm separate media of refractive indices 1, 5, &mu;, 5, and 4 with consecutive spacings 20 cm, 10 cm, 10 cm, 10 cm, and 10 cm from point object O to the observer. Find the apparent separation.",
+    "ans_html": "(1) 60 cm",
+    "slides": [
+      "F2_p10"
+    ],
+    "eg_key": "",
+    "opts": [
+      "60 cm",
+      "more than 60 cm",
+      "less than 60 cm",
+      "depends on &mu;"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      0
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 136,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+sphere+of+radius+R+and+refractive+index+%CE%BC+2+is+placed+in+a+medium+of+refractive+index+%CE%BC+1+.+Find+the+distance+x+of+a+point+object+from+the+surface+for+which+a+real+image+is+formed+equidistant+from+the+opposite+side+of+the+sphere.",
+    "qr_key": "",
+    "q_html": "A sphere of radius R and refractive index &mu;<sub>2</sub> is placed in a medium of refractive index &mu;<sub>1</sub>. Find the distance x of a point object from the surface for which a real image is formed equidistant from the opposite side of the sphere.",
+    "ans_html": "(2) <span class=\"frac\"><span class=\"fn\">&mu;<sub>1</sub></span><span class=\"fd\">&mu;<sub>2</sub> &minus; &mu;<sub>1</sub></span></span>R",
+    "slides": [
+      "F2_p11"
+    ],
+    "eg_key": "",
+    "opts": [
+      "<span class=\"frac\"><span class=\"fn\">&mu;<sub>2</sub></span><span class=\"fd\">&mu;<sub>2</sub> &minus; &mu;<sub>1</sub></span></span>R",
+      "<span class=\"frac\"><span class=\"fn\">&mu;<sub>1</sub></span><span class=\"fd\">&mu;<sub>2</sub> &minus; &mu;<sub>1</sub></span></span>R",
+      "<span class=\"frac\"><span class=\"fn\">&mu;<sub>2</sub> &minus; &mu;<sub>1</sub></span><span class=\"fd\">&mu;<sub>2</sub></span></span>R",
+      "<span class=\"frac\"><span class=\"fn\">&mu;<sub>2</sub> &minus; &mu;<sub>1</sub></span><span class=\"fd\">&mu;<sub>1</sub></span></span>R"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 137,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+transparent+cylinder+in+air+has+its+right+half+polished+to+act+as+a+mirror.+A+paraxial+ray+parallel+to+the+principal+axis+incident+from+the+left+exits+parallel+to+the+incident+ray.+Find+the+refractive+index+n+of+the+cylinder.",
+    "qr_key": "",
+    "q_html": "A transparent cylinder in air has its right half polished to act as a mirror. A paraxial ray parallel to the principal axis incident from the left exits parallel to the incident ray. Find the refractive index n of the cylinder.",
+    "ans_html": "n = 2",
+    "slides": [
+      "F2_p12"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 138,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+parallel+beam+of+diameter+d+is+incident+on+the+curved+surface+of+a+glass+hemisphere+%28%CE%BC+%3D+3%2F2%2C+radius+R+%3E%3E+d%29+in+air.+Find+the+diameter+of+the+beam+at+the+flat+base.",
+    "qr_key": "",
+    "q_html": "A parallel beam of diameter d is incident on the curved surface of a glass hemisphere (&mu; = 3/2, radius R &gt;&gt; d) in air. Find the diameter of the beam at the flat base.",
+    "ans_html": "(4) <span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> d",
+    "slides": [
+      "F2_p13"
+    ],
+    "eg_key": "",
+    "opts": [
+      "<span class=\"frac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> d",
+      "d",
+      "<span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">3</span></span>",
+      "<span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> d"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      3
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 139,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+glass+sphere+%28%CE%BC+%3D+2%2C+R+%3D+20+cm%29+is+placed+in+air.+A+point+object+O+is+located+30+cm+to+the+left+of+pole+P+1+.+Find+the+position+of+the+final+image+after+all+possible+refractions.",
+    "qr_key": "",
+    "q_html": "A glass sphere (&mu; = 2, R = 20 cm) is placed in air. A point object O is located 30 cm to the left of pole P<sub>1</sub>. Find the position of the final image after all possible refractions.",
+    "ans_html": "<span class=\"frac\"><span class=\"fn\">40</span><span class=\"fd\">3</span></span> cm right of P<sub>2</sub> (real)",
+    "slides": [
+      "F2_p14",
+      "F2_p15"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 140,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+glass+sphere+%28%CE%BC+%3D+2%2C+R+%3D+20+cm%29+is+placed+in+air.+A+point+object+O+is+located+10+cm+to+the+left+of+pole+P+1+.+Find+the+position+of+the+final+image+after+all+possible+refractions.",
+    "qr_key": "",
+    "q_html": "A glass sphere (&mu; = 2, R = 20 cm) is placed in air. A point object O is located 10 cm to the left of pole P<sub>1</sub>. Find the position of the final image after all possible refractions.",
+    "ans_html": "+40 cm right of P<sub>2</sub> (real)",
+    "slides": [
+      "F2_p16",
+      "F2_p17"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 141,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+hemispherical+lens+%28%CE%BC+%3D+2%2C+flat+left+face+P+1+%2C+curved+convex+right+face+P+2+with+R+2+%3D+20+cm%29+separates+air+%28%CE%BC+%3D+1%29+on+the+left+from+a+medium+%28%CE%BC+%3D+3%29+on+the+right.+A+point+object+O+lies+inside+the+lens+at+10+cm+from+both+P+1+and+P+2+.+Find+the+image+location+with+respect+to%3A+%28",
+    "qr_key": "",
+    "q_html": "A hemispherical lens (&mu; = 2, flat left face P<sub>1</sub>, curved convex right face P<sub>2</sub> with R<sub>2</sub> = 20 cm) separates air (&mu; = 1) on the left from a medium (&mu; = 3) on the right. A point object O lies inside the lens at 10 cm from both P<sub>1</sub> and P<sub>2</sub>. Find the image location with respect to:<br>(a) Observer O<sub>1</sub> (on the left) &nbsp;(b) Observer O<sub>2</sub> (on the right)",
+    "ans_html": "(a) &minus;5 cm from P<sub>1</sub> (inside lens); &nbsp;(b) &minus;12 cm from P<sub>2</sub> (inside lens)",
+    "slides": [
+      "F2_p18"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 142,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+spherical+surface+of+radius+R+%3D+20+cm+separates+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+2+%28right%29.+Find+the+focal+length+for+rays+travelling%3A+%28a%29+left+to+right+%28b%29+right+to+left",
+    "qr_key": "",
+    "q_html": "A convex spherical surface of radius R = 20 cm separates &mu; = 1 (left) and &mu; = 2 (right). Find the focal length for rays travelling:<br>(a) left to right &nbsp;(b) right to left",
+    "ans_html": "(a) +40 cm; &nbsp;(b) +20 cm",
+    "slides": [
+      "F2_p19",
+      "F2_p20"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 143,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+convex+spherical+surface+of+radius+R+%3D+20+cm+separates+%CE%BC+%3D+3+%28left%29+and+%CE%BC+%3D+3%2F2+%28right%29.+Find+the+focal+length+for+rays+travelling%3A+%28a%29+left+to+right+%28b%29+right+to+left",
+    "qr_key": "",
+    "q_html": "A convex spherical surface of radius R = 20 cm separates &mu; = 3 (left) and &mu; = 3/2 (right). Find the focal length for rays travelling:<br>(a) left to right &nbsp;(b) right to left",
+    "ans_html": "(a) &minus;20 cm; &nbsp;(b) &minus;40 cm",
+    "slides": [
+      "F2_p21"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 144,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+biconvex+lens+%28%CE%BC+%3D+2%2C+R+1+%3D+10+cm%2C+R+2+%3D+20+cm%29+separates+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+3+%28right%29.+A+point+object+O+is+placed+30+cm+to+the+left+of+the+lens.+Find%3A+%28a%29+location+of+the+image+%28b%29+focal+lengths+%28left-to-right+and+right-to-left%29",
+    "qr_key": "",
+    "q_html": "A thin biconvex lens (&mu; = 2, R<sub>1</sub> = 10 cm, R<sub>2</sub> = 20 cm) separates &mu; = 1 (left) and &mu; = 3 (right). A point object O is placed 30 cm to the left of the lens. Find:<br>(a) location of the image<br>(b) focal lengths (left-to-right and right-to-left)",
+    "ans_html": "(a) v = +180 cm; &nbsp;(b) F<sub>1</sub> = 60 cm, F<sub>2</sub> = 20 cm",
+    "slides": [
+      "F2_p24",
+      "F2_p25"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 145,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+biconcave+lens+%28%CE%BC+%3D+2%2C+R+1+%3D+20+cm%2C+R+2+%3D+10+cm%29+separates+%CE%BC+%3D+1+%28left%29+and+%CE%BC+%3D+3+%28right%29.+Find+the+focal+length+if+rays+come+from%3A+%28a%29+left+%28b%29+right",
+    "qr_key": "",
+    "q_html": "A thin biconcave lens (&mu; = 2, R<sub>1</sub> = 20 cm, R<sub>2</sub> = 10 cm) separates &mu; = 1 (left) and &mu; = 3 (right). Find the focal length if rays come from:<br>(a) left &nbsp;(b) right",
+    "ans_html": "(a) +60 cm; &nbsp;(b) +20 cm",
+    "slides": [
+      "F2_p26"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 146,
+    "lec": 9,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+thin+meniscus+lens+%28%CE%BC+%3D+3%2C+R+1+%3D+20+cm%2C+R+2+%3D+10+cm%2C+both+curved+rightward%29+separates+%CE%BC+%3D+2+%28left%29+and+%CE%BC+w+%3D+4%2F3+%28right%29.+A+point+object+O+is+placed+30+cm+to+the+left+of+the+lens.+Find%3A+%28a%29+Power+of+the+lens+%28b%29+Focal+lengths+%28both+directions%29+%28c%29+Image+location",
+    "qr_key": "",
+    "q_html": "A thin meniscus lens (&mu; = 3, R<sub>1</sub> = 20 cm, R<sub>2</sub> = 10 cm, both curved rightward) separates &mu; = 2 (left) and &mu;<sub>w</sub> = 4/3 (right). A point object O is placed 30 cm to the left of the lens. Find:<br>(a) Power of the lens &nbsp;(b) Focal lengths (both directions) &nbsp;(c) Image location",
+    "ans_html": "(a) &minus;<span class=\"frac\"><span class=\"fn\">35</span><span class=\"fd\">3</span></span> D; &nbsp;(b) &minus;<span class=\"frac\"><span class=\"fn\">80</span><span class=\"fd\">7</span></span> cm, &minus;<span class=\"frac\"><span class=\"fn\">120</span><span class=\"fd\">7</span></span> cm; &nbsp;(c) &minus;<span class=\"frac\"><span class=\"fn\">80</span><span class=\"fd\">11</span></span> cm",
+    "slides": [
+      "F2_p27"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 147,
+    "lec": 9,
+    "kind": "base",
+    "tag": "[JEE Adv. 2015]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/U0FVi0ivApUacjD3y91klmf2889?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=Two+identical+glass+rods+S+1+and+S+2+%28%CE%BC+%3D+1.5%29+have+one+convex+end+of+radius+of+curvature+R+%3D+10+cm.+They+are+placed+coaxially+with+their+curved+faces+facing+each+other%2C+separated+by+distance+d+in+air.+A+point+source+P+placed+inside+S+1+at+50+cm+from+its+curved+face+produces+a+be",
+    "qr_key": "ADV_Q48",
+    "q_html": "Two identical glass rods S<sub>1</sub> and S<sub>2</sub> (&mu; = 1.5) have one convex end of radius of curvature R = 10 cm. They are placed coaxially with their curved faces facing each other, separated by distance d in air. A point source P placed inside S<sub>1</sub> at 50 cm from its curved face produces a beam that becomes parallel inside S<sub>2</sub>. Find the distance d.",
+    "ans_html": "(2) 70 cm",
+    "slides": [
+      "F2_p29"
+    ],
+    "eg_key": "",
+    "opts": [
+      "60 cm",
+      "70 cm",
+      "80 cm",
+      "90 cm"
+    ],
+    "opt_style": "1",
+    "qmode": "single",
+    "correct": [
+      1
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 148,
+    "lec": 10,
+    "kind": "base",
+    "tag": "[IIT-JEE 2011]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1l2lg4psi?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+container+holds+water+%28%CE%BC+%3D+4%2F3%29+to+a+depth+of+18+cm.+An+oil+film+%28%CE%BC+%3D+7%2F4%29+forming+a+thin+plano-convex+lens+with+curved+upper+surface+R+%3D+6+cm+floats+on+the+water+surface.+A+point+source+S+is+placed+24+cm+above+the+water+surface.+The+final+image+is+formed+at+a+distance+x+cm+abo",
+    "qr_key": "ADV_Q65",
+    "q_html": "A container holds water (&mu; = 4/3) to a depth of 18 cm. An oil film (&mu; = 7/4) forming a thin plano-convex lens with curved upper surface R = 6 cm floats on the water surface. A point source S is placed 24 cm above the water surface. The final image is formed at a distance x cm above the bottom of the container. Find x.",
+    "ans_html": "x = 2 cm",
+    "slides": [
+      "F2_p36"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  },
+  {
+    "num": 149,
+    "lec": 10,
+    "kind": "base",
+    "tag": "[JEE Adv. 2014]",
+    "has_eg": true,
+    "sol_url": "https://questions.examside.com/past-years/jee/question/1ky3ynbr8?utm_source=pdf",
+    "google_url": "https://www.google.com/search?q=A+thin+transparent+film+of+refractive+index+n+1+%3D+1.4+coats+the+convex+spherical+surface+%28radius+R%29+of+a+glass+cylinder+of+refractive+index+n+2+%3D+1.5+placed+in+air.+Let+f+1+and+f+2+be+the+focal+lengths+for+rays+incident+from+the+air+side+and+cylinder+side+respectively.+Which+stat",
+    "qr_key": "ADV_Q49",
+    "q_html": "A thin transparent film of refractive index n<sub>1</sub> = 1.4 coats the convex spherical surface (radius R) of a glass cylinder of refractive index n<sub>2</sub> = 1.5 placed in air. Let f<sub>1</sub> and f<sub>2</sub> be the focal lengths for rays incident from the air side and cylinder side respectively. Which statement(s) is/are correct?",
+    "ans_html": "(1) and (3)",
+    "slides": [
+      "F2_p37"
+    ],
+    "eg_key": "",
+    "opts": [
+      "|f<sub>1</sub>| = 3R",
+      "|f<sub>1</sub>| = 2.8R",
+      "|f<sub>2</sub>| = 2R",
+      "|f<sub>2</sub>| = 1.4R"
+    ],
+    "opt_style": "1",
+    "qmode": "multi",
+    "correct": [
+      0,
+      2
+    ],
+    "num_ans": null
+  },
+  {
+    "num": 150,
+    "lec": 10,
+    "kind": "base",
+    "tag": "",
+    "has_eg": false,
+    "sol_url": "",
+    "google_url": "https://www.google.com/search?q=A+parallel+paraxial+beam+is+incident+on+a+thin+biconvex+lens+%28%CE%BC+A+%3D+3%2F2%2C+R+1+%3D+R+2+%3D+10+cm%29+attached+to+a+water+chamber+%28%CE%BC+B+%3D+4%2F3%2C+length+10+cm%29+ending+in+a+plane+surface+opening+into+air.+Find+the+position+of+the+focus+with+respect+to+the+point+of+entry.",
+    "qr_key": "",
+    "q_html": "A parallel paraxial beam is incident on a thin biconvex lens (&mu;<sub>A</sub> = 3/2, R<sub>1</sub> = R<sub>2</sub> = 10 cm) attached to a water chamber (&mu;<sub>B</sub> = 4/3, length 10 cm) ending in a plane surface opening into air. Find the position of the focus with respect to the point of entry.",
+    "ans_html": "17.5 cm",
+    "slides": [
+      "F2_p38"
+    ],
+    "eg_key": "",
+    "opts": [],
+    "opt_style": "A",
+    "qmode": "",
+    "correct": [],
+    "num_ans": null
+  }
+]
