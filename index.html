@@ -1,13 +1,699 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ray Optics — Interactive Solution Book (Q1–Q363)</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div id="app"></div>
-    <script src="./app.js" defer></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ray Optics — Interactive Solution Book (Q1–Q363)</title>
+<style>
+  :root {
+    --bg: #0b0f19; --card: #131926; --card-alt: #1b2436; --text: #f1f5f9;
+    --muted: #94a3b8; --border: #273248; --accent: #3b82f6; --accent-soft: rgba(59,130,246,0.16);
+    --green: #22c55e; --green-bg: rgba(34,197,94,0.14); --red-soft: rgba(239,68,68,0.16); --red-bd: #ef4444;
+    --gold: #facc15; --gold-bg: rgba(250,204,21,0.13); --amber-bd: #f59e0b;
+    --red: #b91c1c; --goog: #16a34a;
+  }
+  body.light {
+    --bg: #f1f5f9; --card: #ffffff; --card-alt: #f8fafc; --text: #0f172a;
+    --muted: #475569; --border: #cbd5e1; --accent: #1d4ed8; --accent-soft: rgba(29,78,216,0.1);
+    --green: #15803d; --green-bg: #dcfce7; --red-soft: #fee2e2; --red-bd: #dc2626;
+    --gold: #92400e; --gold-bg: #fef3c7; --amber-bd: #d97706;
+    --red: #991b1b; --goog: #15803d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .frac { display: inline-block; text-align: center; vertical-align: middle; margin: 0 2px; line-height: 1.05; font-size: 0.85em; white-space: nowrap; }
+  .fn { display: block; border-bottom: 1.2px solid currentColor; padding: 0 2px 1px; }
+  .fd { display: block; padding: 1px 2px 0; }
+  .vec { font-style: italic; font-weight: 700; text-decoration: overline; }
+  .hat { position: relative; display: inline-block; font-style: italic; font-weight: 700; }
+  .hat::after { content: "^"; position: absolute; top: -0.45em; left: 54%; transform: translateX(-50%); font-style: normal; font-weight: 700; font-size: 0.72em; line-height: 1; }
+
+  header { position: sticky; top: 0; z-index: 30; background: var(--card); border-bottom: 1px solid var(--border); padding: 10px 14px; }
+  .hdr-inner { max-width: 980px; margin: 0 auto; }
+  .hdr-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  h1 { font-size: 17px; margin: 0; letter-spacing: -0.2px; }
+  .sub { font-size: 11.5px; color: var(--muted); }
+  .theme-btn { background: var(--card-alt); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 5px 11px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .controls { display: flex; gap: 7px; margin-top: 8px; flex-wrap: wrap; align-items: center; }
+  #search { flex: 1 1 200px; padding: 7px 11px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 13px; outline: none; }
+  #search:focus { border-color: var(--accent); }
+  .flt-btn { padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card-alt); color: var(--muted); font-size: 11.5px; font-weight: 600; cursor: pointer; }
+  .flt-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .lec-bar { display: flex; gap: 5px; margin-top: 7px; overflow-x: auto; padding-bottom: 2px; }
+  .lec-chip { flex: 0 0 auto; padding: 3px 9px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 11px; font-weight: 600; cursor: pointer; }
+  .lec-chip.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+  main { max-width: 980px; margin: 12px auto 40px; padding: 0 12px; }
+  .stats { font-size: 12px; color: var(--muted); margin-bottom: 9px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px; margin-bottom: 11px; }
+  .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .q-pill { background: var(--red); color: #fff; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+  .lec-b { background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+  .pyq-b { background: var(--gold-bg); color: var(--gold); font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+  .mode-b { background: var(--card-alt); color: var(--muted); border: 1px solid var(--border); font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .q-body { font-size: 14.5px; margin-bottom: 9px; }
+  .eg-q-img { max-width: 100%; border-radius: 8px; display: block; margin: 4px 0 8px; }
+  body.light .eg-q-img { filter: invert(1) contrast(1.08); }
+
+  /* Interactive Options */
+  .opts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin: 8px 0 10px; }
+  .opts-row-compact { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 10px; }
+  .opt-btn { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; padding: 8px 11px; border-radius: 9px; border: 1.5px solid var(--border); background: var(--card-alt); color: var(--text); font-size: 13.5px; cursor: pointer; transition: border-color 0.12s, background 0.12s; }
+  .opts-row-compact .opt-btn { width: auto; min-width: 68px; justify-content: center; font-weight: 700; padding: 8px 16px; }
+  .opt-btn:hover { border-color: var(--accent); }
+  .opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.correct { border-color: var(--green); background: var(--green-bg); color: var(--green); font-weight: 700; }
+  .opt-btn.wrong { border-color: var(--red-bd); background: var(--red-soft); color: var(--red-bd); }
+  .opt-btn.missed { border: 2px dashed var(--amber-bd); }
+  .opt-lbl { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--bg); border: 1px solid var(--border); font-size: 12px; font-weight: 700; flex: 0 0 auto; }
+  .opt-btn.selected .opt-lbl { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .opt-btn.correct .opt-lbl { background: var(--green); color: #fff; border-color: var(--green); }
+  .opt-btn.wrong .opt-lbl { background: var(--red-bd); color: #fff; border-color: var(--red-bd); }
+  .num-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0 10px; }
+  .num-in { width: 150px; padding: 7px 10px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px; font-weight: 600; }
+  .feedback { font-size: 13px; font-weight: 700; margin: 2px 0 9px; }
+  .feedback.ok { color: var(--green); }
+  .feedback.no { color: var(--red-bd); }
+
+  .actions { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
+  .act-btn { background: var(--card-alt); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 11px; font-size: 12px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+  .act-btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .act-btn.check { background: #7c3aed; color: #fff; border-color: #7c3aed; }
+  .act-btn.goog { background: var(--goog); color: #fff; border-color: var(--goog); }
+
+  .ans-box { margin-top: 9px; background: var(--green-bg); border: 1px solid var(--green); border-radius: 8px; padding: 7px 11px; font-size: 14.5px; font-weight: 700; color: var(--green); display: none; }
+  .sol-box { margin-top: 9px; background: var(--card-alt); border: 1px solid var(--border); border-radius: 8px; padding: 11px; display: none; }
+  .sol-slide { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--border); margin-bottom: 9px; display: block; }
+  .eg-sol-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
+  .qr-wrap { background: #fff; padding: 6px; border-radius: 6px; display: inline-block; }
+  .qr-img { width: 96px; height: 96px; display: block; }
+  .eg-link { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 7px 14px; border-radius: 8px; }
+  .load-more { display: block; width: 100%; padding: 11px; border-radius: 10px; background: var(--card); border: 1px solid var(--border); color: var(--accent); font-weight: 700; cursor: pointer; margin-top: 8px; }
+  .topic-toggle-row { display: flex; align-items: center; gap: 8px; margin-top: 7px; flex-wrap: wrap; }
+  .topic-toggle-btn { padding: 5px 12px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .topic-toggle-btn:hover { background: var(--accent); color: #fff; }
+  .active-topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 11.5px; font-weight: 700; }
+  .active-topic-chip button { background: rgba(255,255,255,0.22); color: #fff; border: none; border-radius: 50%; width: 17px; height: 17px; font-size: 11px; line-height: 1; cursor: pointer; padding: 0; font-weight: 700; }
+  .topic-drawer { display: none; margin-top: 8px; padding: 10px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); max-height: 260px; overflow-y: auto; }
+  .topic-drawer.open { display: block; }
+  .topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px; }
+  .topic-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--card-alt); color: var(--text); font-size: 11.8px; font-weight: 600; cursor: pointer; }
+  .topic-item:hover { border-color: var(--accent); }
+  .topic-item.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .topic-cnt { flex: 0 0 auto; font-size: 10.8px; font-weight: 700; padding: 1px 6px; border-radius: 999px; background: var(--bg); color: var(--muted); }
+  .topic-item.active .topic-cnt { background: rgba(255,255,255,0.22); color: #fff; }
+  .topic-b { background: rgba(139,92,246,0.16); color: #c4b5fd; font-size: 10.5px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+  body.light .topic-b { background: #ede9fe; color: #5b21b6; }
+  .level-bar { display: flex; gap: 5px; margin-top: 7px; flex-wrap: wrap; align-items: center; }
+  .level-lbl { font-size: 11px; font-weight: 700; color: var(--muted); margin-right: 2px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .lv-btn { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 11.2px; font-weight: 700; cursor: pointer; }
+  .lv-btn:hover { border-color: var(--accent); color: var(--text); }
+  .lv-btn.active { background: #0f766e; color: #fff; border-color: #0f766e; }
+
+  /* 1. Bookmark button */
+  .bm-btn { margin-left: auto; background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 999px; padding: 3px 9px; font-size: 11.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+  .bm-btn:hover { border-color: var(--gold); color: var(--gold); }
+  .bm-btn.saved { background: var(--gold-bg); border-color: var(--gold); color: var(--gold); }
+
+  /* 2. Hide exam year / shift badge mode */
+  body.hide-badges .pyq-b { display: none !important; }
+  .hdr-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+
+  /* 3. Year filter bar */
+  .year-bar { display: flex; gap: 5px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .yr-lbl { font-size: 11px; font-weight: 700; color: var(--muted); margin-right: 2px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .yr-btn { padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 11px; font-weight: 700; cursor: pointer; }
+  .yr-btn:hover { border-color: var(--accent); color: var(--text); }
+  .yr-btn.active { background: #b45309; color: #fff; border-color: #b45309; }
+
+  /* 4. Collapsible Formula Cheat-Sheet drawer */
+  .formula-drawer { display: none; margin-top: 8px; padding: 11px 12px; border-radius: 10px; background: var(--bg); border: 1px solid var(--border); max-height: 290px; overflow-y: auto; }
+  .formula-drawer.open { display: block; }
+  .fm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 8px; }
+  .fm-card { background: var(--card-alt); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 11.8px; line-height: 1.5; }
+  .fm-card h4 { margin: 0 0 4px 0; font-size: 11.5px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.35px; }
+  .fm-card code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.2px; color: var(--text); }
+
+  /* 5. Pinch-friendly Lightbox Zoom */
+  .sol-slide, .eg-q-img { cursor: zoom-in; }
+  .lb-overlay { display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(0, 0, 0, 0.94); flex-direction: column; }
+  .lb-overlay.open { display: flex; }
+  .lb-bar { display: flex; justify-content: flex-end; align-items: center; gap: 8px; padding: 10px 14px; background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+  .lb-btn { background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 5px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .lb-btn:hover { background: #334155; }
+  .lb-stage { flex: 1; overflow: auto; -webkit-overflow-scrolling: touch; display: flex; align-items: flex-start; justify-content: center; padding: 12px; touch-action: pan-x pan-y pinch-zoom; }
+  .lb-img { max-width: none; width: 100%; height: auto; border-radius: 6px; transition: width 0.12s ease; transform-origin: top center; }
+
+  .hdr-filters.collapsed { display: none !important; }
+  .theme-btn.active-toggle { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .fm-card.fm-active { border-color: var(--accent); background: var(--accent-soft); }
+  .formula-drawer { max-height: 360px !important; }
+
+  /* Revise Concept Button & Panel */
+  .act-btn.concept { background: rgba(139, 92, 246, 0.16); color: #ddd6fe; border-color: rgba(139, 92, 246, 0.42); }
+  body.light .act-btn.concept { background: #ede9fe; color: #5b21b6; border-color: #c4b5fd; }
+  .act-btn.concept.suggested { background: linear-gradient(135deg, #7c3aed, #2563eb); color: #fff; border-color: transparent; box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.4); }
+  .concept-box { display: none; margin-top: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(139, 92, 246, 0.35); background: rgba(139, 92, 246, 0.08); }
+  body.light .concept-box { background: #f5f3ff; border-color: #c4b5fd; }
+  .concept-head { font-size: 12px; font-weight: 700; color: #c4b5fd; margin-bottom: 6px; letter-spacing: 0.2px; }
+  body.light .concept-head { color: #5b21b6; }
+  .concept-slide { width: 100%; border-radius: 8px; display: block; border: 1px solid var(--border); cursor: zoom-in; }
+
+</style>
+</head>
+<body>
+<header>
+  <div class="hdr-inner">
+    <div class="hdr-top">
+      <div>
+        <h1>Ray Optics &mdash; Interactive Solution Book</h1>
+        <div class="sub">Questions 1&ndash;363 &middot; Tap options to check instantly &middot; Google Search &amp; solutions on every question</div>
+      </div>
+      <div class="hdr-actions">
+        <button class="theme-btn" id="filtersToggleBtn" type="button">Hide Filters &#9652;</button>
+        <button class="theme-btn" id="formulaToggleBtn" type="button">Formula Sheets (22) &#9662;</button>
+        <button class="theme-btn" id="badgeToggleBtn" type="button">Hide Badges</button>
+        <button class="theme-btn" id="themeBtn" type="button">Light Mode</button>
+      </div>
+    </div>
+    <div class="hdr-filters" id="hdrFilters">
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search question #, lecture, year, or keyword (e.g. 55, prism, 2026)..." />
+      <button class="flt-btn active" data-flt="all">All (363)</button>
+      <button class="flt-btn" data-flt="interactive">Interactive (219)</button>
+      <button class="flt-btn" data-flt="notes">Class Notes (206)</button>
+      <button class="flt-btn" data-flt="pyq">PYQs w/ Link (157)</button>
+      <button class="flt-btn" data-flt="bm" id="bmFltBtn">Bookmarked (0)</button>
+    </div>
+    <div class="lec-bar" id="lecBar"></div>
+    <div class="topic-toggle-row">
+      <button class="topic-toggle-btn" id="topicToggleBtn" type="button">See Topic-Wise Revision (22 Topics) &#9662;</button>
+      <span id="activeTopicWrap" style="display:none;"></span>
+    </div>
+    <div class="topic-drawer" id="topicDrawer">
+      <div class="topic-grid" id="topicGrid"></div>
+    </div>
+    <div class="level-bar" id="levelBar">
+      <span class="level-lbl">Level:</span>
+      <button type="button" class="lv-btn active" data-lv="0">All</button>
+      <button type="button" class="lv-btn" data-lv="1">Level 1</button>
+      <button type="button" class="lv-btn" data-lv="2">Level 2</button>
+      <button type="button" class="lv-btn" data-lv="3">Level 3</button>
+      <button type="button" class="lv-btn" data-lv="4">Level 4</button>
+      <button type="button" class="lv-btn" data-lv="5">Level 5</button>
+    </div>
+    <div class="year-bar" id="yearBar">
+      <span class="yr-lbl">Year:</span>
+      <button type="button" class="yr-btn active" data-yr="all">All</button>
+      <button type="button" class="yr-btn" data-yr="2026">2026 (34)</button>
+      <button type="button" class="yr-btn" data-yr="2025">2025 (42)</button>
+      <button type="button" class="yr-btn" data-yr="2024">2024 (20)</button>
+      <button type="button" class="yr-btn" data-yr="2023">2023 (29)</button>
+      <button type="button" class="yr-btn" data-yr="older">Older PYQs (34)</button>
+      <button type="button" class="yr-btn" data-yr="class">Class Only (204)</button>
+    </div>
+    </div>
+    <div class="formula-drawer" id="formulaDrawer">
+      <div class="fm-grid">
+        <div class="fm-card" data-fm-topic="Laws of Reflection & Angle of Deviation"><h4>1. Laws of Reflection & Angle of Deviation</h4>&ang;i = &ang;r &middot; &delta; = 180&deg; &minus; 2i (single reflection)<br>Two mirrors at angle &theta;: &delta;<sub>net</sub> = 360&deg; &minus; 2&theta; (2 reflections)<br>Mirror rotated by &theta; &rarr; reflected ray rotates by 2&theta;</div>
+        <div class="fm-card" data-fm-topic="Vector Form of Reflection"><h4>2. Vector Form of Reflection</h4>b&#770; = a&#770; &minus; 2(a&#770; &middot; n&#770;) n&#770;<br>a&#770; = incident, b&#770; = reflected, n&#770; = outward normal<br>Parallel component unchanged; normal component reverses</div>
+        <div class="fm-card" data-fm-topic="Plane Mirrors (Images, Shifting & Parallel)"><h4>3. Plane Mirrors (Images, Shifting & Parallel)</h4>Image distance = Object distance &middot; m = +1 (virtual, erect)<br>Mirror moved by x &rarr; image moves by 2x<br>360&deg;/&theta; = n: even &rarr; n&minus;1 images; odd sym &rarr; n&minus;1, asym &rarr; n</div>
+        <div class="fm-card" data-fm-topic="Spherical Mirror Basics & Paraxial Rays"><h4>4. Spherical Mirror Basics & Paraxial Rays</h4>f = R/2 (paraxial rays only)<br>Non-paraxial: d<sub>margin</sub> = R &minus; R/(2 cos&theta;)<br>Sign: light direction = +ve; concave f &lt; 0, convex f &gt; 0</div>
+        <div class="fm-card" data-fm-topic="Mirror Formula & Transverse Magnification"><h4>5. Mirror Formula & Transverse Magnification</h4>1/v + 1/u = 1/f<br>m = h<sub>i</sub>/h<sub>o</sub> = &minus;v/u = f/(f &minus; u) = (f &minus; v)/f<br>Real image: inverted (m &lt; 0) &middot; Virtual: erect (m &gt; 0)</div>
+        <div class="fm-card" data-fm-topic="Longitudinal Magnification & Rod on Axis"><h4>6. Longitudinal Magnification & Rod on Axis</h4>Small object: m<sub>L</sub> = dv/du = &minus;(v/u)&sup2; = &minus;m&sup2;<br>Finite rod (ends u<sub>1</sub>, u<sub>2</sub>): L<sub>i</sub> = |v<sub>2</sub> &minus; v<sub>1</sub>|<br>Always inverted along axis for both mirrors</div>
+        <div class="fm-card" data-fm-topic="Image Velocity & Acceleration in Mirrors"><h4>7. Image Velocity & Acceleration in Mirrors</h4>Along axis: v<sub>i,||</sub> = &minus;m&sup2; v<sub>o,||</sub> (mirror at rest)<br>Perp to axis: v<sub>i,&perp;</sub> = m v<sub>o,&perp;</sub> + h<sub>o</sub>(dm/dt)<br>Moving mirror: v<sub>i,m</sub> = &minus;(v/u)&sup2; v<sub>o,m</sub></div>
+        <div class="fm-card" data-fm-topic="Refraction & Snell's Law"><h4>8. Refraction & Snell's Law</h4>&mu;<sub>1</sub> sin i = &mu;<sub>2</sub> sin r &middot; &mu; = c/v = &lambda;<sub>0</sub>/&lambda; (f constant)<br>Vector: &mu;<sub>1</sub>(a&#770; &times; n&#770;) = &mu;<sub>2</sub>(b&#770; &times; n&#770;)<br>Medium &rarr; denser bends toward normal</div>
+        <div class="fm-card" data-fm-topic="Plane Slabs & Lateral Shift"><h4>9. Plane Slabs & Lateral Shift</h4>Normal shift: &Delta;x = t(1 &minus; 1/&mu;) (along ray direction)<br>Lateral shift: d = t sin(i &minus; r) / cos r<br>Small angle: d &asymp; t &middot; i(1 &minus; 1/&mu;)</div>
+        <div class="fm-card" data-fm-topic="Apparent Depth, Layered Liquids & Microscope"><h4>10. Apparent Depth, Layered Liquids & Microscope</h4>h<sub>app</sub> = h / &mu;<sub>rel</sub> = h(&mu;<sub>obs</sub>/&mu;<sub>obj</sub>)<br>Layered slabs: h<sub>app</sub> = &Sigma; (h<sub>i</sub> / &mu;<sub>i</sub>)<br>Total shift = &Sigma; h<sub>i</sub>(1 &minus; 1/&mu;<sub>i</sub>)</div>
+        <div class="fm-card" data-fm-topic="Relative Velocity (Bird–Fish & Moving Media)"><h4>11. Relative Velocity (Bird–Fish & Moving Media)</h4>Bird sees fish: v<sub>FB</sub> = v<sub>B</sub> + v<sub>F</sub>/&mu;<br>Fish sees bird: v<sub>BF</sub> = v<sub>F</sub> + &mu; v<sub>B</sub><br>(Use sign convention for approaching vs receding)</div>
+        <div class="fm-card" data-fm-topic="Total Internal Reflection & Critical Angle"><h4>12. Total Internal Reflection & Critical Angle</h4>sin &theta;<sub>c</sub> = &mu;<sub>rare</sub> / &mu;<sub>dense</sub> = 1/&mu; (into air)<br>TIR occurs when denser &rarr; rarer &amp; i &gt; &theta;<sub>c</sub><br>Circle of illuminance: R = h tan&theta;<sub>c</sub> = h/&radic;(&mu;&sup2; &minus; 1)</div>
+        <div class="fm-card" data-fm-topic="Refraction at Curved Spherical Surfaces"><h4>13. Refraction at Curved Spherical Surfaces</h4>&mu;<sub>2</sub>/v &minus; &mu;<sub>1</sub>/u = (&mu;<sub>2</sub> &minus; &mu;<sub>1</sub>)/R<br>Lateral mag: m = (&mu;<sub>1</sub>v) / (&mu;<sub>2</sub>u)<br>Power: P = (&mu;<sub>2</sub> &minus; &mu;<sub>1</sub>)/R</div>
+        <div class="fm-card" data-fm-topic="Lens Maker's Formula, Power & Liquid Immersion"><h4>14. Lens Maker's Formula, Power & Liquid Immersion</h4>1/f = (&mu;<sub>L</sub>/&mu;<sub>M</sub> &minus; 1)(1/R<sub>1</sub> &minus; 1/R<sub>2</sub>)<br>Power: P = &mu;<sub>M</sub>/f (D, f in m)<br>If &mu;<sub>L</sub> = &mu;<sub>M</sub> &rarr; f = &infin; &middot; If &mu;<sub>M</sub> &gt; &mu;<sub>L</sub> &rarr; nature flips</div>
+        <div class="fm-card" data-fm-topic="Cutting & Silvering of Lenses / Mirrors"><h4>15. Cutting & Silvering of Lenses / Mirrors</h4>Cut along axis (transverse): each half gets f&prime; = 2f<br>Cut parallel to axis: each piece keeps f&prime; = f (dimmer)<br>Silvered lens: 1/F<sub>eq</sub> = 2/f<sub>L</sub> + 1/f<sub>M</sub> (acts as mirror)</div>
+        <div class="fm-card" data-fm-topic="Thin Lens Formula, Image Formation & u–v Graphs"><h4>16. Thin Lens Formula, Image Formation & u–v Graphs</h4>1/v &minus; 1/u = 1/f &middot; m = v/u = f/(f + u)<br>Newton's: x<sub>1</sub>x<sub>2</sub> = f&sup2; &middot; Min real-obj–img dist = 4f<br>Displacement method: f = (D&sup2; &minus; d&sup2;)/(4D), h<sub>o</sub> = &radic;(h<sub>1</sub>h<sub>2</sub>)</div>
+        <div class="fm-card" data-fm-topic="Lens Combinations & Lens–Mirror Systems"><h4>17. Lens Combinations & Lens–Mirror Systems</h4>In contact: 1/F = &Sigma;(1/f<sub>i</sub>) &middot; P<sub>eq</sub> = &Sigma;P<sub>i</sub><br>Separated by d: 1/F = 1/f<sub>1</sub> + 1/f<sub>2</sub> &minus; d/(f<sub>1</sub>f<sub>2</sub>)<br>Trace sequentially: image of 1st = object for 2nd</div>
+        <div class="fm-card" data-fm-topic="Prism (Deviation, Min Deviation & Grazing)"><h4>18. Prism (Deviation, Min Deviation & Grazing)</h4>A = r<sub>1</sub> + r<sub>2</sub> &middot; &delta; = i + e &minus; A<br>At &delta;<sub>m</sub>: i = e, r<sub>1</sub> = r<sub>2</sub> = A/2, &mu; = sin((A+&delta;<sub>m</sub>)/2)/sin(A/2)<br>No emergence for any i if A &gt; 2&theta;<sub>c</sub></div>
+        <div class="fm-card" data-fm-topic="Dispersion, Thin Prisms & Achromatic Combinations"><h4>19. Dispersion, Thin Prisms & Achromatic Combinations</h4>Thin prism: &delta; = (&mu; &minus; 1)A &middot; &theta; = (&mu;<sub>v</sub> &minus; &mu;<sub>r</sub>)A<br>Dispersive power: &omega; = (&mu;<sub>v</sub> &minus; &mu;<sub>r</sub>)/(&mu;<sub>y</sub> &minus; 1)<br>No net dev: (&mu;<sub>1</sub>&minus;1)A<sub>1</sub> = (&mu;<sub>2</sub>&minus;1)A<sub>2</sub> &middot; Achromatic: &omega;<sub>1</sub>&delta;<sub>1</sub> + &omega;<sub>2</sub>&delta;<sub>2</sub> = 0</div>
+        <div class="fm-card" data-fm-topic="Simple & Compound Microscopes"><h4>20. Simple & Compound Microscopes</h4>Simple: M = D/f (normal), M = 1 + D/f (at D = 25 cm)<br>Compound: M = &minus;(v<sub>o</sub>/u<sub>o</sub>)(D/f<sub>e</sub>) &middot; L = |v<sub>o</sub>| + |u<sub>e</sub>|<br>Normal adj: M &asymp; (L/f<sub>o</sub>)(D/f<sub>e</sub>)</div>
+        <div class="fm-card" data-fm-topic="Astronomical & Reflecting Telescopes"><h4>21. Astronomical & Reflecting Telescopes</h4>Normal adj (&infin;): M = f<sub>o</sub>/f<sub>e</sub>, L = f<sub>o</sub> + f<sub>e</sub><br>Final image at D: M = (f<sub>o</sub>/f<sub>e</sub>)(1 + f<sub>e</sub>/D), L = f<sub>o</sub> + |u<sub>e</sub>|<br>Reflecting: free of chromatic &amp; spherical aberration</div>
+        <div class="fm-card" data-fm-topic="Eye Defects, Rainbows & Chromatic Aberration"><h4>22. Eye Defects, Rainbows & Chromatic Aberration</h4>Myopia: concave lens (f = &minus;far point)<br>Hypermetropia: convex lens (1/f = 1/(&minus;NP) &minus; 1/(&minus;25))<br>Rainbow: primary 1 TIR (R out), secondary 2 TIR (V out)<br>Chromatic: f<sub>v</sub> &minus; f<sub>r</sub> &asymp; &omega; f</div>
+      </div>
+    </div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="stats"><span id="countTxt">Showing 363 questions</span></div>
+  <div id="list"></div>
+  <button class="load-more" id="loadMoreBtn" style="display:none;">Show more questions</button>
+</main>
+<div class="lb-overlay" id="lbOverlay">
+  <div class="lb-bar">
+    <button type="button" class="lb-btn" id="lbOut">&minus;</button>
+    <button type="button" class="lb-btn" id="lbReset">100%</button>
+    <button type="button" class="lb-btn" id="lbIn">+</button>
+    <button type="button" class="lb-btn" id="lbClose">&times; Close</button>
+  </div>
+  <div class="lb-stage" id="lbStage"><img class="lb-img" id="lbImg" alt="Zoomed view"></div>
+</div>
+<script src="data_meta.js"></script>
+<script src="data_qrs.js"></script>
+<script src="data_slides_1.js"></script>
+<script src="data_slides_2.js"></script>
+<script src="data_slides_3.js"></script>
+<script src="data_egqs_1.js"></script>
+<script src="data_egqs_2.js"></script>
+<script src="data_concepts_1.js"></script>
+<script src="data_concepts_2.js"></script>
+<script>
+
+
+let activeTopic = '';
+let activeLevel = 0;
+let activeYear = 'all';
+let BOOKMARKS = new Set();
+try {
+  const bms = JSON.parse(localStorage.getItem('ro_bookmarks_v1') || '[]');
+  if (Array.isArray(bms)) BOOKMARKS = new Set(bms.map(Number));
+} catch (_) {}
+function saveBookmarks() {
+  try { localStorage.setItem('ro_bookmarks_v1', JSON.stringify([...BOOKMARKS])); } catch (_) {}
+  const el = document.getElementById('bmFltBtn');
+  if (el) el.textContent = `Bookmarked (${BOOKMARKS.size})`;
+}
+
+let activeFlt = 'all';
+let activeLec = 0;
+let visibleCount = 35;
+let filtered = ITEMS;
+const STATE = {};
+
+const lecBar = document.getElementById('lecBar');
+let lecHtml = '<button class="lec-chip active" data-lec="0">All L1–L16</button>';
+for (let i = 1; i <= 16; i++) lecHtml += `<button class="lec-chip" data-lec="${i}">L${i}</button>`;
+lecBar.innerHTML = lecHtml;
+
+lecBar.addEventListener('click', (e) => {
+  const b = e.target.closest('.lec-chip');
+  if (!b) return;
+  activeLec = Number(b.dataset.lec);
+  document.querySelectorAll('.lec-chip').forEach(x => x.classList.toggle('active', x === b));
+  visibleCount = 35;
+  applyFilter();
+});
+
+
+const topicCounts = {};
+ITEMS.forEach(it => {
+  const tp = TOPIC_MAP[String(it.num)] || '';
+  topicCounts[tp] = (topicCounts[tp] || 0) + 1;
+});
+const topicDrawer = document.getElementById('topicDrawer');
+const topicToggleBtn = document.getElementById('topicToggleBtn');
+const topicGrid = document.getElementById('topicGrid');
+const activeTopicWrap = document.getElementById('activeTopicWrap');
+
+function renderTopicGrid() {
+  const nonEmpty = TOPIC_ORDER.filter(tp => topicCounts[tp]);
+  topicGrid.innerHTML = nonEmpty.map(tp => {
+    const cls = activeTopic === tp ? 'topic-item active' : 'topic-item';
+    const esc = tp.replace(/"/g, '&quot;');
+    return `<button type="button" class="${cls}" data-topic="${esc}"><span>${tp}</span><span class="topic-cnt">${topicCounts[tp]}</span></button>`;
+  }).join('');
+}
+
+function updateActiveTopicChip() {
+  if (!activeTopic) {
+    activeTopicWrap.style.display = 'none';
+    activeTopicWrap.innerHTML = '';
+    return;
+  }
+  activeTopicWrap.style.display = 'inline-block';
+  activeTopicWrap.innerHTML = `<span class="active-topic-chip">${activeTopic} (${topicCounts[activeTopic] || 0}) <button type="button" id="clearTopicBtn" aria-label="Clear topic">&times;</button></span>`;
+  document.getElementById('clearTopicBtn').addEventListener('click', () => {
+    activeTopic = '';
+    updateActiveTopicChip();
+    renderTopicGrid();
+    visibleCount = 35;
+    applyFilter();
+  });
+}
+
+topicToggleBtn.addEventListener('click', () => {
+  const open = topicDrawer.classList.toggle('open');
+  topicToggleBtn.innerHTML = open
+    ? 'Hide Topic-Wise Revision (22 Topics) &#9652;'
+    : 'See Topic-Wise Revision (22 Topics) &#9662;';
+});
+
+topicGrid.addEventListener('click', (e) => {
+  const b = e.target.closest('.topic-item');
+  if (!b) return;
+  const chosen = b.dataset.topic;
+  activeTopic = (activeTopic === chosen) ? '' : chosen;
+  // Reset lecture chip to All L1-L16 when picking a cross-lecture subtopic
+  if (activeTopic) {
+    activeLec = 0;
+    document.querySelectorAll('.lec-chip').forEach((x, i) => x.classList.toggle('active', i === 0));
+  }
+  updateActiveTopicChip();
+  renderTopicGrid();
+  topicDrawer.classList.remove('open');
+  topicToggleBtn.innerHTML = 'See Topic-Wise Revision (22 Topics) &#9662;';
+  visibleCount = 35;
+  applyFilter();
+});
+
+renderTopicGrid();
+
+
+const levelCounts = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+ITEMS.forEach(it => {
+  const lv = LEVEL_MAP[String(it.num)] || 1;
+  levelCounts[lv] = (levelCounts[lv] || 0) + 1;
+});
+document.querySelectorAll('.lv-btn').forEach(btn => {
+  const lv = Number(btn.dataset.lv);
+  if (lv > 0) btn.textContent = `Level ${lv} (${levelCounts[lv] || 0})`;
+  btn.addEventListener('click', () => {
+    activeLevel = lv;
+    document.querySelectorAll('.lv-btn').forEach(x => x.classList.toggle('active', x === btn));
+    visibleCount = 35;
+    applyFilter();
+  });
+});
+
+
+const hdrFilters = document.getElementById('hdrFilters');
+const filtersToggleBtn = document.getElementById('filtersToggleBtn');
+filtersToggleBtn.addEventListener('click', () => {
+  const collapsed = hdrFilters.classList.toggle('collapsed');
+  filtersToggleBtn.innerHTML = collapsed ? 'Show Filters &#9662;' : 'Hide Filters &#9652;';
+  filtersToggleBtn.classList.toggle('active-toggle', collapsed);
+});
+
+const formulaDrawer = document.getElementById('formulaDrawer');
+const formulaToggleBtn = document.getElementById('formulaToggleBtn');
+function highlightActiveFormula() {
+  document.querySelectorAll('.fm-card').forEach(c => {
+    c.classList.toggle('fm-active', Boolean(activeTopic && c.dataset.fmTopic === activeTopic));
+  });
+}
+formulaToggleBtn.addEventListener('click', () => {
+  const open = formulaDrawer.classList.toggle('open');
+  formulaToggleBtn.innerHTML = open ? 'Formula Sheets (22) &#9652;' : 'Formula Sheets (22) &#9662;';
+  if (open) highlightActiveFormula();
+});
+
+const badgeToggleBtn = document.getElementById('badgeToggleBtn');
+badgeToggleBtn.addEventListener('click', () => {
+  const hidden = document.body.classList.toggle('hide-badges');
+  badgeToggleBtn.textContent = hidden ? 'Show Badges' : 'Hide Badges';
+});
+
+document.querySelectorAll('.yr-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeYear = btn.dataset.yr;
+    document.querySelectorAll('.yr-btn').forEach(x => x.classList.toggle('active', x === btn));
+    visibleCount = 35;
+    applyFilter();
+  });
+});
+
+// Pinch-friendly Lightbox Zoom
+const lbOverlay = document.getElementById('lbOverlay');
+const lbImg = document.getElementById('lbImg');
+const lbReset = document.getElementById('lbReset');
+let lbZoom = 100;
+function setLbZoom(z) {
+  lbZoom = Math.max(60, Math.min(350, z));
+  lbImg.style.width = lbZoom + '%';
+  lbReset.textContent = lbZoom + '%';
+}
+function closeLb() { lbOverlay.classList.remove('open'); }
+document.addEventListener('click', (e) => {
+  const img = e.target.closest('.sol-slide, .eg-q-img');
+  if (!img) return;
+  lbImg.src = img.src;
+  setLbZoom(100);
+  lbOverlay.classList.add('open');
+});
+document.getElementById('lbIn').addEventListener('click', () => setLbZoom(lbZoom + 40));
+document.getElementById('lbOut').addEventListener('click', () => setLbZoom(lbZoom - 40));
+lbReset.addEventListener('click', () => setLbZoom(100));
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbStage').addEventListener('click', (e) => { if (e.target.id === 'lbStage') closeLb(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+
+saveBookmarks();
+
+document.querySelectorAll('.flt-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeFlt = btn.dataset.flt;
+    document.querySelectorAll('.flt-btn').forEach(x => x.classList.toggle('active', x === btn));
+    visibleCount = 35;
+    applyFilter();
+  });
+});
+
+document.getElementById('search').addEventListener('input', () => { visibleCount = 35; applyFilter(); });
+document.getElementById('loadMoreBtn').addEventListener('click', () => { visibleCount += 50; render(); });
+document.getElementById('themeBtn').addEventListener('click', () => {
+  const isLight = document.body.classList.toggle('light');
+  document.getElementById('themeBtn').textContent = isLight ? 'Dark Mode' : 'Light Mode';
+});
+
+function stripHtml(s) { return (s || '').replace(/<[^>]+>/g, ' ').toLowerCase(); }
+
+function applyFilter() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const isExactNum = /^\d+$/.test(q);
+  filtered = ITEMS.filter(it => {
+    if (activeLec && it.lec !== activeLec) return false;
+    if (activeTopic && (TOPIC_MAP[String(it.num)] || '') !== activeTopic) return false;
+    if (activeLevel && (LEVEL_MAP[String(it.num)] || 0) !== activeLevel) return false;
+    if (activeFlt === 'interactive' && !it.qmode) return false;
+    if (activeFlt === 'notes' && it.has_eg) return false;
+    if (activeFlt === 'pyq' && !it.has_eg) return false;
+    if (activeFlt === 'bm' && !BOOKMARKS.has(it.num)) return false;
+    if (activeYear !== 'all' && (YEAR_MAP[String(it.num)] || 'class') !== activeYear) return false;
+    if (!q) return true;
+    if (isExactNum && String(it.num) === q) return true;
+    const hay = `${it.num} l${it.lec} lecture ${it.lec} ${TOPIC_MAP[String(it.num)] || ''} ${it.tag} ${stripHtml(it.q_html)} ${stripHtml(it.ans_html)}`.toLowerCase();
+    return hay.includes(q);
+  });
+  render();
+}
+
+function renderInteractiveWidget(it) {
+  if (!it.qmode) return '';
+  const st = STATE[it.num] || { picks: [], val: '', checked: false, ok: false };
+  if (it.qmode === 'numeric') {
+    const fb = st.checked
+      ? `<div class="feedback ${st.ok ? 'ok' : 'no'}">${st.ok ? 'That matches!' : 'Correct answer: ' + it.num_ans}</div>`
+      : '';
+    return `<div class="num-row">
+      <input class="num-in" type="text" inputmode="decimal" placeholder="Enter value..." id="num-${it.num}" value="${st.val || ''}" />
+      <button class="act-btn check" onclick="checkNumeric(${it.num})">Check Answer</button>
+    </div>${fb}`;
+  }
+
+  const isCompact = it.kind === 'pyq';
+  const clsWrap = isCompact ? 'opts-row-compact' : 'opts-grid';
+  const btns = it.opts.map((optText, idx) => {
+    const lbl = it.opt_style === 'A' ? String.fromCharCode(65 + idx) : String(idx + 1);
+    const picked = st.picks.includes(idx);
+    const isCorr = it.correct.includes(idx);
+    let cls = 'opt-btn';
+    if (st.checked) {
+      if (picked && isCorr) cls += ' correct';
+      else if (picked && !isCorr) cls += ' wrong';
+      else if (!picked && isCorr) cls += it.qmode === 'multi' ? ' correct missed' : ' correct';
+    } else if (picked) {
+      cls += ' selected';
+    }
+    const inner = isCompact ? `${lbl}` : `<span class="opt-lbl">${lbl}</span><span>${optText}</span>`;
+    return `<button class="${cls}" onclick="pickOpt(${it.num}, ${idx})">${inner}</button>`;
+  }).join('');
+
+  let extra = '';
+  if (it.qmode === 'multi' && !st.checked) {
+    extra = `<button class="act-btn check" style="margin-bottom:8px;" onclick="checkMulti(${it.num})">Check Selected Options</button>`;
+  }
+  let fb = '';
+  if (st.checked) {
+    const corrLabels = it.correct.map(i => it.opt_style === 'A' ? String.fromCharCode(65 + i) : String(i + 1)).join(', ');
+    fb = `<div class="feedback ${st.ok ? 'ok' : 'no'}">${st.ok ? 'Spot on!' : 'Correct option(s): ' + corrLabels}</div>`;
+  }
+  return `<div class="${clsWrap}">${btns}</div>${extra}${fb}`;
+}
+
+function renderCardHtml(it) {
+  const tagBadge = it.tag ? `<span class="pyq-b">${it.tag}</span>` : '';
+  const modeBadge = it.qmode === 'multi'
+    ? '<span class="mode-b">Multi-Correct</span>'
+    : (it.qmode === 'single' ? '<span class="mode-b">Single Choice</span>' : (it.qmode === 'numeric' ? '<span class="mode-b">Numerical</span>' : ''));
+  const qContent = it.kind === 'pyq'
+    ? `<img src="${EGQS[it.eg_key]}" class="eg-q-img" alt="Question ${it.num}" loading="lazy">`
+    : `<div>${it.q_html}</div>`;
+  const solLabel = it.slides.length ? 'Show Handwritten Solution' : 'Show QR &amp; ExamGOAL Link';
+  return `<div class="card" id="card-${it.num}">
+    <div class="card-top">
+      <div class="badges">
+        <span class="q-pill">Question ${it.num}</span>
+        <span class="lec-b">Lecture ${it.lec}</span>
+        <span class="topic-b">${TOPIC_MAP[String(it.num)] || ''}</span>
+        ${tagBadge}
+        ${modeBadge}
+      </div>
+      <button type="button" class="bm-btn${BOOKMARKS.has(it.num) ? ' saved' : ''}" onclick="toggleBookmark(${it.num})">${BOOKMARKS.has(it.num) ? '&#9733; Saved' : '&#9734; Revisit'}</button>
+    </div>
+    <div class="q-body">${qContent}</div>
+    ${renderInteractiveWidget(it)}
+    <div class="actions">
+      <button class="act-btn" id="ans-btn-${it.num}" onclick="toggleAns(${it.num})">Show Answer</button>
+      <button class="act-btn primary" id="sol-btn-${it.num}" onclick="toggleSol(${it.num})">${solLabel}</button>
+      <button class="act-btn concept${STATE[it.num]?.checked ? ' suggested' : ''}" id="concept-btn-${it.num}" onclick="toggleConcept(${it.num})">Revise Concept</button>
+      <a href="${it.google_url}" target="_blank" rel="noopener" class="act-btn goog">Search on Google &nearr;</a>
+    </div>
+    <div class="ans-box" id="ans-${it.num}">Answer: ${it.ans_html}</div>
+    <div class="sol-box" id="sol-${it.num}" data-loaded="0"></div>
+    <div class="concept-box" id="concept-${it.num}">
+      <div class="concept-head">Major Concept Notes — ${CONCEPT_TITLES[CONCEPT_MAP[String(it.num)]] || ''}</div>
+      <img src="${CONCEPT_IMGS[CONCEPT_MAP[String(it.num)]] || ''}" class="sol-slide concept-slide" alt="Concept Notes for Question ${it.num}" loading="lazy">
+    </div>
+  </div>`;
+}
+
+function refreshCard(num) {
+  const it = ITEMS.find(x => x.num === num);
+  const old = document.getElementById('card-' + num);
+  if (!it || !old) return;
+  const ansOpen = document.getElementById('ans-' + num)?.style.display === 'block';
+  const solOpen = document.getElementById('sol-' + num)?.style.display === 'block';
+  const conceptOpen = document.getElementById('concept-' + num)?.style.display === 'block';
+  old.outerHTML = renderCardHtml(it);
+  if (ansOpen) {
+    document.getElementById('ans-' + num).style.display = 'block';
+    const ab = document.getElementById('ans-btn-' + num);
+    if (ab) ab.textContent = 'Hide Answer';
+  }
+  if (solOpen) toggleSol(num);
+  if (conceptOpen) toggleConcept(num);
+}
+
+window.pickOpt = function(num, idx) {
+  const it = ITEMS.find(x => x.num === num);
+  if (!it) return;
+  const st = STATE[num] || { picks: [], val: '', checked: false, ok: false };
+  if (it.qmode === 'single') {
+    st.picks = [idx];
+    st.checked = true;
+    st.ok = it.correct.length === 1 && it.correct[0] === idx;
+  } else if (it.qmode === 'multi') {
+    if (st.checked) { st.checked = false; st.picks = []; }
+    const pos = st.picks.indexOf(idx);
+    if (pos >= 0) st.picks.splice(pos, 1);
+    else st.picks.push(idx);
+    st.picks.sort((a, b) => a - b);
+  }
+  STATE[num] = st;
+  refreshCard(num);
+};
+
+window.checkMulti = function(num) {
+  const it = ITEMS.find(x => x.num === num);
+  const st = STATE[num] || { picks: [], val: '', checked: false, ok: false };
+  if (!st.picks.length) return;
+  const a = [...st.picks].sort((x, y) => x - y).join(',');
+  const b = [...it.correct].sort((x, y) => x - y).join(',');
+  st.checked = true;
+  st.ok = (a === b);
+  STATE[num] = st;
+  refreshCard(num);
+};
+
+window.checkNumeric = function(num) {
+  const it = ITEMS.find(x => x.num === num);
+  const raw = (document.getElementById('num-' + num)?.value || '').trim();
+  if (!raw) return;
+  const val = parseFloat(raw);
+  const ok = !Number.isNaN(val) && Math.abs(val - it.num_ans) <= Math.max(0.01, Math.abs(it.num_ans) * 0.01);
+  STATE[num] = { picks: [], val: raw, checked: true, ok };
+  refreshCard(num);
+};
+
+function render() {
+  document.getElementById('countTxt').textContent = `Showing ${Math.min(visibleCount, filtered.length)} of ${filtered.length} matching questions`;
+  document.getElementById('list').innerHTML = filtered.slice(0, visibleCount).map(renderCardHtml).join('');
+  document.getElementById('loadMoreBtn').style.display = filtered.length > visibleCount ? 'block' : 'none';
+}
+
+window.toggleAns = function(num) {
+  const el = document.getElementById('ans-' + num);
+  const btn = document.getElementById('ans-btn-' + num);
+  const opening = el.style.display !== 'block';
+  el.style.display = opening ? 'block' : 'none';
+  if (btn) btn.textContent = opening ? 'Hide Answer' : 'Show Answer';
+  if (opening) {
+    const cb = document.getElementById('concept-btn-' + num);
+    if (cb) cb.classList.add('suggested');
+  }
+};
+
+window.toggleConcept = function(num) {
+  const el = document.getElementById('concept-' + num);
+  const btn = document.getElementById('concept-btn-' + num);
+  if (!el) return;
+  const opening = el.style.display !== 'block';
+  el.style.display = opening ? 'block' : 'none';
+  if (btn) btn.textContent = opening ? 'Hide Concept' : 'Revise Concept';
+};
+
+window.toggleSol = function(num) {
+  const el = document.getElementById('sol-' + num);
+  const btn = document.getElementById('sol-btn-' + num);
+  const it = ITEMS.find(x => x.num === num);
+  const showLbl = (it && it.slides.length) ? 'Show Handwritten Solution' : 'Show QR & ExamGOAL Link';
+  const hideLbl = (it && it.slides.length) ? 'Hide Handwritten Solution' : 'Hide QR & ExamGOAL Link';
+  if (el.style.display === 'block') {
+    el.style.display = 'none';
+    if (btn) btn.textContent = showLbl;
+    return;
+  }
+  if (el.dataset.loaded === '0') {
+    const it = ITEMS.find(x => x.num === num);
+    let inner = '';
+    if (it.has_eg) {
+      inner += `<div class="eg-sol-row">
+        <a href="${it.sol_url}" target="_blank" rel="noopener"><div class="qr-wrap"><img src="${QRS[it.qr_key]}" class="qr-img" alt="QR"></div></a>
+        <div>
+          <div style="font-weight:700;margin-bottom:6px;">Official ExamGOAL Step-by-Step Solution</div>
+          <a href="${it.sol_url}" target="_blank" rel="noopener" class="eg-link">Open solution &rarr;</a>
+        </div>
+      </div>`;
+    }
+    if (it.slides.length) {
+      inner += it.slides.map((sk, idx) => `<img src="${SLIDES[sk]}" class="sol-slide" alt="Q${num} slide ${idx+1}" style="margin-top:${it.has_eg && idx===0 ? '10px' : '0'}">`).join('');
+    }
+    el.innerHTML = inner;
+    el.dataset.loaded = '1';
+  }
+  el.style.display = 'block';
+  if (btn) btn.textContent = hideLbl;
+};
+
+window.toggleBookmark = function(num) {
+  if (BOOKMARKS.has(num)) BOOKMARKS.delete(num);
+  else BOOKMARKS.add(num);
+  saveBookmarks();
+  if (activeFlt === 'bm') applyFilter();
+  else refreshCard(num);
+};
+
+
+render();
+</script>
+</body>
 </html>
