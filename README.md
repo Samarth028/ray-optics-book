@@ -2,7 +2,7 @@
 
 A free, open-source web app featuring **363 Ray Optics practice questions** designed for fast, organized exam revision[cite: 3].
 
-🔗 **Live Demo:** (https://ray-optics-book.vercel.app)
+🔗 **Live Demo:** [ray-optics-book.vercel.app](https://ray-optics-book.vercel.app)
 
 ---
 
@@ -16,8 +16,17 @@ A free, open-source web app featuring **363 Ray Optics practice questions** desi
 ## Tech Stack
 - HTML, CSS, JavaScript
 - Hosted & deployed on Vercel
+- Built with AI-assisted development (Gemini) for code generation and iteration, paired with manual curation, testing, and deployment.
 
 ## Running Locally
-1. Clone this repository:
+Clone this repository:
    ```bash
-   git clone [(https://github.com/Samarth028/ray-optics-book)]
+   git clone [https://github.com/Samarth028/ray-optics-book.git](https://github.com/Samarth028/ray-optics-book.git)
+   ```
+   
+## Contributors
+- **[@Samarth028](https://github.com/Samarth028)** — Initial concept & core HTML prototype
+- **[@aarooshumrane](https://github.com/aarooshumrane)** — Co-development, UI/UX & feature improvements, GitHub repository setup, and Vercel deployment
+
+## License
+This project is licensed under the [MIT License](LICENSE).
