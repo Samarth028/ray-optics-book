@@ -20,4 +20,4 @@ A free, open-source web app featuring **363 Ray Optics practice questions** desi
 ## Running Locally
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+   git clone [(https://github.com/Samarth028/ray-optics-book)]
