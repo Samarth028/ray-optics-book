@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Physics — Interactive Solution Books</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" id="metaThemeColor" content="#0b0f19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Physics Book">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <style>
   :root {
     --bg: #0b0f19; --card: #131926; --card-alt: #1b2436; --text: #f1f5f9;
@@ -176,6 +186,97 @@
   #lbClose { position: fixed; top: 14px; right: 16px; background: #1e293b; color: #fff; border: 1px solid #475569; border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; }
   .empty { text-align: center; padding: 36px 12px; color: var(--muted); font-size: 14px; }
   .load-more { margin: 10px auto 32px; display: block; }
+
+  /* Error Reporter UI */
+  .err-btn { border-color: rgba(239,68,68,.35); color: #fca5a5; }
+  .err-btn:hover { border-color: #ef4444; background: rgba(239,68,68,.12); }
+  .err-btn.reported { background: rgba(239,68,68,.18); border-color: #ef4444; color: #fecaca; font-weight: 700; }
+  body.light .err-btn { color: #b91c1c; border-color: rgba(185,28,28,.35); }
+  body.light .err-btn.reported { background: rgba(220,38,38,.12); color: #991b1b; border-color: #dc2626; }
+  .err-export-btn.has-err { border-color: #ef4444; background: rgba(239,68,68,.16); color: #fecaca; font-weight: 700; }
+  body.light .err-export-btn.has-err { background: rgba(220,38,38,.12); color: #991b1b; border-color: #dc2626; }
+  .err-panel { border-left: 3px solid #ef4444; }
+  .err-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .err-chip { padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 12px; cursor: pointer; font-weight: 600; transition: .15s; }
+  .err-chip.active { background: #ef4444; border-color: #ef4444; color: #fff; }
+  .err-note { width: 100%; min-height: 64px; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-family: inherit; font-size: 13px; resize: vertical; margin-bottom: 9px; }
+  .err-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .err-status { font-size: 12px; color: #4ade80; font-weight: 600; }
+  body.light .err-status { color: #15803d; }
+  #errModal { position: fixed; inset: 0; z-index: 90; background: rgba(2,6,23,.78); display: none; align-items: center; justify-content: center; padding: 16px; }
+  #errModal.open { display: flex; }
+  .err-modal-box { width: 100%; max-width: 680px; max-height: 86vh; display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+  .err-modal-hdr { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid var(--border); }
+  .err-modal-hdr h3 { margin: 0; font-size: 16px; }
+  .err-modal-body { padding: 14px 18px; overflow-y: auto; flex: 1; }
+  .err-item { padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); margin-bottom: 10px; }
+  .err-item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 13px; font-weight: 700; }
+  .err-item-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0; }
+  .err-item-tag { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: rgba(239,68,68,.16); color: #fca5a5; font-weight: 600; }
+  body.light .err-item-tag { color: #b91c1c; background: rgba(220,38,38,.1); }
+  .err-item-note { font-size: 12.5px; color: var(--muted); white-space: pre-wrap; margin-top: 4px; }
+  .err-modal-ftr { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 12px 18px; border-top: 1px solid var(--border); background: var(--bg); }
+
+
+  /* PWA Install & Offline Controls */
+  .home-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .btn-install { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 700; display: none; }
+  .btn-install:hover { filter: brightness(1.08); }
+  .btn-offline { background: var(--card-alt); color: var(--text); border-color: var(--border); font-weight: 600; }
+  .btn-offline.ready { background: var(--green-bg); color: var(--green); border-color: var(--green); }
+  .offline-pill {
+    display: none; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 700;
+    padding: 4px 10px; border-radius: 999px; background: var(--orange-bg); color: var(--orange);
+    border: 1px solid var(--orange);
+  }
+  .offline-pill.show { display: inline-flex; }
+
+  /* Optional Account / Cloud Sync UI */
+  .btn-auth { background: var(--card-alt); color: var(--text); border-color: var(--border); font-weight: 600; }
+  .btn-auth.signed-in { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  #authModal {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.68); display: none;
+    align-items: center; justify-content: center; z-index: 9999; padding: 16px;
+  }
+  #authModal.open { display: flex; }
+  .auth-box {
+    width: 100%; max-width: 420px; background: var(--card); color: var(--text);
+    border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+  }
+  .auth-hdr {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 18px; border-bottom: 1px solid var(--border); background: var(--card-alt);
+  }
+  .auth-hdr h3 { margin: 0; font-size: 16px; font-weight: 800; }
+  .auth-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+  .auth-tabs { display: flex; gap: 6px; background: var(--card-alt); padding: 4px; border-radius: 9px; border: 1px solid var(--border); }
+  .auth-tab {
+    flex: 1; border: none; background: transparent; color: var(--muted); font-weight: 700;
+    font-size: 13px; padding: 7px 10px; border-radius: 6px; cursor: pointer;
+  }
+  .auth-tab.active { background: var(--accent); color: #fff; }
+  .auth-field { display: flex; flex-direction: column; gap: 5px; }
+  .auth-field label { font-size: 12px; font-weight: 700; color: var(--muted); }
+  .auth-field input {
+    width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text); font-size: 14px; outline: none;
+  }
+  .auth-field input:focus { border-color: var(--accent); }
+  .auth-check { display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+  .auth-check input { margin-top: 3px; }
+  .auth-msg { font-size: 12.5px; padding: 8px 11px; border-radius: 8px; display: none; line-height: 1.4; }
+  .auth-msg.err { display: block; background: var(--red-soft); color: var(--red-bd); border: 1px solid var(--red-bd); }
+  .auth-msg.ok { display: block; background: var(--green-bg); color: var(--green); border: 1px solid var(--green); }
+  .auth-note { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 0; }
+  .auth-profile-card {
+    background: var(--card-alt); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; display: flex; flex-direction: column; gap: 4px;
+  }
+  .auth-email { font-size: 14px; font-weight: 700; word-break: break-all; }
+  .auth-sync-status { font-size: 12px; color: var(--green); font-weight: 600; }
+  .auth-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+  .auth-btns .btn { flex: 1; text-align: center; justify-content: center; }
 </style>
 </head>
 <body>
@@ -188,7 +289,13 @@
         <h1 class="home-title">Physics — Interactive Solution Books</h1>
         <div class="home-sub">Choose a chapter to start practicing · Class Notes + JEE Main 2022–2026 PYQs</div>
       </div>
-      <button class="btn" id="homeThemeBtn" type="button">Light Mode</button>
+      <div class="home-actions">
+        <span class="offline-pill" id="offlineBadge">⚡ Offline Mode</span>
+        <button class="btn btn-install" id="btnInstallApp" type="button">📲 Install App</button>
+        <button class="btn btn-offline" id="btnOfflineCache" type="button" title="Download all 4 chapters so the app works with zero internet">⬇ Save Offline</button>
+        <button class="btn btn-auth" id="btnHomeAuth" type="button">👤 Sign In</button>
+        <button class="btn" id="homeThemeBtn" type="button">Light Mode</button>
+      </div>
     </div>
     <div class="chap-grid">
       <button class="chap-card" type="button" data-open-chapter="ray-optics">
@@ -265,6 +372,8 @@
         <button class="btn" id="btnToggleFilters" type="button">Hide Filters ▴</button>
         <button class="btn" id="btnFormulas" type="button">Formula Sheets ▾</button>
         <button class="btn" id="btnHideBadges" type="button">Hide Badges</button>
+        <button class="btn err-export-btn" id="btnErrorReports" type="button">🚩 Errors (0)</button>
+        <button class="btn btn-auth" id="btnAppAuth" type="button">👤 Sign In</button>
         <button class="btn" id="btnTheme" type="button">Light Mode</button>
       </div>
 
@@ -300,6 +409,72 @@
   <img id="lbImg" src="" alt="Zoomed View">
 </div>
 
+<div id="authModal">
+  <div class="auth-box">
+    <div class="auth-hdr">
+      <h3 id="authModalTitle">Cloud Sync Account (Optional)</h3>
+      <button class="btn" id="btnCloseAuthModal" type="button">Close ✕</button>
+    </div>
+    <div class="auth-body">
+      <div id="authSignedOutView">
+        <p class="auth-note" style="margin-bottom:10px;">You can always use this app without signing in. Sign in only if you want your <strong>Revisit bookmarks</strong> and <strong>Error Reports</strong> privately saved &amp; synced across devices.</p>
+        <div class="auth-tabs" style="margin-bottom:12px;">
+          <button type="button" class="auth-tab active" id="tabSignIn">Sign In</button>
+          <button type="button" class="auth-tab" id="tabSignUp">Create Account</button>
+        </div>
+        <form id="authForm" style="display:flex;flex-direction:column;gap:11px;">
+          <div class="auth-field">
+            <label for="authEmail">Email</label>
+            <input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="auth-field">
+            <label for="authPassword">Password (min 6 characters)</label>
+            <input id="authPassword" type="password" autocomplete="current-password" placeholder="••••••••" minlength="6" required>
+          </div>
+          <label class="auth-check" id="mergeGuestWrap">
+            <input type="checkbox" id="chkMergeGuest">
+            <span>Import this device's guest bookmarks into my account</span>
+          </label>
+          <div class="auth-msg" id="authMsg"></div>
+          <div class="auth-btns">
+            <button type="submit" class="btn primary" id="btnAuthSubmit">Sign In</button>
+            <button type="button" class="btn" id="btnContinueGuest">Continue as Guest</button>
+          </div>
+        </form>
+      </div>
+      <div id="authSignedInView" style="display:none;flex-direction:column;gap:12px;">
+        <div class="auth-profile-card">
+          <div style="font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:0.4px;">Signed in as</div>
+          <div class="auth-email" id="authUserEmail"></div>
+          <div class="auth-sync-status" id="authSyncStatus">☁ Cloud sync active</div>
+        </div>
+        <p class="auth-note">Your bookmarks and error reports are private to this account and automatically sync when online. Signing out returns to Guest Mode so nobody else on this device sees your saved data.</p>
+        <div class="auth-msg" id="authSignedInMsg"></div>
+        <div class="auth-btns">
+          <button type="button" class="btn primary" id="btnSyncNow">🔄 Sync Now</button>
+          <button type="button" class="btn" id="btnSignOut">Sign Out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="errModal">
+  <div class="err-modal-box">
+    <div class="err-modal-hdr">
+      <h3 id="errModalTitle">Reported Errors (0)</h3>
+      <button class="btn" id="btnCloseErrModal" type="button">Close ✕</button>
+    </div>
+    <div class="err-modal-body" id="errModalList"></div>
+    <div class="err-modal-ftr">
+      <button class="btn primary" id="btnCopyErrs" type="button">📋 Copy for Gemini</button>
+      <button class="btn" id="btnDownloadErrs" type="button">⬇ Download JSON</button>
+      <button class="btn err-btn" id="btnClearErrs" type="button" style="margin-left:auto;">Clear All</button>
+      <span id="errCopyMsg" class="err-status"></span>
+    </div>
+  </div>
+</div>
+
 <template id="roFormulaTpl"><div class="fm-card" data-fm-topic="Laws of Reflection & Angle of Deviation"><h4>1. Laws of Reflection & Angle of Deviation</h4>&ang;i = &ang;r &middot; &delta; = 180&deg; &minus; 2i (single reflection)<br>Two mirrors at angle &theta;: &delta;<sub>net</sub> = 360&deg; &minus; 2&theta; (2 reflections)<br>Mirror rotated by &theta; &rarr; reflected ray rotates by 2&theta;</div>
         <div class="fm-card" data-fm-topic="Vector Form of Reflection"><h4>2. Vector Form of Reflection</h4>b&#770; = a&#770; &minus; 2(a&#770; &middot; n&#770;) n&#770;<br>a&#770; = incident, b&#770; = reflected, n&#770; = outward normal<br>Parallel component unchanged; normal component reverses</div>
         <div class="fm-card" data-fm-topic="Plane Mirrors (Images, Shifting & Parallel)"><h4>3. Plane Mirrors (Images, Shifting & Parallel)</h4>Image distance = Object distance &middot; m = +1 (virtual, erect)<br>Mirror moved by x &rarr; image moves by 2x<br>360&deg;/&theta; = n: even &rarr; n&minus;1 images; odd sym &rarr; n&minus;1, asym &rarr; n</div>
@@ -333,7 +508,7 @@
       bmKey: "ro_bookmarks_v1",
       maxLec: 16,
       hasOos: false,
-      scripts: ["data_meta.js", "data_concepts_1.js", "data_concepts_2.js", "data_egqs_1.js", "data_egqs_2.js", "data_qrs.js", "data_slides_1.js", "data_slides_2.js", "data_slides_3.js"],
+      scripts: ["data_meta.js","ro_data_aisol.js", "data_concepts_1.js", "data_concepts_2.js", "data_egqs_1.js", "data_egqs_2.js", "data_qrs.js", "data_slides_1.js", "data_slides_2.js", "data_slides_3.js"],
       loaded: false,
       data: null,
     },
@@ -343,7 +518,7 @@
       bmKey: "ce_bookmarks_v2",
       maxLec: 13,
       hasOos: true,
-      scripts: ["ce_data_meta.js", "ce_data_concepts_1.js", "ce_data_diags_1.js", "ce_data_diags_2.js", "ce_data_diags_3.js", "ce_data_eg_qr_1.js", "ce_data_egqs_1.js", "ce_data_egqs_2.js", "ce_data_slides_1.js", "ce_data_slides_2.js", "ce_data_slides_3.js", "ce_data_slides_4.js", "ce_data_slides_5.js"],
+      scripts: ["ce_data_meta.js","ce_data_aisol.js", "ce_data_concepts_1.js", "ce_data_diags_1.js", "ce_data_diags_2.js", "ce_data_diags_3.js", "ce_data_eg_qr_1.js", "ce_data_egqs_1.js", "ce_data_egqs_2.js", "ce_data_slides_1.js", "ce_data_slides_2.js", "ce_data_slides_3.js", "ce_data_slides_4.js", "ce_data_slides_5.js"],
       loaded: false,
       data: null,
     },
@@ -365,7 +540,7 @@
       bmKey: "wo_bookmarks_v1",
       maxLec: 6,
       hasOos: false,
-      scripts: ["wo_data_meta.js", "wo_data_concepts_1.js", "wo_data_eg_qr_1.js", "wo_data_slides_1.js", "wo_data_slides_2.js", "wo_data_slides_3.js"],
+      scripts: ["wo_data_meta.js", "wo_data_aisol.js", "wo_data_concepts_1.js", "wo_data_eg_qr_1.js", "wo_data_slides_1.js", "wo_data_slides_2.js", "wo_data_slides_3.js"],
       loaded: false,
       data: null,
     }
@@ -375,9 +550,12 @@
   const homeThemeBtn = document.getElementById("homeThemeBtn");
   const appThemeBtn = document.getElementById("btnTheme");
   function syncThemeUI() {
-    const lbl = document.body.classList.contains("light") ? "Dark Mode" : "Light Mode";
+    const isLight = document.body.classList.contains("light");
+    const lbl = isLight ? "Dark Mode" : "Light Mode";
     homeThemeBtn.textContent = lbl;
     appThemeBtn.textContent = lbl;
+    const mt = document.getElementById("metaThemeColor");
+    if (mt) mt.setAttribute("content", isLight ? "#f1f5f9" : "#0b0f19");
   }
   if (localStorage.getItem("phys_theme") === "light") document.body.classList.add("light");
   syncThemeUI();
@@ -534,6 +712,84 @@
   let curCfg = null;
   let curData = null;
   let bookmarks = new Set();
+
+  // User-scoped storage + optional Firebase Cloud Sync
+  let curUser = null;
+  let fbAuth = null;
+  let fbDb = null;
+  let syncTimer = null;
+  function storageKey(baseKey) {
+    return curUser ? ("u_" + curUser.uid + "_" + baseKey) : baseKey;
+  }
+  function scheduleCloudSync() {
+    if (!curUser || !fbDb) return;
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(() => { pushAllToCloud().catch(() => {}); }, 600);
+  }
+
+  // Offline Error Reporter (saved per user or guest in localStorage + synced when signed in)
+  const ERR_KEY = "phys_error_reports_v1";
+  const ERR_TYPES = ["Wrong Answer", "Wrong Solution", "Diagram / Screenshot", "Question Text / Typo", "Other"];
+  let errorReports = {};
+  function loadErrorReportsFromStorage() {
+    try { errorReports = JSON.parse(localStorage.getItem(storageKey(ERR_KEY)) || "{}"); } catch(e) { errorReports = {}; }
+  }
+  loadErrorReportsFromStorage();
+  function saveErrorReports() {
+    localStorage.setItem(storageKey(ERR_KEY), JSON.stringify(errorReports));
+    updateErrCount();
+    scheduleCloudSync();
+  }
+  function stripTags(s) {
+    const d = document.createElement("div");
+    d.innerHTML = s || "";
+    return (d.textContent || d.innerText || "").replace(/\s+/g, " ").trim();
+  }
+  function updateErrCount() {
+    const n = Object.keys(errorReports).length;
+    const b = document.getElementById("btnErrorReports");
+    if (b) {
+      b.textContent = `🚩 Errors (${n})`;
+      b.classList.toggle("has-err", n > 0);
+    }
+  }
+  function formatErrorsForGemini() {
+    const list = Object.values(errorReports).sort((a, b) => a.chapter.localeCompare(b.chapter) || (a.q - b.q));
+    return JSON.stringify({ exportedAt: new Date().toISOString(), totalErrors: list.length, reports: list }, null, 2);
+  }
+  function openErrModal() {
+    const modal = document.getElementById("errModal");
+    const listEl = document.getElementById("errModalList");
+    const titleEl = document.getElementById("errModalTitle");
+    const copyMsg = document.getElementById("errCopyMsg");
+    if (copyMsg) copyMsg.textContent = "";
+    const items = Object.entries(errorReports).sort((a, b) => a[1].chapter.localeCompare(b[1].chapter) || (a[1].q - b[1].q));
+    titleEl.textContent = `Reported Errors (${items.length})`;
+    if (!items.length) {
+      listEl.innerHTML = `<p style="color:var(--muted);font-size:13.5px;margin:8px 0;">No errors reported yet. Click <b>🚩 Report Error</b> on any question card to log a mistake.</p>`;
+    } else {
+      listEl.innerHTML = items.map(([k, r]) => `
+        <div class="err-item">
+          <div class="err-item-top">
+            <span>${r.chapterTitle} — Q${r.q}${r.lecture ? ' (' + r.lecture + ')' : ''}</span>
+            <button class="btn" data-del-err="${k}" type="button" style="padding:3px 8px;font-size:11.5px;">Remove</button>
+          </div>
+          <div class="err-item-tags">${(r.types || []).map(t => `<span class="err-item-tag">${t}</span>`).join("")}</div>
+          ${r.currentAns ? `<div style="font-size:11.5px;color:var(--muted);">Current Ans: ${r.currentAns.slice(0, 120)}</div>` : ""}
+          ${r.note ? `<div class="err-item-note">Note: ${r.note.replace(/</g, "&lt;")}</div>` : ""}
+        </div>`).join("");
+      listEl.querySelectorAll("[data-del-err]").forEach(btn => {
+        btn.onclick = () => {
+          delete errorReports[btn.dataset.delErr];
+          saveErrorReports();
+          openErrModal();
+          if (curCfg) render();
+        };
+      });
+    }
+    modal.classList.add("open");
+  }
+
   let state = { mode: "all", lec: -1, tid: "", lv: 0, yr: "", search: "", renderCap: 35 };
 
   const listEl = document.getElementById("list");
@@ -655,8 +911,20 @@
         <button class="btn btn-ans" type="button">Show Answer</button>
         ${solBtns.join("")}
         ${q.cimg ? `<button class="btn concept btn-con" type="button">Revise Concept</button>` : ""}
+        ${q.gurl ? `<a class="btn goog" href="${q.gurl}" target="_blank" rel="noopener">Search on Google ↗</a>` : ""}
+        <button class="btn err-btn btn-err-toggle ${errorReports[curKey + '#' + q.n] ? 'reported' : ''}" type="button">${errorReports[curKey + '#' + q.n] ? '🚩 Reported' : '🚩 Report Error'}</button>
       </div>
       <div class="panel ans-panel"><div class="ans-box">Answer: ${q.ans}</div></div>
+      <div class="panel err-panel">
+        <div class="panel-title">Report an Error in Question ${q.n}</div>
+        <div class="err-chips"></div>
+        <textarea class="err-note" placeholder="Describe the issue (e.g., Answer should be Option (B), diagram is cropped, typo in formula...)"></textarea>
+        <div class="err-actions">
+          <button class="btn primary btn-err-save" type="button">Save Report</button>
+          <button class="btn btn-err-del" type="button" style="display:none;">Remove Report</button>
+          <span class="err-status"></span>
+        </div>
+      </div>
       ${q.aisol ? `<div class="panel aisol-panel"><div class="panel-title">Step-by-Step Solution (Offline)</div>${q.aisol}</div>` : ""}
       ${solPanels.join("")}
       ${q.cimg ? `<div class="panel concept-panel con-panel">
@@ -668,10 +936,77 @@
     const bmBtn = card.querySelector(".bm");
     bmBtn.onclick = () => {
       if (bookmarks.has(q.n)) bookmarks.delete(q.n); else bookmarks.add(q.n);
-      localStorage.setItem(curCfg.bmKey, JSON.stringify([...bookmarks]));
+      localStorage.setItem(storageKey(curCfg.bmKey), JSON.stringify([...bookmarks])); scheduleCloudSync();
       bmBtn.classList.toggle("saved", bookmarks.has(q.n));
       bmBtn.textContent = bookmarks.has(q.n) ? "★ Revisit" : "☆ Revisit";
       updateBmCount();
+    };
+
+    const errKey = curKey + "#" + q.n;
+    const errToggleBtn = card.querySelector(".btn-err-toggle");
+    const errPanel = card.querySelector(".err-panel");
+    const errChipsHost = errPanel.querySelector(".err-chips");
+    const errNoteEl = errPanel.querySelector(".err-note");
+    const errSaveBtn = errPanel.querySelector(".btn-err-save");
+    const errDelBtn = errPanel.querySelector(".btn-err-del");
+    const errStatusEl = errPanel.querySelector(".err-status");
+    const errSelected = new Set((errorReports[errKey] && errorReports[errKey].types) || []);
+
+    ERR_TYPES.forEach(t => {
+      const c = document.createElement("button");
+      c.type = "button";
+      c.className = "err-chip" + (errSelected.has(t) ? " active" : "");
+      c.textContent = t;
+      c.onclick = () => {
+        if (errSelected.has(t)) errSelected.delete(t); else errSelected.add(t);
+        c.classList.toggle("active", errSelected.has(t));
+      };
+      errChipsHost.appendChild(c);
+    });
+    if (errorReports[errKey]) {
+      errNoteEl.value = errorReports[errKey].note || "";
+      errDelBtn.style.display = "inline-flex";
+    }
+    errToggleBtn.onclick = () => {
+      errPanel.classList.toggle("open");
+      errStatusEl.textContent = "";
+    };
+    errSaveBtn.onclick = () => {
+      const types = [...errSelected];
+      const note = errNoteEl.value.trim();
+      if (!types.length && !note) {
+        errStatusEl.textContent = "Pick an issue type or write a note first.";
+        errStatusEl.style.color = "#f87171";
+        return;
+      }
+      errorReports[errKey] = {
+        chapter: curKey,
+        chapterTitle: curCfg.title,
+        q: q.n,
+        lecture: q.l || "",
+        topic: q.t || "",
+        currentAns: stripTags(q.ans || ""),
+        types: types.length ? types : ["Other"],
+        note,
+        ts: new Date().toISOString()
+      };
+      saveErrorReports();
+      errToggleBtn.classList.add("reported");
+      errToggleBtn.textContent = "🚩 Reported";
+      errDelBtn.style.display = "inline-flex";
+      errStatusEl.style.color = "";
+      errStatusEl.textContent = "Saved! Export from the top bar anytime.";
+    };
+    errDelBtn.onclick = () => {
+      delete errorReports[errKey];
+      saveErrorReports();
+      errSelected.clear();
+      errChipsHost.querySelectorAll(".err-chip").forEach(x => x.classList.remove("active"));
+      errNoteEl.value = "";
+      errToggleBtn.classList.remove("reported");
+      errToggleBtn.textContent = "🚩 Report Error";
+      errDelBtn.style.display = "none";
+      errStatusEl.textContent = "Report removed.";
     };
 
     const host = card.querySelector(".opts-host");
@@ -864,7 +1199,7 @@
     document.getElementById("appSub").textContent = curCfg.sub;
 
     try {
-      bookmarks = new Set(JSON.parse(localStorage.getItem(curCfg.bmKey) || "[]").map(Number));
+      bookmarks = new Set(JSON.parse(localStorage.getItem(storageKey(curCfg.bmKey)) || "[]").map(Number));
     } catch (_) { bookmarks = new Set(); }
 
     state = { mode: "all", lec: -1, tid: "", lv: 0, yr: "", search: "", renderCap: 35 };
@@ -1014,6 +1349,41 @@
     btn.onclick = () => openChapter(btn.dataset.openChapter, true);
   });
   document.getElementById("btnAllChapters").onclick = () => showHome(true);
+
+  document.getElementById("btnErrorReports").onclick = openErrModal;
+  document.getElementById("btnCloseErrModal").onclick = () => document.getElementById("errModal").classList.remove("open");
+  document.getElementById("errModal").onclick = e => { if (e.target.id === "errModal") e.target.classList.remove("open"); };
+  document.getElementById("btnCopyErrs").onclick = async () => {
+    const txt = formatErrorsForGemini();
+    const msg = document.getElementById("errCopyMsg");
+    try {
+      await navigator.clipboard.writeText(txt);
+      msg.textContent = "Copied! Paste it directly in Gemini.";
+    } catch(e) {
+      const ta = document.createElement("textarea");
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      document.execCommand("copy"); document.body.removeChild(ta);
+      msg.textContent = "Copied! Paste it directly in Gemini.";
+    }
+  };
+  document.getElementById("btnDownloadErrs").onclick = () => {
+    const blob = new Blob([formatErrorsForGemini()], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "physics_error_report.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  document.getElementById("btnClearErrs").onclick = () => {
+    if (!Object.keys(errorReports).length) return;
+    if (confirm("Clear all saved error reports?")) {
+      errorReports = {};
+      saveErrorReports();
+      openErrModal();
+      if (curCfg) render();
+    }
+  };
+  updateErrCount();
   document.getElementById("btnToggleFilters").onclick = e => {
     const col = document.getElementById("filtersWrap").classList.toggle("collapsed");
     e.target.textContent = col ? "Show Filters ▾" : "Hide Filters ▴";
@@ -1049,6 +1419,379 @@
   });
 
   const initCh = new URLSearchParams(window.location.search).get("chapter");
+  // --- PWA: Service Worker, Install Prompt & Full Offline Cache ---
+  const PWA_CACHE = "phys-books-pwa-v1";
+  const btnInstallApp = document.getElementById("btnInstallApp");
+  const btnOfflineCache = document.getElementById("btnOfflineCache");
+  const offlineBadge = document.getElementById("offlineBadge");
+  let deferredInstallPrompt = null;
+
+  function updateOnlineStatus() {
+    if (!offlineBadge) return;
+    offlineBadge.classList.toggle("show", !navigator.onLine);
+  }
+  window.addEventListener("online", updateOnlineStatus);
+  window.addEventListener("offline", updateOnlineStatus);
+  updateOnlineStatus();
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  window.addEventListener("beforeinstallprompt", e => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    if (btnInstallApp) btnInstallApp.style.display = "inline-flex";
+  });
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null;
+    if (btnInstallApp) btnInstallApp.style.display = "none";
+  });
+  if (btnInstallApp) {
+    btnInstallApp.onclick = async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      try { await deferredInstallPrompt.userChoice; } catch (_) {}
+      deferredInstallPrompt = null;
+      btnInstallApp.style.display = "none";
+    };
+  }
+
+  function getAllChapterScripts() {
+    const set = new Set();
+    Object.values(CHAPTERS).forEach(ch => (ch.scripts || []).forEach(s => set.add(s)));
+    return Array.from(set);
+  }
+
+  async function checkOfflineReady() {
+    if (!("caches" in window) || !btnOfflineCache) return;
+    try {
+      const cache = await caches.open(PWA_CACHE);
+      const scripts = getAllChapterScripts();
+      let cachedCount = 0;
+      for (const s of scripts) {
+        const hit = await cache.match(s) || await cache.match("./" + s);
+        if (hit) cachedCount++;
+      }
+      if (cachedCount === scripts.length && scripts.length > 0) {
+        btnOfflineCache.textContent = "✓ Ready Offline";
+        btnOfflineCache.classList.add("ready");
+      } else if (cachedCount > 0) {
+        btnOfflineCache.textContent = `⬇ Save Offline (${cachedCount}/${scripts.length})`;
+      }
+    } catch (_) {}
+  }
+  checkOfflineReady();
+
+  if (btnOfflineCache) {
+    btnOfflineCache.onclick = async () => {
+      if (!("caches" in window)) {
+        alert("Offline caching requires HTTPS (works automatically on your Vercel site).");
+        return;
+      }
+      const scripts = getAllChapterScripts();
+      const assets = ["./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", ...scripts];
+      btnOfflineCache.disabled = true;
+      btnOfflineCache.classList.remove("ready");
+      let done = 0, failed = 0;
+      try {
+        const cache = await caches.open(PWA_CACHE);
+        const batchSize = 4;
+        for (let i = 0; i < assets.length; i += batchSize) {
+          const batch = assets.slice(i, i + batchSize);
+          await Promise.all(batch.map(async url => {
+            try {
+              const existing = await cache.match(url);
+              if (!existing) {
+                const res = await fetch(url);
+                if (res && res.ok) await cache.put(url, res);
+                else failed++;
+              }
+            } catch (_) {
+              failed++;
+            } finally {
+              done++;
+              btnOfflineCache.textContent = `Saving ${done}/${assets.length}…`;
+            }
+          }));
+        }
+        if (failed === 0) {
+          btnOfflineCache.textContent = "✓ Ready Offline";
+          btnOfflineCache.classList.add("ready");
+        } else {
+          btnOfflineCache.textContent = `⚠ Saved (${assets.length - failed}/${assets.length})`;
+        }
+      } catch (_) {
+        btnOfflineCache.textContent = "⬇ Retry Save Offline";
+      } finally {
+        btnOfflineCache.disabled = false;
+      }
+    };
+  }
+
+  // --- Optional Firebase Auth & Private Cloud Sync ---
+  const firebaseConfig = {
+    apiKey: "AIzaSyBDllKlhasTZiuVMqCpnuHSZC555Y8ieW0",
+    authDomain: "phynotespyqs.firebaseapp.com",
+    projectId: "phynotespyqs",
+    storageBucket: "phynotespyqs.firebasestorage.app",
+    messagingSenderId: "67338449018",
+    appId: "1:67338449018:web:9bc85f47e2af3199150bc3",
+    measurementId: "G-SP0J9Q9RNY"
+  };
+
+  const authModal = document.getElementById("authModal");
+  const btnHomeAuth = document.getElementById("btnHomeAuth");
+  const btnAppAuth = document.getElementById("btnAppAuth");
+  const authSignedOutView = document.getElementById("authSignedOutView");
+  const authSignedInView = document.getElementById("authSignedInView");
+  const authForm = document.getElementById("authForm");
+  const authEmail = document.getElementById("authEmail");
+  const authPassword = document.getElementById("authPassword");
+  const chkMergeGuest = document.getElementById("chkMergeGuest");
+  const authMsg = document.getElementById("authMsg");
+  const authSignedInMsg = document.getElementById("authSignedInMsg");
+  const authUserEmail = document.getElementById("authUserEmail");
+  const authSyncStatus = document.getElementById("authSyncStatus");
+  const tabSignIn = document.getElementById("tabSignIn");
+  const tabSignUp = document.getElementById("tabSignUp");
+  const btnAuthSubmit = document.getElementById("btnAuthSubmit");
+  let authMode = "signin";
+  let pendingMergeGuest = false;
+
+  function setAuthMsg(el, text, kind) {
+    if (!el) return;
+    if (!text) { el.className = "auth-msg"; el.textContent = ""; return; }
+    el.className = "auth-msg " + (kind || "err");
+    el.textContent = text;
+  }
+
+  function updateAuthButtons() {
+    const label = curUser
+      ? ("👤 " + (curUser.email ? curUser.email.split("@")[0].slice(0, 14) : "Account") + " ☁")
+      : "👤 Sign In";
+    [btnHomeAuth, btnAppAuth].forEach(b => {
+      if (!b) return;
+      b.textContent = label;
+      b.classList.toggle("signed-in", !!curUser);
+    });
+    if (curUser) {
+      authSignedOutView.style.display = "none";
+      authSignedInView.style.display = "flex";
+      authUserEmail.textContent = curUser.email || "Signed-in User";
+      authSyncStatus.textContent = navigator.onLine ? "☁ Cloud sync active" : "⚡ Offline — changes will sync when online";
+    } else {
+      authSignedOutView.style.display = "block";
+      authSignedInView.style.display = "none";
+    }
+  }
+
+  function setAuthTab(mode) {
+    authMode = mode;
+    tabSignIn.classList.toggle("active", mode === "signin");
+    tabSignUp.classList.toggle("active", mode === "signup");
+    btnAuthSubmit.textContent = mode === "signin" ? "Sign In" : "Create Account";
+    authPassword.setAttribute("autocomplete", mode === "signin" ? "current-password" : "new-password");
+    chkMergeGuest.checked = (mode === "signup");
+    setAuthMsg(authMsg, "");
+  }
+  tabSignIn.onclick = () => setAuthTab("signin");
+  tabSignUp.onclick = () => setAuthTab("signup");
+
+  function openAuthModal() {
+    setAuthMsg(authMsg, "");
+    setAuthMsg(authSignedInMsg, "");
+    updateAuthButtons();
+    authModal.classList.add("open");
+  }
+  function closeAuthModal() { authModal.classList.remove("open"); }
+  if (btnHomeAuth) btnHomeAuth.onclick = openAuthModal;
+  if (btnAppAuth) btnAppAuth.onclick = openAuthModal;
+  document.getElementById("btnCloseAuthModal").onclick = closeAuthModal;
+  document.getElementById("btnContinueGuest").onclick = closeAuthModal;
+  authModal.onclick = e => { if (e.target === authModal) closeAuthModal(); };
+
+  function collectAllLocalForCurrentScope() {
+    const bmObj = {};
+    Object.entries(CHAPTERS).forEach(([k, cfg]) => {
+      try {
+        const arr = JSON.parse(localStorage.getItem(storageKey(cfg.bmKey)) || "[]").map(Number);
+        bmObj[k] = Array.from(new Set(arr)).sort((a, b) => a - b);
+      } catch (_) { bmObj[k] = []; }
+    });
+    let errs = {};
+    try { errs = JSON.parse(localStorage.getItem(storageKey(ERR_KEY)) || "{}"); } catch (_) {}
+    return { bookmarks: bmObj, errorReports: errs };
+  }
+
+  async function pushAllToCloud() {
+    if (!curUser || !fbDb) return;
+    const payload = collectAllLocalForCurrentScope();
+    await fbDb.collection("users").doc(curUser.uid).set({
+      bookmarks: payload.bookmarks,
+      errorReports: payload.errorReports,
+      updatedAt: Date.now()
+    }, { merge: true });
+  }
+
+  function reloadActiveUserData() {
+    loadErrorReportsFromStorage();
+    updateErrCount();
+    if (curCfg) {
+      try {
+        bookmarks = new Set(JSON.parse(localStorage.getItem(storageKey(curCfg.bmKey)) || "[]").map(Number));
+      } catch (_) { bookmarks = new Set(); }
+      updateBmCount();
+      render();
+    }
+  }
+
+  async function pullFromCloud(mergeGuest) {
+    if (!curUser || !fbDb) return;
+    let cloudBm = {};
+    let cloudErrs = {};
+    try {
+      const snap = await fbDb.collection("users").doc(curUser.uid).get();
+      if (snap.exists) {
+        const d = snap.data() || {};
+        cloudBm = d.bookmarks || {};
+        cloudErrs = d.errorReports || {};
+      }
+    } catch (_) {}
+
+    let shouldPush = false;
+    Object.entries(CHAPTERS).forEach(([k, cfg]) => {
+      const merged = new Set((cloudBm[k] || []).map(Number));
+      try {
+        const localScoped = JSON.parse(localStorage.getItem(storageKey(cfg.bmKey)) || "[]").map(Number);
+        localScoped.forEach(n => { if (!merged.has(n)) { merged.add(n); shouldPush = true; } });
+      } catch (_) {}
+      if (mergeGuest) {
+        try {
+          const guestArr = JSON.parse(localStorage.getItem(cfg.bmKey) || "[]").map(Number);
+          guestArr.forEach(n => { if (!merged.has(n)) { merged.add(n); shouldPush = true; } });
+        } catch (_) {}
+      }
+      localStorage.setItem(storageKey(cfg.bmKey), JSON.stringify(Array.from(merged).sort((a, b) => a - b)));
+    });
+
+    const mergedErrs = Object.assign({}, cloudErrs);
+    try {
+      const localErrs = JSON.parse(localStorage.getItem(storageKey(ERR_KEY)) || "{}");
+      Object.keys(localErrs).forEach(k => { if (!mergedErrs[k]) { mergedErrs[k] = localErrs[k]; shouldPush = true; } });
+    } catch (_) {}
+    if (mergeGuest) {
+      try {
+        const guestErrs = JSON.parse(localStorage.getItem(ERR_KEY) || "{}");
+        Object.keys(guestErrs).forEach(k => { if (!mergedErrs[k]) { mergedErrs[k] = guestErrs[k]; shouldPush = true; } });
+      } catch (_) {}
+    }
+    localStorage.setItem(storageKey(ERR_KEY), JSON.stringify(mergedErrs));
+
+    reloadActiveUserData();
+    if (shouldPush || mergeGuest) {
+      await pushAllToCloud().catch(() => {});
+    }
+  }
+
+  function friendlyAuthError(err) {
+    const code = (err && err.code) || "";
+    if (code.includes("invalid-credential") || code.includes("wrong-password") || code.includes("user-not-found")) {
+      return "Incorrect email or password.";
+    }
+    if (code.includes("email-already-in-use")) return "An account with this email already exists. Try Sign In instead.";
+    if (code.includes("weak-password")) return "Password must be at least 6 characters.";
+    if (code.includes("invalid-email")) return "Please enter a valid email address.";
+    if (code.includes("network-request-failed")) return "No internet connection. You can keep practicing in Guest Mode.";
+    if (code.includes("operation-not-allowed")) return "Email/Password sign-in is not enabled yet in Firebase Console.";
+    return (err && err.message) ? err.message : "Could not complete request. Please try again.";
+  }
+
+  function initFirebase() {
+    if (!window.firebase) return;
+    try {
+      if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+      fbAuth = firebase.auth();
+      fbDb = firebase.firestore();
+      fbAuth.onAuthStateChanged(async user => {
+        curUser = user || null;
+        updateAuthButtons();
+        if (curUser) {
+          const doMerge = pendingMergeGuest;
+          pendingMergeGuest = false;
+          await pullFromCloud(doMerge);
+          if (authSyncStatus) authSyncStatus.textContent = "☁ Synced with your private cloud";
+        } else {
+          reloadActiveUserData();
+        }
+      });
+    } catch (_) {}
+  }
+  window.addEventListener("load", initFirebase);
+  window.addEventListener("online", () => {
+    updateAuthButtons();
+    if (curUser && fbDb) pushAllToCloud().catch(() => {});
+  });
+  window.addEventListener("offline", updateAuthButtons);
+
+  authForm.onsubmit = async e => {
+    e.preventDefault();
+    if (!fbAuth) {
+      initFirebase();
+      if (!fbAuth) {
+        setAuthMsg(authMsg, "You're offline right now — connect to the internet to sign in, or continue in Guest Mode.", "err");
+        return;
+      }
+    }
+    const email = authEmail.value.trim();
+    const pass = authPassword.value;
+    pendingMergeGuest = !!chkMergeGuest.checked;
+    btnAuthSubmit.disabled = true;
+    setAuthMsg(authMsg, "");
+    try {
+      if (authMode === "signin") {
+        await fbAuth.signInWithEmailAndPassword(email, pass);
+      } else {
+        await fbAuth.createUserWithEmailAndPassword(email, pass);
+      }
+      authPassword.value = "";
+      closeAuthModal();
+    } catch (err) {
+      pendingMergeGuest = false;
+      setAuthMsg(authMsg, friendlyAuthError(err), "err");
+    } finally {
+      btnAuthSubmit.disabled = false;
+    }
+  };
+
+  document.getElementById("btnSyncNow").onclick = async () => {
+    if (!curUser || !fbDb) return;
+    setAuthMsg(authSignedInMsg, "");
+    const btn = document.getElementById("btnSyncNow");
+    btn.disabled = true;
+    btn.textContent = "Syncing…";
+    try {
+      await pushAllToCloud();
+      await pullFromCloud(false);
+      setAuthMsg(authSignedInMsg, "✓ Synced successfully!", "ok");
+    } catch (_) {
+      setAuthMsg(authSignedInMsg, "Could not sync right now — check your internet connection or Firestore rules.", "err");
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "🔄 Sync Now";
+    }
+  };
+
+  document.getElementById("btnSignOut").onclick = async () => {
+    if (!fbAuth) return;
+    try {
+      await fbAuth.signOut();
+      closeAuthModal();
+    } catch (_) {}
+  };
+
   if (initCh && CHAPTERS[initCh]) openChapter(initCh, false);
   else showHome(false);
 })();
