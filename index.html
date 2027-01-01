@@ -161,6 +161,9 @@
   .actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
   .panel { display: none; margin-top: 10px; border-radius: 9px; padding: 11px 13px; border: 1px solid var(--border); background: var(--card-alt); }
   .panel.open { display: block; }
+  .sol-steps { margin: 4px 0 2px; padding-left: 20px; font-family: Georgia, 'Times New Roman', serif; font-size: 14.2px; line-height: 1.6; color: var(--text); }
+  .sol-steps li { margin-bottom: 5px; }
+  .panel.aisol-panel { border-color: var(--accent); background: var(--card-alt); }
   .panel.concept-panel { border-color: var(--purple); background: var(--purple-bg); }
   .panel-title { font-size: 12px; font-weight: 700; margin-bottom: 7px; color: var(--text); }
   .ans-box { font-family: Georgia, 'Times New Roman', serif; font-size: 14.5px; font-weight: 700; color: var(--green); }
@@ -326,7 +329,7 @@
   const CHAPTERS = {
     "ray-optics": {
       title: "Ray Optics — Interactive Solution Book",
-      sub: "Questions 1–363 · Class Notes (L1–L16) + JEE Main PYQs · Tap options to check · Concept Notes, QR & Google Search",
+      sub: "Questions 1–363 · Class Notes (L1–L16) + JEE Main PYQs · Tap options to check · Concept Notes & QR",
       bmKey: "ro_bookmarks_v1",
       maxLec: 16,
       hasOos: false,
@@ -336,7 +339,7 @@
     },
     "current-electricity": {
       title: "Current Electricity — Interactive Solution Book",
-      sub: "Questions 1–422 · Typeset Class Notes (L1–L13) + All JEE Main 2022–2026 PYQs · Tap options to check · Concept Notes, QR & Google Search",
+      sub: "Questions 1–422 · Typeset Class Notes (L1–L13) + All JEE Main 2022–2026 PYQs · Tap options to check · Concept Notes & QR",
       bmKey: "ce_bookmarks_v2",
       maxLec: 13,
       hasOos: true,
@@ -347,11 +350,11 @@
     "em-waves": {
       name: "Electromagnetic Waves",
       title: "Electromagnetic Waves — Interactive Solution Book",
-      sub: "Questions 1–67 · Typeset Class Notes + PYQs · Tap options to check · Handwritten Solutions, Concept Notes & Google Search",
+      sub: "Questions 1–67 · Typeset Class Notes + PYQs · Tap options to check · Handwritten Solutions, Concept Notes",
       bmKey: "emw_bookmarks_v1",
       maxLec: 1,
       hasOos: false,
-      scripts: ["emw_data_meta.js", "emw_data_concepts_1.js", "emw_data_slides_1.js", "emw_data_slides_2.js"],
+      scripts: ["emw_data_meta.js", "emw_data_aisol.js", "emw_data_concepts_1.js", "emw_data_slides_1.js", "emw_data_slides_2.js"],
       loaded: false,
       data: null,
     },
@@ -457,6 +460,7 @@
         qrimg: it.qr_key ? (QR[it.qr_key] || "") : "",
         cimg: csid ? (CI[csid] || SL[csid] || "") : "",
         ctitle: ctitle,
+        aisol: (window.RO_AISOL && window.RO_AISOL[String(it.num)]) || "",
         gurl: it.google_url || "",
         kw: stripTags(it.q_html || "") + " " + (it.tag || ""),
       };
@@ -471,7 +475,7 @@
     };
   }
 
-  function buildStandardChapterData(M, SL, CO, DD, EG, QR) {
+  function buildStandardChapterData(M, SL, CO, DD, EG, QR, AIS) {
     const getSl = sid => (SL && SL[sid]) || (CO && CO[sid]) || "";
     const qs = M.questions.map(q => ({
       n: q.n,
@@ -500,6 +504,7 @@
       qrimg: q.qrkey && QR ? (QR[q.qrkey] || "") : "",
       cimg: q.csid ? getSl(q.csid) : "",
       ctitle: q.ctitle || "",
+      aisol: (AIS && AIS[String(q.n)]) || "",
       gurl: q.gurl || "",
       kw: q.kw || "",
     }));
@@ -518,9 +523,9 @@
   }
   function buildChapterData(key) {
     if (key === "ray-optics") return buildRayOpticsData();
-    if (key === "current-electricity") return buildStandardChapterData(window.CE_META, window.CE_SLIDES, window.CE_CONCEPTS, window.CE_DIAG_DARK, window.CE_EG_DARK, window.CE_EG_QR);
-    if (key === "em-waves") return buildStandardChapterData(window.EMW_META, window.EMW_SLIDES, window.EMW_CONCEPTS, null, null, null);
-    if (key === "wave-optics") return buildStandardChapterData(window.WO_META, window.WO_SLIDES, window.WO_CONCEPTS, null, null, window.WO_EG_QR);
+    if (key === "current-electricity") return buildStandardChapterData(window.CE_META, window.CE_SLIDES, window.CE_CONCEPTS, window.CE_DIAG_DARK, window.CE_EG_DARK, window.CE_EG_QR, window.CE_AISOL);
+    if (key === "em-waves") return buildStandardChapterData(window.EMW_META, window.EMW_SLIDES, window.EMW_CONCEPTS, null, null, null, window.EMW_AISOL);
+    if (key === "wave-optics") return buildStandardChapterData(window.WO_META, window.WO_SLIDES, window.WO_CONCEPTS, null, null, window.WO_EG_QR, window.WO_AISOL);
     return null;
   }
 
@@ -606,6 +611,7 @@
     }
 
     const solBtns = [];
+    if (q.aisol) solBtns.push(`<button class="btn primary btn-aisol" type="button">Step-by-Step Solution</button>`);
     if (q.solImgs.length) solBtns.push(`<button class="btn btn-sol" type="button">Show Handwritten Solution</button>`);
     if (q.egurl || q.qrimg) solBtns.push(`<button class="btn primary btn-qr" type="button">Show QR &amp; ExamGOAL Link</button>`);
 
@@ -649,9 +655,9 @@
         <button class="btn btn-ans" type="button">Show Answer</button>
         ${solBtns.join("")}
         ${q.cimg ? `<button class="btn concept btn-con" type="button">Revise Concept</button>` : ""}
-        ${q.gurl ? `<a class="btn goog" href="${q.gurl}" target="_blank" rel="noopener">Search on Google ↗</a>` : ""}
       </div>
       <div class="panel ans-panel"><div class="ans-box">Answer: ${q.ans}</div></div>
+      ${q.aisol ? `<div class="panel aisol-panel"><div class="panel-title">Step-by-Step Solution (Offline)</div>${q.aisol}</div>` : ""}
       ${solPanels.join("")}
       ${q.cimg ? `<div class="panel concept-panel con-panel">
         <div class="panel-title">Major Concept Notes${q.ctitle ? ' — ' + q.ctitle : ''}</div>
@@ -766,6 +772,14 @@
     }
 
     const ansBtn = card.querySelector(".btn-ans");
+    const aisolBtn = card.querySelector(".btn-aisol");
+    const aisolPanel = card.querySelector(".aisol-panel");
+    if (aisolBtn && aisolPanel) {
+      aisolBtn.onclick = () => {
+        const open = aisolPanel.classList.toggle("open");
+        aisolBtn.textContent = open ? "Hide Step-by-Step Solution" : "Step-by-Step Solution";
+      };
+    }
     const ansPanel = card.querySelector(".ans-panel");
     ansBtn.onclick = () => {
       const o = ansPanel.classList.toggle("open");
