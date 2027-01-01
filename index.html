@@ -333,7 +333,7 @@
       bmKey: "ro_bookmarks_v1",
       maxLec: 16,
       hasOos: false,
-      scripts: ["data_meta.js", "data_concepts_1.js", "data_concepts_2.js", "data_egqs_1.js", "data_egqs_2.js", "data_qrs.js", "data_slides_1.js", "data_slides_2.js", "data_slides_3.js"],
+      scripts: ["data_meta.js","ro_data_aisol.js", "data_concepts_1.js", "data_concepts_2.js", "data_egqs_1.js", "data_egqs_2.js", "data_qrs.js", "data_slides_1.js", "data_slides_2.js", "data_slides_3.js"],
       loaded: false,
       data: null,
     },
@@ -343,7 +343,7 @@
       bmKey: "ce_bookmarks_v2",
       maxLec: 13,
       hasOos: true,
-      scripts: ["ce_data_meta.js", "ce_data_concepts_1.js", "ce_data_diags_1.js", "ce_data_diags_2.js", "ce_data_diags_3.js", "ce_data_eg_qr_1.js", "ce_data_egqs_1.js", "ce_data_egqs_2.js", "ce_data_slides_1.js", "ce_data_slides_2.js", "ce_data_slides_3.js", "ce_data_slides_4.js", "ce_data_slides_5.js"],
+      scripts: ["ce_data_meta.js","ce_data_aisol.js", "ce_data_concepts_1.js", "ce_data_diags_1.js", "ce_data_diags_2.js", "ce_data_diags_3.js", "ce_data_eg_qr_1.js", "ce_data_egqs_1.js", "ce_data_egqs_2.js", "ce_data_slides_1.js", "ce_data_slides_2.js", "ce_data_slides_3.js", "ce_data_slides_4.js", "ce_data_slides_5.js"],
       loaded: false,
       data: null,
     },
@@ -365,7 +365,7 @@
       bmKey: "wo_bookmarks_v1",
       maxLec: 6,
       hasOos: false,
-      scripts: ["wo_data_meta.js", "wo_data_concepts_1.js", "wo_data_eg_qr_1.js", "wo_data_slides_1.js", "wo_data_slides_2.js", "wo_data_slides_3.js"],
+      scripts: ["wo_data_meta.js", "wo_data_aisol.js", "wo_data_concepts_1.js", "wo_data_eg_qr_1.js", "wo_data_slides_1.js", "wo_data_slides_2.js", "wo_data_slides_3.js"],
       loaded: false,
       data: null,
     }
@@ -655,6 +655,7 @@
         <button class="btn btn-ans" type="button">Show Answer</button>
         ${solBtns.join("")}
         ${q.cimg ? `<button class="btn concept btn-con" type="button">Revise Concept</button>` : ""}
+        ${q.gurl ? `<a class="btn goog" href="${q.gurl}" target="_blank" rel="noopener">Search on Google ↗</a>` : ""}
       </div>
       <div class="panel ans-panel"><div class="ans-box">Answer: ${q.ans}</div></div>
       ${q.aisol ? `<div class="panel aisol-panel"><div class="panel-title">Step-by-Step Solution (Offline)</div>${q.aisol}</div>` : ""}
