@@ -123,6 +123,14 @@
   .q-content { display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 10px; }
   .q-text { flex: 1 1 360px; font-family: Georgia, 'Times New Roman', serif; font-size: 15.5px; line-height: 1.6; color: var(--text); }
   .q-diag-wrap { flex: 0 0 auto; max-width: 320px; text-align: center; }
+  .rad { display: inline-block; border-top: 1.2px solid currentColor; padding: 0 2px; line-height: 1.1; }
+  .q-diag-svg { background: #000; border-radius: 8px; border: 1px solid var(--border); padding: 6px; max-width: 100%; display: block; }
+  .q-diag-svg svg { width: 100%; max-width: 310px; height: auto; display: block; }
+  body.light .q-diag-svg { background: #fff; filter: invert(1) hue-rotate(180deg) contrast(1.06); }
+  .match-tbl-wrap { margin-top: 8px; overflow-x: auto; }
+  .match-tbl-wrap table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  .match-tbl-wrap th, .match-tbl-wrap td { border: 1px solid var(--border); padding: 6px 9px; text-align: left; }
+  body.light .match-tbl-wrap table { color: #0f172a; }
   .q-diag { max-width: 100%; max-height: 240px; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; display: block; background: #000; }
   body.light .q-diag { background: #fff; filter: invert(1) hue-rotate(180deg) contrast(1.06); }
   @media (max-width: 640px) { .q-diag-wrap { max-width: 100%; width: 100%; } .q-diag { margin: 0 auto; } }
@@ -202,6 +210,29 @@
           <span class="chap-pill">L1–L13 + PYQs</span>
         </div>
         <div class="chap-go">Open Current Electricity →</div>
+      </button>
+      <button class="chap-card" type="button" data-open-chapter="em-waves">
+        <span class="chap-tag">CHAPTER 3</span>
+        <h2>Electromagnetic Waves</h2>
+        <p class="chap-desc">Complete class notes with typeset questions, vector diagrams, handwritten solutions, concept notes, formula sheets, and PYQs.</p>
+        <div class="chap-meta">
+          <span class="chap-pill">67 Questions</span>
+          <span class="chap-pill">5 Topics</span>
+          <span class="chap-pill">Class Notes + PYQs</span>
+        </div>
+        <div class="chap-go">Open Electromagnetic Waves →</div>
+      </button>
+
+      <button class="chap-card" type="button" data-open-chapter="wave-optics">
+        <span class="chap-tag">CHAPTER 4</span>
+        <h2>Wave Optics</h2>
+        <p class="chap-desc">Complete class notes (L1–L6) with typeset questions, optical diagrams, handwritten solutions, concept notes, and JEE Main PYQs.</p>
+        <div class="chap-meta">
+          <span class="chap-pill">134 Questions</span>
+          <span class="chap-pill">5 Topics</span>
+          <span class="chap-pill">L1–L6 + PYQs</span>
+        </div>
+        <div class="chap-go">Open Wave Optics →</div>
       </button>
     </div>
   </div>
@@ -312,6 +343,28 @@
       scripts: ["ce_data_meta.js", "ce_data_concepts_1.js", "ce_data_diags_1.js", "ce_data_diags_2.js", "ce_data_diags_3.js", "ce_data_eg_qr_1.js", "ce_data_egqs_1.js", "ce_data_egqs_2.js", "ce_data_slides_1.js", "ce_data_slides_2.js", "ce_data_slides_3.js", "ce_data_slides_4.js", "ce_data_slides_5.js"],
       loaded: false,
       data: null,
+    },
+    "em-waves": {
+      name: "Electromagnetic Waves",
+      title: "Electromagnetic Waves — Interactive Solution Book",
+      sub: "Questions 1–67 · Typeset Class Notes + PYQs · Tap options to check · Handwritten Solutions, Concept Notes & Google Search",
+      bmKey: "emw_bookmarks_v1",
+      maxLec: 1,
+      hasOos: false,
+      scripts: ["emw_data_meta.js", "emw_data_concepts_1.js", "emw_data_slides_1.js", "emw_data_slides_2.js"],
+      loaded: false,
+      data: null,
+    },
+    "wave-optics": {
+      name: "Wave Optics",
+      title: "Wave Optics — Interactive Solution Book",
+      sub: "Questions 1–134 · Typeset Class Notes (L1–L6) + JEE Main PYQs · Tap options to check · Solutions, Concept Notes & ExamGOAL Links",
+      bmKey: "wo_bookmarks_v1",
+      maxLec: 6,
+      hasOos: false,
+      scripts: ["wo_data_meta.js", "wo_data_concepts_1.js", "wo_data_eg_qr_1.js", "wo_data_slides_1.js", "wo_data_slides_2.js", "wo_data_slides_3.js"],
+      loaded: false,
+      data: null,
     }
   };
 
@@ -418,14 +471,8 @@
     };
   }
 
-  function buildCurrentElectricityData() {
-    const M = window.CE_META;
-    const SL = window.CE_SLIDES || {};
-    const CO = window.CE_CONCEPTS || {};
-    const DD = window.CE_DIAG_DARK || {};
-    const EG = window.CE_EG_DARK || {};
-    const QR = window.CE_EG_QR || {};
-    const getSl = sid => SL[sid] || CO[sid] || "";
+  function buildStandardChapterData(M, SL, CO, DD, EG, QR) {
+    const getSl = sid => (SL && SL[sid]) || (CO && CO[sid]) || "";
     const qs = M.questions.map(q => ({
       n: q.n,
       kind: q.kind,
@@ -434,8 +481,9 @@
       opts: q.opts || [],
       ostyle: q.ostyle || "A",
       cols: q.cols || 2,
-      dimg: q.dkey ? (DD[q.dkey] || "") : "",
-      egimg: q.qimg ? (EG[q.qimg] || "") : "",
+      dimg: q.dkey && DD ? (DD[q.dkey] || "") : "",
+      dsvg: q.dsvg || "",
+      egimg: q.qimg && EG ? (EG[q.qimg] || "") : "",
       solImgs: q.simg ? [getSl(q.simg)].filter(Boolean) : [],
       tid: q.tid,
       lv: q.lv || 3,
@@ -449,7 +497,7 @@
       yrCode: "",
       oos: !!q.oos,
       egurl: q.egurl || "",
-      qrimg: q.qrkey ? (QR[q.qrkey] || "") : "",
+      qrimg: q.qrkey && QR ? (QR[q.qrkey] || "") : "",
       cimg: q.csid ? getSl(q.csid) : "",
       ctitle: q.ctitle || "",
       gurl: q.gurl || "",
@@ -467,6 +515,13 @@
       formulaHtml: fmHtml,
       formulaCount: M.subtopics.length,
     };
+  }
+  function buildChapterData(key) {
+    if (key === "ray-optics") return buildRayOpticsData();
+    if (key === "current-electricity") return buildStandardChapterData(window.CE_META, window.CE_SLIDES, window.CE_CONCEPTS, window.CE_DIAG_DARK, window.CE_EG_DARK, window.CE_EG_QR);
+    if (key === "em-waves") return buildStandardChapterData(window.EMW_META, window.EMW_SLIDES, window.EMW_CONCEPTS, null, null, null);
+    if (key === "wave-optics") return buildStandardChapterData(window.WO_META, window.WO_SLIDES, window.WO_CONCEPTS, null, null, window.WO_EG_QR);
+    return null;
   }
 
   // Active chapter state
@@ -530,8 +585,8 @@
 
     const isBase = q.kind === "base";
     const isBm = bookmarks.has(q.n);
-    const lecLabel = q.lec > 0 ? `L${String(q.lec).padStart(2,'0')}` : "OOS";
-    const lecBadge = `<span class="badge lec meta">${lecLabel}</span>`;
+    const lecLabel = q.lec > 0 ? `L${String(q.lec).padStart(2,'0')}` : (q.oos ? "OOS" : "PYQ");
+    const lecBadge = (q.lec > 0 || q.oos) ? `<span class="badge lec meta">${lecLabel}</span>` : "";
     const topicName = SUB_MAP[q.tid] || "";
     const topicBadge = topicName ? `<span class="badge meta">${topicName}</span>` : "";
     const yrBadge = q.yr ? `<span class="badge yr meta">${q.yr}</span>` : "";
@@ -542,6 +597,8 @@
     if (isBase) {
       const diagHtml = q.dimg
         ? `<div class="q-diag-wrap"><img class="q-diag" loading="lazy" src="${q.dimg}" alt="Diagram Q${q.n}" onclick="openLB(this.src)"></div>`
+        : q.dsvg
+        ? `<div class="q-diag-wrap"><div class="q-diag-svg">${q.dsvg}</div></div>`
         : "";
       bodyHtml = `<div class="q-content"><div class="q-text">${q.text}</div>${diagHtml}</div>`;
     } else if (q.egimg) {
@@ -905,7 +962,8 @@
       homeView.style.display = "none";
       appView.style.display = "none";
       loaderView.style.display = "flex";
-      loadTitle.textContent = "Loading " + (key === "ray-optics" ? "Ray Optics" : "Current Electricity") + "...";
+      const chDisplay = cfg.name || (key === "ray-optics" ? "Ray Optics" : "Current Electricity");
+      loadTitle.textContent = "Loading " + chDisplay + "...";
       loadBar.style.width = "4%";
       try {
         for (let i = 0; i < cfg.scripts.length; i++) {
@@ -913,7 +971,7 @@
           await loadScript(cfg.scripts[i]);
           loadBar.style.width = Math.round(((i + 1) / cfg.scripts.length) * 100) + "%";
         }
-        cfg.data = key === "ray-optics" ? buildRayOpticsData() : buildCurrentElectricityData();
+        cfg.data = buildChapterData(key);
         cfg.loaded = true;
       } catch (err) {
         loadTitle.textContent = "Could not load chapter files";
