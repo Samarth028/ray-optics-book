@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Physics — Interactive Solution Books</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" id="metaThemeColor" content="#0b0f19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Physics Book">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <style>
   :root {
     --bg: #0b0f19; --card: #131926; --card-alt: #1b2436; --text: #f1f5f9;
@@ -207,6 +214,19 @@
   .err-item-note { font-size: 12.5px; color: var(--muted); white-space: pre-wrap; margin-top: 4px; }
   .err-modal-ftr { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 12px 18px; border-top: 1px solid var(--border); background: var(--bg); }
 
+
+  /* PWA Install & Offline Controls */
+  .home-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .btn-install { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 700; display: none; }
+  .btn-install:hover { filter: brightness(1.08); }
+  .btn-offline { background: var(--card-alt); color: var(--text); border-color: var(--border); font-weight: 600; }
+  .btn-offline.ready { background: var(--green-bg); color: var(--green); border-color: var(--green); }
+  .offline-pill {
+    display: none; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 700;
+    padding: 4px 10px; border-radius: 999px; background: var(--orange-bg); color: var(--orange);
+    border: 1px solid var(--orange);
+  }
+  .offline-pill.show { display: inline-flex; }
 </style>
 </head>
 <body>
@@ -219,7 +239,12 @@
         <h1 class="home-title">Physics — Interactive Solution Books</h1>
         <div class="home-sub">Choose a chapter to start practicing · Class Notes + JEE Main 2022–2026 PYQs</div>
       </div>
-      <button class="btn" id="homeThemeBtn" type="button">Light Mode</button>
+      <div class="home-actions">
+        <span class="offline-pill" id="offlineBadge">⚡ Offline Mode</span>
+        <button class="btn btn-install" id="btnInstallApp" type="button">📲 Install App</button>
+        <button class="btn btn-offline" id="btnOfflineCache" type="button" title="Download all 4 chapters so the app works with zero internet">⬇ Save Offline</button>
+        <button class="btn" id="homeThemeBtn" type="button">Light Mode</button>
+      </div>
     </div>
     <div class="chap-grid">
       <button class="chap-card" type="button" data-open-chapter="ray-optics">
@@ -423,9 +448,12 @@
   const homeThemeBtn = document.getElementById("homeThemeBtn");
   const appThemeBtn = document.getElementById("btnTheme");
   function syncThemeUI() {
-    const lbl = document.body.classList.contains("light") ? "Dark Mode" : "Light Mode";
+    const isLight = document.body.classList.contains("light");
+    const lbl = isLight ? "Dark Mode" : "Light Mode";
     homeThemeBtn.textContent = lbl;
     appThemeBtn.textContent = lbl;
+    const mt = document.getElementById("metaThemeColor");
+    if (mt) mt.setAttribute("content", isLight ? "#f1f5f9" : "#0b0f19");
   }
   if (localStorage.getItem("phys_theme") === "light") document.body.classList.add("light");
   syncThemeUI();
@@ -1271,6 +1299,118 @@
   });
 
   const initCh = new URLSearchParams(window.location.search).get("chapter");
+  // --- PWA: Service Worker, Install Prompt & Full Offline Cache ---
+  const PWA_CACHE = "phys-books-pwa-v1";
+  const btnInstallApp = document.getElementById("btnInstallApp");
+  const btnOfflineCache = document.getElementById("btnOfflineCache");
+  const offlineBadge = document.getElementById("offlineBadge");
+  let deferredInstallPrompt = null;
+
+  function updateOnlineStatus() {
+    if (!offlineBadge) return;
+    offlineBadge.classList.toggle("show", !navigator.onLine);
+  }
+  window.addEventListener("online", updateOnlineStatus);
+  window.addEventListener("offline", updateOnlineStatus);
+  updateOnlineStatus();
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
+
+  window.addEventListener("beforeinstallprompt", e => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    if (btnInstallApp) btnInstallApp.style.display = "inline-flex";
+  });
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null;
+    if (btnInstallApp) btnInstallApp.style.display = "none";
+  });
+  if (btnInstallApp) {
+    btnInstallApp.onclick = async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      try { await deferredInstallPrompt.userChoice; } catch (_) {}
+      deferredInstallPrompt = null;
+      btnInstallApp.style.display = "none";
+    };
+  }
+
+  function getAllChapterScripts() {
+    const set = new Set();
+    Object.values(CHAPTERS).forEach(ch => (ch.scripts || []).forEach(s => set.add(s)));
+    return Array.from(set);
+  }
+
+  async function checkOfflineReady() {
+    if (!("caches" in window) || !btnOfflineCache) return;
+    try {
+      const cache = await caches.open(PWA_CACHE);
+      const scripts = getAllChapterScripts();
+      let cachedCount = 0;
+      for (const s of scripts) {
+        const hit = await cache.match(s) || await cache.match("./" + s);
+        if (hit) cachedCount++;
+      }
+      if (cachedCount === scripts.length && scripts.length > 0) {
+        btnOfflineCache.textContent = "✓ Ready Offline";
+        btnOfflineCache.classList.add("ready");
+      } else if (cachedCount > 0) {
+        btnOfflineCache.textContent = `⬇ Save Offline (${cachedCount}/${scripts.length})`;
+      }
+    } catch (_) {}
+  }
+  checkOfflineReady();
+
+  if (btnOfflineCache) {
+    btnOfflineCache.onclick = async () => {
+      if (!("caches" in window)) {
+        alert("Offline caching requires HTTPS (works automatically on your Vercel site).");
+        return;
+      }
+      const scripts = getAllChapterScripts();
+      const assets = ["./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", ...scripts];
+      btnOfflineCache.disabled = true;
+      btnOfflineCache.classList.remove("ready");
+      let done = 0, failed = 0;
+      try {
+        const cache = await caches.open(PWA_CACHE);
+        const batchSize = 4;
+        for (let i = 0; i < assets.length; i += batchSize) {
+          const batch = assets.slice(i, i + batchSize);
+          await Promise.all(batch.map(async url => {
+            try {
+              const existing = await cache.match(url);
+              if (!existing) {
+                const res = await fetch(url);
+                if (res && res.ok) await cache.put(url, res);
+                else failed++;
+              }
+            } catch (_) {
+              failed++;
+            } finally {
+              done++;
+              btnOfflineCache.textContent = `Saving ${done}/${assets.length}…`;
+            }
+          }));
+        }
+        if (failed === 0) {
+          btnOfflineCache.textContent = "✓ Ready Offline";
+          btnOfflineCache.classList.add("ready");
+        } else {
+          btnOfflineCache.textContent = `⚠ Saved (${assets.length - failed}/${assets.length})`;
+        }
+      } catch (_) {
+        btnOfflineCache.textContent = "⬇ Retry Save Offline";
+      } finally {
+        btnOfflineCache.disabled = false;
+      }
+    };
+  }
+
   if (initCh && CHAPTERS[initCh]) openChapter(initCh, false);
   else showHome(false);
 })();
